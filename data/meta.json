@@ -1,0 +1,20 @@
+{
+  "project": "GUIYANG AI CITY WALK (漫游贵阳)",
+  "generated_at": "2026-11-29",
+  "counts": {
+    "attractions": 32,
+    "merchants": 50,
+    "routes": 3,
+    "geo_pairs": 132,
+    "pending": 45
+  },
+  "verification_levels": {
+    "已核实": "政府/官方/景区公告，或多源一致且无冲突",
+    "平台显示": "腾讯地图/携程/同程/大众点评等公开平台页面显示，未获官方确认",
+    "估算": "由真实坐标或公开票价规则计算得出的参考值，非实测",
+    "待核实": "多源冲突或信息缺失，不可作为确定信息使用"
+  },
+  "id_linkage": "景点 ID=A01…A32；商家 ID=M01…M50；routes.segments[].attraction_ids / merchant_ids 引用对应 ID；geo_relations 中 attraction_id/merchant_id 同样引用。",
+  "source_policy": "保留原始来源 URL；腾讯地图 WebSearch 结构化结果无直链时标记文字说明。",
+  "disclaimer": "营业时间、票价、道路施工与天气会变化；出行前须以景区与商家当日公告为准。模型估算的步行/驾车时间不可用于导航承诺。"
+}

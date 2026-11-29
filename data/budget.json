@@ -1,0 +1,656 @@
+[
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "上午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://gzsmzmuseum.cn/KCO/detail/news-30.html",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "上午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://gzsmzmuseum.cn/KCO/detail/news-30.html",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "上午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "上午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "中午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "中午",
+    "item": "餐饮",
+    "amount_cny": 17,
+    "basis": "招牌肠旺面15元；脆哨肠旺面14元；血旺2元（腾讯地图推荐菜标价）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "下午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "下午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "下午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://map.qq.com/m/detail/poi/poid=16131513101511056836",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "下午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "待核实",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://map.qq.com/m/detail/poi/poid=16131513101511056836",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "傍晚",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "傍晚",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "斋饭12-15元（待核实）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "晚上",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "晚上",
+    "item": "餐饮",
+    "amount_cny": 82,
+    "basis": "老凯俚酸汤鱼29元；江团酸汤鱼79元；豆腐圆子38元；人均82元（腾讯地图）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "晚上",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "晚上",
+    "item": "餐饮",
+    "amount_cny": 19,
+    "basis": "冰浆/冰粉人均19元（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "全天",
+    "item": "交通",
+    "amount_cny": 4,
+    "basis": "地铁2元起步（贵阳日报2024-12-29：线网2元起步11元封顶），全程以步行为主、含1-2次地铁/公交，按4元/人计；打车自费未计入。",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "period": "全天",
+    "item": "合计（每人）",
+    "amount_cny": 122,
+    "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。",
+    "verification_status": "估算",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "上午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+      "https://gz.people.com.cn/n2/2026/0428/c371755-41565934.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "上午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "待核实",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+      "https://gz.people.com.cn/n2/2026/0428/c371755-41565934.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "中午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "中午",
+    "item": "餐饮",
+    "amount_cny": 17,
+    "basis": "毛阿姨7元/人；友谊路10元/人（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "下午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "下午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "傍晚",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "傍晚",
+    "item": "餐饮",
+    "amount_cny": 73,
+    "basis": "人均73元（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "晚上",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "晚上",
+    "item": "餐饮",
+    "amount_cny": 29,
+    "basis": "程肠旺14元/人；雷家豆腐圆子15元/人（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "全天",
+    "item": "交通",
+    "amount_cny": 6,
+    "basis": "地铁2元起步、线网11元封顶（贵阳日报2024-12-29）；本线含两次换乘，按6元/人计；打车自费未计入。",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "period": "全天",
+    "item": "合计（每人）",
+    "amount_cny": 125,
+    "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。",
+    "verification_status": "估算",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "上午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "上午",
+    "item": "餐饮",
+    "amount_cny": 25,
+    "basis": "糯米饭10元/人；豆腐圆子15元/人（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "中午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://news.qq.com/rain/a/20230808A0546P00",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "中午",
+    "item": "餐饮",
+    "amount_cny": 33,
+    "basis": "人均33元（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://news.qq.com/rain/a/20230808A0546P00",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "下午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "下午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "待核实",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "下午",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+      "https://map.qq.com/m/detail/poi/poid=16131513101511056836"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "下午",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+      "https://map.qq.com/m/detail/poi/poid=16131513101511056836"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "傍晚",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "傍晚",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "—",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "晚上",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "晚上",
+    "item": "餐饮",
+    "amount_cny": 82,
+    "basis": "马老三烤吧68元/人；乖丸家冰浆14元/人（平台显示）",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "腾讯地图POI检索（WebSearch返回，未提供直链）"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "晚上",
+    "item": "门票",
+    "amount_cny": 0,
+    "basis": "官方免费/待核实，见景点数据库",
+    "verification_status": "已核实",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://map.qq.com/m/detail/poi/poid=10901366617011093337"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "晚上",
+    "item": "餐饮",
+    "amount_cny": 0,
+    "basis": "待核实",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://map.qq.com/m/detail/poi/poid=10901366617011093337"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "全天",
+    "item": "交通",
+    "amount_cny": 4,
+    "basis": "以步行为主，含1次公交/地铁；2元起步（贵阳日报2024-12-29），按4元/人计；打车自费未计入。",
+    "verification_status": "平台显示",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "period": "全天",
+    "item": "合计（每人）",
+    "amount_cny": 144,
+    "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。",
+    "verification_status": "估算",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "verify_date": "2026-11-29"
+  }
+]

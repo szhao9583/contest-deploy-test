@@ -1,0 +1,2381 @@
+[
+  {
+    "id": "M01",
+    "name": "南门口肠旺面（大南门店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市南明区中华南路街道护国路153号（近电力大楼）",
+    "lat": 26.572927,
+    "lon": 106.717233,
+    "signature_dishes": [
+      {
+        "name": "招牌肠旺面",
+        "price": "15元"
+      },
+      {
+        "name": "辣鸡面",
+        "price": "待核实"
+      },
+      {
+        "name": "脆哨",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "17元/人",
+    "opening_hours": "腾讯地图：06:00-17:00；携程/Trip.com：06:00-次日03:00；本地美食稿：11:00-22:00",
+    "local_feature": "贵阳老字号肠旺面，鸡蛋碱水面筋道，红油香而不辣，血旺滑嫩、肥肠软糯，配免费泡菜解腻。",
+    "nearby_attraction_hints": [
+      "A01甲秀楼",
+      "A02翠微园",
+      "A16黔明古寺",
+      "A18民生路"
+    ],
+    "reason": "大众点评评价超3000条的老牌店铺，护国路早餐代表，适合与甲秀楼、翠微园串联打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.dianping.com/review/799485926",
+      "https://hk.trip.com/restaurant/country/guiyang/detail/nan-men-kou-340883/"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间多源冲突：腾讯地图06:00-17:00，携程/Trip.com 06:00-次日03:00，甲秀楼周边美食稿11:00-22:00。单品价格用户点评见12元与15元两种说法，招牌价取点评高频15元。",
+    "nearby_attraction_ids": [
+      "A12",
+      "A01",
+      "A02",
+      "A16",
+      "A18"
+    ]
+  },
+  {
+    "id": "M02",
+    "name": "蒋家肠旺面馆老店（合群路店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市云岩区毓秀街道合群路（城市吧：合群路151号附近；携程：环城北路60号城市之光底商）",
+    "lat": 26.588996,
+    "lon": 106.705583,
+    "signature_dishes": [
+      {
+        "name": "肠旺面",
+        "price": "13元"
+      },
+      {
+        "name": "加肠加血",
+        "price": "26元"
+      },
+      {
+        "name": "鸡肠旺面",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "20元/人",
+    "opening_hours": "腾讯地图：06:00-02:00；百度百科：07:00-15:00；城市吧：06:30-15:00；携程：06:00-15:30、16:00-次日02:00",
+    "local_feature": "创始人蒋文平1973年学做肠旺面，1976年创立，面条按100斤面粉配60个鸡蛋与40个鸭蛋，肥肠“趴而不烂”，红油配16种大料。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A05阳明祠",
+      "A19正新街"
+    ],
+    "reason": "贵阳肠旺面标杆老店，曾获贵阳肠旺面比赛第一名，百度百科载其自称从未开设分店。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/%E8%92%8B%E5%AE%B6%E8%82%A0%E6%97%BA%E9%9D%A2%E9%A6%86",
+      "https://guiyang.city8.com/cater/7yfac074cr1fba3140"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间严重冲突（腾讯跨凌晨、百科与城市吧仅白天）；地址多源不一致（合群路151号/环城北路60号/毓秀街道）；人均腾讯20元、百科13元、城市吧16元，均已记录。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A07",
+      "A18"
+    ]
+  },
+  {
+    "id": "M03",
+    "name": "师赐福肠旺面·辣子鸡（云虹花园店/嘉润路店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市南明区嘉润路2号",
+    "lat": 26.56076,
+    "lon": 106.724351,
+    "signature_dishes": [
+      {
+        "name": "肠旺面",
+        "price": "12元"
+      },
+      {
+        "name": "辣子鸡面",
+        "price": "待核实"
+      },
+      {
+        "name": "小泡菜",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "12元/人",
+    "opening_hours": "07:00-15:30",
+    "local_feature": "约20年老店，汤底层次丰富、醇厚，血旺较嫩，整体偏传统“醇香”路线。",
+    "nearby_attraction_hints": [
+      "A01甲秀楼",
+      "A14贵阳大剧院",
+      "A17青云市集"
+    ],
+    "reason": "老贵阳情怀型肠旺面店，汤底被食客评价为强项，适合嘉润路一带城市漫步。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.dianping.com/review/228079569",
+      "https://www.toutiao.com/w/1850560729406476/"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "腾讯地图人均12元，大众点评显示¥13/人；单品12元来自今日头条到店食客自述。营业时间各源一致。",
+    "nearby_attraction_ids": [
+      "A14",
+      "A17",
+      "A02",
+      "A01",
+      "A12"
+    ]
+  },
+  {
+    "id": "M04",
+    "name": "金牌罗记肠旺面（蔡家街店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市云岩区文昌阁街道中东社区服务中心蔡家街6号（携程：蔡家街18号）",
+    "lat": 26.578423,
+    "lon": 106.717334,
+    "signature_dishes": [
+      {
+        "name": "脆哨肠旺面",
+        "price": "待核实"
+      },
+      {
+        "name": "软哨肠旺面",
+        "price": "待核实"
+      },
+      {
+        "name": "鸡肠旺粉面",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "19元/人",
+    "opening_hours": "腾讯地图/携程/贵州网络广播电视台：07:00-22:00；《早餐中国》/澎湃新闻：07:00-16:30",
+    "local_feature": "上过《早餐中国》，碱水面似车仔面，脆哨、肥肠、血旺、豆芽料足，红油较呛口，本地人爱加醋。",
+    "nearby_attraction_hints": [
+      "A18民生路",
+      "A20太平路",
+      "A03文昌阁",
+      "A19正新街"
+    ],
+    "reason": "与南门口并称贵阳肠旺面两大热门，大众点评必吃榜常客，蔡家街排队名店。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.dianping.com/review/897558390",
+      "https://www.gzstv.com/a/f3e9b3f105bc409d9581d80dc41756d8"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：腾讯地图/携程/贵州台为07:00-22:00，澎湃转《早餐中国》为07:00-16:30；地址腾讯6号、携程18号；人均腾讯19元、携程16元。单品价《早餐中国》报道10元，点评用户13元，故标待核实。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A03",
+      "A19",
+      "A20",
+      "A11"
+    ]
+  },
+  {
+    "id": "M05",
+    "name": "张记老四肠旺面（飞山街店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市云岩区毓秀街道飞山街56-1号（紫林庵地铁站B口步行400米）",
+    "lat": 26.579928,
+    "lon": 106.706976,
+    "signature_dishes": [
+      {
+        "name": "肠旺面",
+        "price": "待核实"
+      },
+      {
+        "name": "卤豆腐",
+        "price": "待核实"
+      },
+      {
+        "name": "脆哨",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "12元/人",
+    "opening_hours": "全天开放（腾讯地图、云岩区融媒体中心公众号均如此显示）",
+    "local_feature": "飞山街人气肠旺面，红油配嫩血旺与肥肠，面条脆韧弹牙，卤豆腐吸满汤汁，脆哨与泡菜被赞。",
+    "nearby_attraction_hints": [
+      "A19正新街",
+      "A18民生路",
+      "A06黔灵山公园"
+    ],
+    "reason": "云岩区融媒体中心推荐的飞山街代表美食，可与飞山街小吃线一并打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://news.qq.com/rain/a/20230808A0546P00"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "腾讯地图人均12元，云岩区融媒体中心公众号称人均9元；两源均标营业时间全天，但早餐店实际时段建议现场核实。",
+    "nearby_attraction_ids": [
+      "A20",
+      "A19",
+      "A11",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M06",
+    "name": "程肠旺（龙井路1号店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市云岩区毓秀街道龙井路1号（近太平路，华西口腔医院对面）",
+    "lat": 26.582041,
+    "lon": 106.711153,
+    "signature_dishes": [
+      {
+        "name": "招牌肠旺面",
+        "price": "12元"
+      },
+      {
+        "name": "辣鸡面",
+        "price": "待核实"
+      },
+      {
+        "name": "卤蛋",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "14元/人",
+    "opening_hours": "07:00-15:00",
+    "local_feature": "1960年程长清在大同街口创立，2018年“程肠旺”面食技艺列入云岩区非物质文化遗产，特色为肠软、哨脆、旺子嫩。",
+    "nearby_attraction_hints": [
+      "A20太平路",
+      "A03文昌阁",
+      "A11喷水池"
+    ],
+    "reason": "贵阳肠旺面老字号代表，本地人口碑向，适合太平路城市漫游顺路打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/%E7%A8%8B%E8%82%A0%E6%97%BA%E9%85%92%E5%AE%B6",
+      "http://m.z35.net/news/47a89999053.html"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均口径不一：腾讯地图14元、百度百科7元、网易号9元；招牌价12元来自本地食客长文。营业时间各源一致为07:00-15:00。",
+    "nearby_attraction_ids": [
+      "A20",
+      "A11",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M07",
+    "name": "筑城大师傅肠旺面（都司路店）",
+    "category": "肠旺面",
+    "address": "贵州省贵阳市南明区中华南路街道都司大道中天商务港1楼5号",
+    "lat": 26.57383,
+    "lon": 106.708895,
+    "signature_dishes": [
+      {
+        "name": "招牌肠旺面",
+        "price": "待核实"
+      },
+      {
+        "name": "加脆哨",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "15元/人",
+    "opening_hours": "07:00-15:00",
+    "local_feature": "面条筋道、血旺嫩滑如豆腐、肥肠软糯，红油色泽红亮，配葱花豆芽。",
+    "nearby_attraction_hints": [
+      "A12甲秀广场",
+      "A01甲秀楼",
+      "A16黔明古寺"
+    ],
+    "reason": "2025年大众点评必吃榜上榜粉面店，都司路核心地段，适合串联甲秀楼游览。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://new.qq.com/rain/a/20250628A04G2Z00",
+      "https://m.city8.com/guiyang/cater/7yfc0s74cfivbdfb39"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "腾讯地图人均15元，城市吧13元；腾讯地图店名为“筑城大师傅肠旺面”，必吃榜稿件写作“筑城大师肠旺面”，电话一致，判为同店。",
+    "nearby_attraction_ids": [
+      "A10",
+      "A16",
+      "A19",
+      "A09",
+      "A18"
+    ]
+  },
+  {
+    "id": "M08",
+    "name": "花溪王记牛肉粉（十字街总店）",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市花溪区阳光街道花阁路137号",
+    "lat": 26.433233,
+    "lon": 106.677113,
+    "signature_dishes": [
+      {
+        "name": "牛肉粉（基础款）",
+        "price": "12元"
+      },
+      {
+        "name": "牛杂粉",
+        "price": "待核实"
+      },
+      {
+        "name": "酸莲花白",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "18元/人",
+    "opening_hours": "腾讯地图：06:00-22:00；旅荐网：06:30-15:00；腾讯新闻：06:30-21:30；花溪旅游公众号：06:30-21:00",
+    "local_feature": "1976年创立，牛骨慢熬清汤，米粉爽滑，卤黄牛肉配酸莲花白与糊辣椒，为花溪牛肉粉标杆。",
+    "nearby_attraction_hints": [
+      "A26花溪公园",
+      "A25花溪十里河滩湿地公园",
+      "A23青岩古镇"
+    ],
+    "reason": "2026寻美贵阳美食地图收录，花溪牛肉粉第一梯队老字号，适合花溪公园与青岩古镇线路。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://news.gzw.net/guiyang/26/1003/35098446.shtml",
+      "https://www.15386.cn/post/174467.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间四源冲突，已全部写入；单品12元为旅荐网基础款参考价，门店当日标价为准。",
+    "nearby_attraction_ids": [
+      "A26",
+      "A25",
+      "A13",
+      "A27",
+      "A24"
+    ]
+  },
+  {
+    "id": "M09",
+    "name": "花溪飞碗牛肉粉（花阔路店）",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市花溪区阳光街道花阁路138号（紧邻王记）",
+    "lat": 26.433378,
+    "lon": 106.677342,
+    "signature_dishes": [
+      {
+        "name": "牛肉粉",
+        "price": "待核实"
+      },
+      {
+        "name": "花溪牛杂粉",
+        "price": "待核实"
+      },
+      {
+        "name": "单碗加筋",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "17元/人",
+    "opening_hours": "腾讯地图/携程/花溪旅游公众号：06:00-21:00；携程攻略旧页：10:00-22:00",
+    "local_feature": "与王记齐名的花溪牛肉粉老店，汤底清爽、花椒香突出，米粉偏粗韧，牛肉分量扎实。",
+    "nearby_attraction_hints": [
+      "A26花溪公园",
+      "A25花溪十里河滩湿地公园",
+      "A23青岩古镇"
+    ],
+    "reason": "2026寻美贵阳美食地图收录，花溪十字街“双雄”之一，本地居民与学生高频打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.ctrip.com/html5/you/foods/33/307677.html",
+      "http://mp.weixin.qq.com/s?__biz=MjM5NDIwNDE3Mg==&mid=2651180108&idx=6&sn=7754fee37c8904676973f7608d1eeb1a"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间：携程攻略旧页10:00-22:00与腾讯地图/携程/公众号06:00-21:00冲突；人均腾讯17元、携程18元。携程“花阔路店”与媒体“花阁路店”为同一店（同门牌138号）。",
+    "nearby_attraction_ids": [
+      "A26",
+      "A25",
+      "A13",
+      "A27",
+      "A24"
+    ]
+  },
+  {
+    "id": "M10",
+    "name": "游伯妈老贵阳牛肉粉（总店）",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市南明区中华南路街道护国路199号名士花园一期1层3-2",
+    "lat": 26.576999,
+    "lon": 106.71742,
+    "signature_dishes": [
+      {
+        "name": "原汤牛肉粉",
+        "price": "待核实"
+      },
+      {
+        "name": "黄焖牛肉粉",
+        "price": "待核实"
+      },
+      {
+        "name": "自制断桥糊辣椒",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "15元/人",
+    "opening_hours": "07:00-22:00",
+    "local_feature": "每日现熬牛骨汤，细粉吸汤顺滑，原汤牛肉粉适合初次体验，配自制糊辣椒与小泡菜。",
+    "nearby_attraction_hints": [
+      "A16黔明古寺",
+      "A01甲秀楼",
+      "A12甲秀广场"
+    ],
+    "reason": "大众点评2025必吃榜入围/上榜商家，腾讯地图评分4.6，护国路一带本地人高频消费。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/%E6%B8%B8%E4%BC%AF%E5%A6%88/63560946",
+      "https://you.ctrip.com/food/lijiang32/120737715-map.html"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "地址多源略有差异（护国路199号名士花园、护国路19号、护国路6号2单元），以品牌百科所列总店地址为准；人均腾讯15元、携程16元；营业时间一致。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A03",
+      "A19",
+      "A12",
+      "A01"
+    ]
+  },
+  {
+    "id": "M11",
+    "name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市南明区尚义路85号",
+    "lat": 26.564219,
+    "lon": 106.709106,
+    "signature_dishes": [
+      {
+        "name": "全牛粉",
+        "price": "待核实"
+      },
+      {
+        "name": "酸粉",
+        "price": "待核实"
+      },
+      {
+        "name": "牛筋牛杂",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "19元/人",
+    "opening_hours": "06:30-14:30",
+    "local_feature": "藏在居民楼下的深巷老店，牛骨慢熬汤底，牛肉炖软，酸粉比细粉更受推荐，配酸莲花白。",
+    "nearby_attraction_hints": [
+      "A10河滨公园",
+      "A01甲秀楼",
+      "A17青云市集"
+    ],
+    "reason": "2025大众点评必吃榜上榜粉面店，2026寻美贵阳美食地图以“翁恒志老贵阳全牛粉”名义收录。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://news.gzw.net/guiyang/26/1003/35098446.shtml",
+      "https://you.ctrip.com/food/2015243/5215004.html"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "腾讯地图人均19元、携程18元；营业时间腾讯地图与今日头条南明美食清单一致为06:30-14:30。",
+    "nearby_attraction_ids": [
+      "A10",
+      "A31",
+      "A09",
+      "A17",
+      "A16"
+    ]
+  },
+  {
+    "id": "M12",
+    "name": "深巷牛肉粉",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市云岩区鲤鱼街吉庆巷15号弄堂",
+    "lat": 26.586767,
+    "lon": 106.700868,
+    "signature_dishes": [
+      {
+        "name": "原汤牛肉粉",
+        "price": "待核实"
+      },
+      {
+        "name": "凉拌牛肚（拌肚皮）",
+        "price": "待核实"
+      },
+      {
+        "name": "酸粉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "23元/人",
+    "opening_hours": "07:00-14:30",
+    "local_feature": "1988年开业，因藏于窄巷得名，清汤牛肉无厚重牛油感，卤牛肚、牛筋、牛皮配折耳根为老饕标配。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A05阳明祠",
+      "A19正新街"
+    ],
+    "reason": "上过纪录片《寻味贵阳》，曾获“贵阳市十大牛肉粉”“贵州省名优牛肉粉”，鲤鱼街口碑老字号。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.gzstv.com/a/f1b658a2d39140b6a4180c794cc2f850",
+      "https://yywenming.gog.cn/jjyy/20220725/20220725_192160.shtml"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均23元来自腾讯地图；公众号报道单碗牛肉粉加凉拌牛肚约20余元，具体单品价未见明确标价。",
+    "nearby_attraction_ids": [
+      "A07",
+      "A20",
+      "A11",
+      "A19",
+      "A06"
+    ]
+  },
+  {
+    "id": "M13",
+    "name": "社会牛肉粉（喷水池店）",
+    "category": "牛肉粉",
+    "address": "贵州省贵阳市云岩区文昌阁街道富水北路39号B-34（另载：富水北路红石街6号、南国花锦巷内）",
+    "lat": 26.583219,
+    "lon": 106.713561,
+    "signature_dishes": [
+      {
+        "name": "牛肉粉",
+        "price": "待核实"
+      },
+      {
+        "name": "牛筋",
+        "price": "待核实"
+      },
+      {
+        "name": "酸菜",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "16元/人",
+    "opening_hours": "腾讯地图：19:00-04:00；城市吧：22:00-03:00；贵阳本地宝：19:00-次日03:30；凤凰网旅游：约23:00出摊",
+    "local_feature": "无固定招牌的夜宵摊，原名“雷记牛肉粉”，当日现卤牛肉、贵阳酸粉，被食客称“夜宵之王”。",
+    "nearby_attraction_hints": [
+      "A11喷水池",
+      "A03文昌阁",
+      "A18民生路"
+    ],
+    "reason": "2026寻美贵阳美食地图收录的喷水池深夜食堂，贵阳夜间市井美食代表。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://travel.ifeng.com/c/7hSZeQvopDw",
+      "https://gy.bendibao.com/meishi/2023127/69616.shtm"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间四源冲突，已全部写入；地址亦有富水北路39号B-34、红石街6号、南国花锦巷内多种说法。出摊与否视老板当日安排，出行前建议核实。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M14",
+    "name": "杨姨妈丝娃娃（飞山街总店）",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市云岩区飞山街171号（百度百科：214-2号；云岩区融媒体：171-173号）",
+    "lat": 26.580273,
+    "lon": 106.70623,
+    "signature_dishes": [
+      {
+        "name": "丝娃娃",
+        "price": "15元"
+      },
+      {
+        "name": "洋芋粑",
+        "price": "待核实"
+      },
+      {
+        "name": "盐菜炒饭",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "33元/人",
+    "opening_hours": "腾讯地图/百度百科/贵阳网：10:00-21:30；云岩区融媒体/腾讯新闻：10:00-22:00",
+    "local_feature": "约40年老店，纯手工烤制面皮、秘制酸辣蘸水，十几种素菜丝配菜可续，脆哨为灵魂。",
+    "nearby_attraction_hints": [
+      "A19正新街",
+      "A18民生路",
+      "A06黔灵山公园"
+    ],
+    "reason": "飞山街老字号丝娃娃代表，2026寻美贵阳美食地图收录，适合与张记老四肠旺面同街打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/杨姨妈丝娃娃（飞山街店）/14245417",
+      "https://news.qq.com/rain/a/20230808A0546P00"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间21:30与22:00两说；门牌171号、171-173号、214-2号多说；单品15元来自大众点评飞山街店用户，另有9元、18元旧价，人均腾讯33元、贵阳网20元。",
+    "nearby_attraction_ids": [
+      "A20",
+      "A19",
+      "A11",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M15",
+    "name": "丝恋丝娃娃（国贸广场店）",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市云岩区中华北路1号国贸广场7楼701-702号",
+    "lat": 26.584561,
+    "lon": 106.711968,
+    "signature_dishes": [
+      {
+        "name": "丝恋丝娃娃（10张饼皮）",
+        "price": "20元"
+      },
+      {
+        "name": "丝娃娃（15张饼皮）",
+        "price": "29.9元"
+      },
+      {
+        "name": "脆哨洋芋粑",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "48元/人",
+    "opening_hours": "腾讯地图：10:30-21:00；公众号/携程点评：11:00-21:30",
+    "local_feature": "红汤丝娃娃代表，发酵小番茄与辣椒熬制红酸汤，配土豆丝、芹菜段等，商场内环境宽敞。",
+    "nearby_attraction_hints": [
+      "A11喷水池",
+      "A03文昌阁",
+      "A18民生路"
+    ],
+    "reason": "大众点评必吃榜上榜商户，非遗小吃认证授牌，游客与本地人双打卡，丝娃娃仪式感强。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://you.ctrip.com/food/guiyang33/78622908-dianping171789196.html",
+      "https://www.gzsilian.com/StoreDetail/24.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间腾讯10:30-21:00与公众号/携程11:00-21:30冲突；人均腾讯48元、小红书攻略56元。品牌官网 gzsilian.com 提供其他分店官方坐标与电话，可作品牌真实性佐证。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M16",
+    "name": "三姨妈丝娃娃",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市云岩区花果园街38号（媒体另载：狮峰路82号/83号省建一公司旁小巷内）",
+    "lat": 26.571747,
+    "lon": 106.695541,
+    "signature_dishes": [
+      {
+        "name": "原汤丝娃娃",
+        "price": "待核实"
+      },
+      {
+        "name": "豆浆",
+        "price": "待核实"
+      },
+      {
+        "name": "自制酸萝卜丝",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "34元/人",
+    "opening_hours": "腾讯地图：10:30-21:00；本地媒体/公众号：11:00-22:00",
+    "local_feature": "1989年起经营的老店，只卖老贵阳风味原汤款，面皮自烙且大，配菜约26种随季节变化。",
+    "nearby_attraction_hints": [
+      "A21花果园湿地公园",
+      "A22花果园购物中心",
+      "A17青云市集"
+    ],
+    "reason": "花果园一带近30年丝娃娃老店，本地人口碑向，皮大菜多是其主要特色。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://guiyang.city8.com/cater/7yf1nv74cdy3b5fc4f",
+      "https://www.toutiao.com/article/6192759610044416514"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间10:30-21:00与11:00-22:00冲突；门牌花果园街38号、狮峰路82号、狮峰路83号7单元1楼多说；人均腾讯34元、城市吧31元。",
+    "nearby_attraction_ids": [
+      "A22",
+      "A21",
+      "A10",
+      "A09",
+      "A16"
+    ]
+  },
+  {
+    "id": "M17",
+    "name": "包整·丝娃娃（甲秀楼景观店）",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市南明区西湖路街道西湖路甲秀新村1栋1单元3楼1号（西湖社区）",
+    "lat": 26.5724,
+    "lon": 106.719497,
+    "signature_dishes": [
+      {
+        "name": "丝娃娃",
+        "price": "20元"
+      },
+      {
+        "name": "茅台火焰酱油饭",
+        "price": "48元"
+      },
+      {
+        "name": "老贵阳豆腐圆子",
+        "price": "3元"
+      },
+      {
+        "name": "都匀毛尖奶茶",
+        "price": "18元"
+      }
+    ],
+    "avg_price": "54元/人",
+    "opening_hours": "腾讯地图详情页：10:00-22:00；贵阳本地宝/公众号：11:00-21:00（21:00-02:00为宵夜）；携程：11:00-16:30、17:00-21:00",
+    "local_feature": "窗外正对甲秀楼，顶楼观景台可观南明河夜景；丝娃娃为开店招牌，并集合贵州九地市小吃。",
+    "nearby_attraction_hints": [
+      "A01甲秀楼",
+      "A02翠微园",
+      "A12甲秀广场"
+    ],
+    "reason": "贵阳小吃集合型景观店，丝娃娃是明星招牌，适合甲秀楼夜游后顺路打卡。",
+    "source_urls": [
+      "https://map.qq.com/m/detail/poi/poid=7940417200971126863",
+      "https://www.guiyang.gov.cn/ztzl/rdzt/ssgysjzc/sxp/sxp_lygl/202308/t20230804_81502804.html",
+      "https://m.gy.bendibao.com/sgh/51153.shtm?s_from=sgh_recom"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间多源冲突，已全部写入；单品价格来自腾讯地图详情页商家菜单。政府漫游指南与公众号人均约50元，腾讯地图人均54元。",
+    "nearby_attraction_ids": [
+      "A01",
+      "A02",
+      "A12",
+      "A16",
+      "A03"
+    ]
+  },
+  {
+    "id": "M18",
+    "name": "清镇热汤丝娃娃（中华中路店）",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市云岩区中华中路148号2单元层1号（携程：中华中路156号）",
+    "lat": 26.582862,
+    "lon": 106.713055,
+    "signature_dishes": [
+      {
+        "name": "热汤丝娃娃",
+        "price": "待核实"
+      },
+      {
+        "name": "酱爆烤肉",
+        "price": "待核实"
+      },
+      {
+        "name": "素炒二块粑",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "32元/人",
+    "opening_hours": "11:00-21:00",
+    "local_feature": "源自清镇的热汤丝娃娃，以热汤蘸料替代冷汤，冬天更适口，配酱爆烤肉与炒粑类。",
+    "nearby_attraction_hints": [
+      "A11喷水池",
+      "A03文昌阁",
+      "A18民生路"
+    ],
+    "reason": "2025必吃榜相关报道推荐的丝娃娃品类代表，市区中华中路即可吃到清镇风味。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://you.ctrip.com/food/zibo536/13218809.html",
+      "http://mp.weixin.qq.com/s?__biz=MjM5MjQ1NTM0MA==&mid=2650638305&idx=1&sn=8db15a3e8fdf7f7f9dcf84667829bb43"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "门牌腾讯148号、携程156号，存在小幅差异；人均腾讯32元、携程34元；营业时间各源一致。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M19",
+    "name": "黄大琴老字号丝娃娃名店",
+    "category": "丝娃娃",
+    "address": "贵州省贵阳市云岩区文昌阁街道省府路贵山苑小区B栋四单元四楼3号（近酸汤鱼）",
+    "lat": 26.579891,
+    "lon": 106.715274,
+    "signature_dishes": [
+      {
+        "name": "丝娃娃",
+        "price": "待核实"
+      },
+      {
+        "name": "脆哨",
+        "price": "待核实"
+      },
+      {
+        "name": "玫瑰绿豆冰粉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "29元/人",
+    "opening_hours": "腾讯地图/携程/马蜂窝：10:00-22:00；贵州都市报“江湖封神榜”：11:00-21:00",
+    "local_feature": "1974年在大西门摆摊起家，40余年老店，每日自制糊辣椒、现烙面皮，强调无添加剂的传统贵阳味。",
+    "nearby_attraction_hints": [
+      "A18民生路",
+      "A03文昌阁",
+      "A20太平路"
+    ],
+    "reason": "贵州都市报联合口碑“江湖封神榜”上榜，老贵阳记忆型丝娃娃店，藏于居民楼四楼。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://you.ctrip.com/food/guiyang33/5209133-sight.html",
+      "https://www.mafengwo.cn/poi/6734606-3-1.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间10:00-22:00与11:00-21:00冲突；人均腾讯29元、携程39元，单品价未见明确标价。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A19",
+      "A03",
+      "A20",
+      "A11"
+    ]
+  },
+  {
+    "id": "M20",
+    "name": "六广门毛阿姨糯米饭（六广门店）",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区沙河街138号（贵州利美康整形外科医院斜对面）",
+    "lat": 26.592171,
+    "lon": 106.710356,
+    "signature_dishes": [
+      {
+        "name": "酱油糯米饭",
+        "price": "待核实"
+      },
+      {
+        "name": "“3+2”（3元饭+2元脆哨）",
+        "price": "5元"
+      },
+      {
+        "name": "脆哨",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "7元/人",
+    "opening_hours": "腾讯地图：05:30-09:30；贵阳晚报公众号：06:00-09:00；贵州都市报：07:00-10:00；XOOTOUR：10:00-22:00",
+    "local_feature": "几十年老摊，东北米加猪油酱油焖蒸，手工捏压增黏，配脆哨、花生、酸萝卜、辣椒与白糖，咸甜交织。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A32黔灵湖",
+      "A05阳明祠"
+    ],
+    "reason": "2026寻美贵阳美食地图收录，贵阳知名度最高的糯米饭摊之一，被称为糯米饭“天花板”。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.thepaper.cn/newsDetail_forward_3080138",
+      "https://news.gzw.net/guiyang/26/1003/35098446.shtml"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间四源严重冲突，已全部写入；“3+2”组合价来自媒体食客自述，基础版另有5元说法；人均腾讯7元。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M21",
+    "name": "友谊路糯米饭",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区普陀路街道友谊路126号（烟厂旁）",
+    "lat": 26.590038,
+    "lon": 106.716115,
+    "signature_dishes": [
+      {
+        "name": "酱油糯米饭",
+        "price": "待核实"
+      },
+      {
+        "name": "糯米饭加哨",
+        "price": "待核实"
+      },
+      {
+        "name": "自制油辣椒",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "10元/人",
+    "opening_hours": "腾讯地图/携程：07:00-13:30；贵阳晚报公众号/十六番：07:00-14:00",
+    "local_feature": "近30年老店，选用黑龙江江米、自炼猪油，只卖酱油糯米饭，粒粒分明，自制油辣椒可单卖。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A11喷水池",
+      "A18民生路"
+    ],
+    "reason": "腾讯新闻与澎湃新闻均推荐的友谊路老店，每天可售100多斤糯米饭。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://news.qq.com/rain/a/20250812A06HJG00",
+      "https://www.thepaper.cn/newsDetail_forward_3080138"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间13:30与14:00两说，已写入；人均腾讯10元，单品价未见明确标价。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A05",
+      "A19",
+      "A18"
+    ]
+  },
+  {
+    "id": "M22",
+    "name": "郭记姐妹糯米饭（正新街摊）",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区正新街同济堂对面铁门门口（腾讯地图POI登记为：民生路1号）",
+    "lat": 26.579036,
+    "lon": 106.714841,
+    "signature_dishes": [
+      {
+        "name": "白糯米饭",
+        "price": "待核实"
+      },
+      {
+        "name": "自制豆浆",
+        "price": "待核实"
+      },
+      {
+        "name": "脆哨",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "10元/人",
+    "opening_hours": "07:00-11:00（贵阳晚报公众号/花花肠子）；腾讯地图未提供营业时间",
+    "local_feature": "1997年起两姐妹经营，一卖糯米饭一卖豆浆，普定糯米纯白软糯，配酸萝卜、榨菜、折耳根、洋芋块。",
+    "nearby_attraction_hints": [
+      "A19正新街",
+      "A18民生路",
+      "A03文昌阁"
+    ],
+    "reason": "正新街老牌早餐摊，多家本地美食合集推荐，适合正新街小吃线打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTY4Nw==&mid=204497187&idx=5&sn=65ba595ec4b54e7e9aa7c9e9b1de28a5",
+      "https://www.toutiao.com/article/4717939893/"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "地址冲突：腾讯POI为民生路1号，多家本地媒体为正新街同济堂对面铁门门口（也有“振兴街”说法）；营业时间仅媒体提供，平台缺失，标待核实。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A19",
+      "A03",
+      "A20",
+      "A11"
+    ]
+  },
+  {
+    "id": "M23",
+    "name": "舒记1997贞丰特色糯米饭馆（宝山北路店）",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区宝山北路师大附中12号（点评另载：宝山北路大口九奶茶旁）",
+    "lat": 26.586082,
+    "lon": 106.719643,
+    "signature_dishes": [
+      {
+        "name": "贞丰糯米饭",
+        "price": "待核实"
+      },
+      {
+        "name": "辣鸡加软哨",
+        "price": "待核实"
+      },
+      {
+        "name": "酸粉/砂锅粉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "9元/人",
+    "opening_hours": "今日头条师大探店：07:00-19:00；携程：07:00-19:30；小红书攻略：07:00-22:30",
+    "local_feature": "1997年开业的贞丰风味老店，糯米油润饱满配腊肉/叉烧、盐菜、折耳根、花生，另有粉面与甜品。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A03文昌阁",
+      "A18民生路"
+    ],
+    "reason": "师大一带90后记忆老店，澎湃新闻与本地探店多次推荐，贞丰糯米饭代表。",
+    "source_urls": [
+      "https://www.poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E8%B4%B5%E9%98%B3/213/",
+      "https://www.dianping.com/review/394440597",
+      "https://you.ctrip.com/food/guiyang33/5209976.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "坐标来自第三方POI数据集poilist.cn（非腾讯地图），经度106.719643、纬度26.586082；营业时间三源冲突；人均点评9元、携程17元、小红书14元，用户提及单品12元。",
+    "nearby_attraction_ids": [
+      "A05",
+      "A11",
+      "A03",
+      "A18",
+      "A20"
+    ]
+  },
+  {
+    "id": "M24",
+    "name": "张记糯米饭（东山巷交通医院巷口）",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区宝山北路东山巷贵州省交通医院巷口",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "白/酱油糯米饭（预包2元、3元）",
+        "price": "2元/3元"
+      },
+      {
+        "name": "引子辣椒脆哨",
+        "price": "待核实"
+      },
+      {
+        "name": "酸萝卜",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "待核实",
+    "opening_hours": "贵阳晚报公众号/今日头条：07:00-09:00；花花肠子：06:30-09:00（周日休息）",
+    "local_feature": "经营20多年的姐妹摊，分白糯与酱油糯两种，用猪板油熬制，提前包好2元/3元团方便赶时间，引子提香。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A05阳明祠",
+      "A04东山寺遗址"
+    ],
+    "reason": "澎湃新闻、今日头条多家糯米饭合集上榜，是贵阳人早餐记忆型老摊。",
+    "source_urls": [
+      "http://mp.weixin.qq.com/s?__biz=MjM5ODYyMTY4Nw==&mid=204497187&idx=5&sn=65ba595ec4b54e7e9aa7c9e9b1de28a5",
+      "http://mp.weixin.qq.com/s?__biz=MzUxNTUwNDQwMg==&mid=2247502613&idx=2&sn=16ec8407fbc13424adc8237eb444e3ef",
+      "http://mp.weixin.qq.com/s?__biz=MjM5NDIwNDE3Mg==&mid=2650888008&idx=2&sn=7fc2977f4a3754b2c538e5bd4f1db748"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "未检索到该摊腾讯地图POI，经纬度留空不估算；营业时间07:00-09:00与06:30-09:00（周日休息）冲突；人均消费未见平台数字，标待核实。 || 微信公众号/凤凰网资料：宝山北路东山巷贵州省交通医院巷口，提前包好2元/3元糯米饭，营业时间7:00-9:00；摊位无地图POI坐标，保持待核实。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M25",
+    "name": "王记糯米饭（八鸽岩路樱花巷口）",
+    "category": "糯米饭",
+    "address": "贵州省贵阳市云岩区八鸽岩路樱花巷口（“卷头发”那家，原六中门口）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "糯米饭",
+        "price": "2元起"
+      },
+      {
+        "name": "加脆哨",
+        "price": "1元"
+      },
+      {
+        "name": "韩记肉饼（可包糯米饭）",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "待核实",
+    "opening_hours": "贵阳晚报公众号：07:00-10:00；凤凰网：07:00-12:00；花花肠子：约06:00-09:00",
+    "local_feature": "30多年老字号，口味“老贵阳”，2元起价、熟客加1元哨子，旁边韩记肉饼可夹糯米饭同吃。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A05阳明祠",
+      "A32黔灵湖"
+    ],
+    "reason": "多家本地美食榜单列为八鸽岩路糯米饭代表，适合与黔灵山公园线路串联。",
+    "source_urls": [
+      "https://inews.ifeng.com/mip/47511601/news.shtml",
+      "https://www.toutiao.com/article/6226552753143005441/",
+      "http://mp.weixin.qq.com/s?__biz=MzUxNTUwNDQwMg==&mid=2247502613&idx=2&sn=16ec8407fbc13424adc8237eb444e3ef"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "未检索到该摊腾讯地图POI，经纬度留空不估算；营业时间三源冲突；人均消费无平台数字，仅知2元起，标待核实。 || 微信公众号/凤凰网资料：八鸽岩路樱花巷口\"卷头发\"那家，2元起价、加1元脆哨，营业时间7:00-12:00；摊位无地图POI坐标，保持待核实。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M26",
+    "name": "雷家豆腐圆子（省府西路总店）",
+    "category": "豆腐圆子/恋爱豆腐果",
+    "address": "贵州省贵阳市云岩区毓秀街道人民剧院省府西路26号109室",
+    "lat": 26.580017,
+    "lon": 106.711868,
+    "signature_dishes": [
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      },
+      {
+        "name": "酸汤饭",
+        "price": "待核实"
+      },
+      {
+        "name": "水果冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "豆腐干丝",
+        "price": "3元"
+      }
+    ],
+    "avg_price": "15元/人",
+    "opening_hours": "腾讯地图：08:30-22:30；本地美食稿（省府西路7号老址）：08:00-20:00",
+    "local_feature": "始创于清同治年间（1864/1874年两种说法）的百年老字号，2019年列入第五批省级非物质文化遗产代表性项目名录。以酸汤豆腐捏成椭圆圆子油炸，外壳酥脆、内里蜂窝状，灌入折耳根、酸萝卜等调制的糊辣椒水食用。",
+    "nearby_attraction_hints": [
+      "A03文昌阁",
+      "A01甲秀楼",
+      "A19正新街"
+    ],
+    "reason": "腾讯地图评分4.4、人均15元，是贵阳豆腐圆子最具代表性的老字号；省府西路总店位于老城核心，适合与文昌阁、甲秀楼串联打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.dianping.com/review/465425958",
+      "https://k.sina.com.cn/article_7857201856_1d45362c00190825k2.html"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "地址存在新旧两套：腾讯地图为省府西路26号109室（总店），澎湃/公众号美食稿为省府西路7号，另有二七路小吃街、荔星店（富水南路196号）、瑞金北路145号等分店；营业时间亦不一致。创建年份有1864年与1874年两种公开说法。",
+    "nearby_attraction_ids": [
+      "A19",
+      "A20",
+      "A11",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M27",
+    "name": "雷家豆腐圆子（文昌南路店）",
+    "category": "豆腐圆子/恋爱豆腐果",
+    "address": "贵州省贵阳市南明区中山东路128号神东大厦2层",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      },
+      {
+        "name": "酸汤饭",
+        "price": "待核实"
+      },
+      {
+        "name": "春卷",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "23元/人",
+    "opening_hours": "城市吧：周一至周日 10:00-21:00",
+    "local_feature": "雷家豆腐圆子连锁分店，城市吧标注营业10:00-21:00、人均23元，点评关键词含“老店、现点现做、回头客”，靠近万东桥与贵州中医药大学。",
+    "nearby_attraction_hints": [
+      "A03文昌阁",
+      "A05阳明祠",
+      "A11喷水池"
+    ],
+    "reason": "与省府西路总店同品牌但地址不同、人均不同（23元 vs 15元），可作为文昌阁片区的豆腐圆子打卡点；城市吧明确给出营业时间与人均。",
+    "source_urls": [
+      "https://m.city8.com/guiyang/cater/7yfkns74cic7b22de9",
+      "http://mp.weixin.qq.com/s?__biz=MzAxNDIzMTQ5OQ==&mid=2454085804&idx=1&sn=23ae54fbb5cefc2e2a1eda5f8ab906b8",
+      "https://www.dianping.com/review/418992963"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "WebSearch未返回该分店腾讯地图结构化POI，故经纬度为null；人均23元来自城市吧，与省府西路总店腾讯地图15元不同，已分别记录。 || 补充核实：城市吧显示中山东路128号神东大厦2层、10:00-21:00、人均23元；大众点评用户人均18-25元、传统豆腐圆子9元4个；360地图另记中山东路203号，地址冲突，保持待核实。未找到POI坐标。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M28",
+    "name": "席家豆腐圆子",
+    "category": "豆腐圆子/恋爱豆腐果",
+    "address": "贵州省贵阳市云岩区交通街13号（地铁1号线中山西路站A口步行约390米）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "豆腐圆子",
+        "price": "1.5元/个"
+      },
+      {
+        "name": "折耳根辣椒蘸水",
+        "price": "待核实"
+      },
+      {
+        "name": "臭豆腐",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "6元/人",
+    "opening_hours": "贵阳好好吃公众号：10:00-18:30；花花肠子公众号：09:00-19:00",
+    "local_feature": "扎根交通街二十余年的街巷老店，现做现炸，豆腐泥手工搓圆，外壳酥脆、内里软嫩；灵魂是折耳根、酸萝卜丁、糊辣椒、葱花、蒜末调制的蘸水。",
+    "nearby_attraction_hints": [
+      "A11喷水池",
+      "A18民生路",
+      "A01甲秀楼"
+    ],
+    "reason": "公众号探店给出人均6元、豆腐圆子1.5元/个的明确价格，是老城核心区高性价比豆腐圆子代表，适合喷水池—交通街漫步。",
+    "source_urls": [
+      "http://mp.weixin.qq.com/s?__biz=MzY5NTQxMzA1MA==&mid=2247496813&idx=1&sn=be24ae2dd1fc8812924ceb04c0d599c6",
+      "http://mp.weixin.qq.com/s?__biz=MjM5NDIwNDE3Mg==&mid=2650890041&idx=1&sn=902b4be24c15b0dc6c45f78933d2a4a2"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：10:00-18:30 与 09:00-19:00 并存。WebSearch未返回腾讯地图结构化POI，经纬度null。公众号价目图OCR含糊，1.5元/个取自“买10送1”价目信息。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M29",
+    "name": "何家豆腐圆子",
+    "category": "豆腐圆子/恋爱豆腐果",
+    "address": "贵州省贵阳市云岩区毓秀路北横巷28号（金辉大厦对面）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      },
+      {
+        "name": "炸春卷",
+        "price": "待核实"
+      },
+      {
+        "name": "辣椒蘸水",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "5元/人",
+    "opening_hours": "花花肠子公众号：10:00-18:30；另一公众号：11:00-19:00",
+    "local_feature": "1994年开始经营的二十余年老店，用织金酸汤豆腐配四川大红袍花椒、海南黑胡椒、广西八角，圆子紧实厚实；炸春卷以粉丝、肉末、香菇为馅。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A11喷水池",
+      "A18民生路"
+    ],
+    "reason": "澎湃新闻《来贵阳必吃的30种标志性美食》与本地美食号共同推荐的豆腐圆子老店，人均约5元，适合六广门—毓秀路老城漫步。",
+    "source_urls": [
+      "http://mp.weixin.qq.com/s?__biz=MzUxNTUwNDQwMg==&mid=2247508321&idx=4&sn=faf4c2d3af7f4cf7b2d301d127235e21",
+      "http://mp.weixin.qq.com/s?__biz=MjM5NDUwMzY2MA==&mid=203184351&idx=3&sn=942681083e745fe96bc55ff996be0bcc",
+      "https://www.thepaper.cn/newsDetail_forward_3309684"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突（10:00-18:30 / 11:00-19:00）。人均5元来自贵州广电深巷美食报道，非平台POI；WebSearch未返回腾讯地图结构化POI，经纬度null。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M30",
+    "name": "简记恋爱豆腐果",
+    "category": "豆腐圆子/恋爱豆腐果",
+    "address": "贵州省贵阳市南明区油榨街花鸟市场古玩城（卖宠物区、鲜肉饼旁）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "恋爱豆腐果",
+        "price": "2-3元/个"
+      },
+      {
+        "name": "贵阳辣椒水蘸料",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "待核实",
+    "opening_hours": "花花肠子公众号：09:00-20:00",
+    "local_feature": "简爷爷和简婆婆经营三十余年的摊档，从3分钱卖到2元；每天由二戈寨送新鲜酸汤豆腐，自行加工后炭火烤制，辣椒水用贵阳辣椒，香辣可口。",
+    "nearby_attraction_hints": [
+      "A04东山寺遗址",
+      "A31二七路小吃街",
+      "A14贵阳大剧院"
+    ],
+    "reason": "澎湃新闻、界面新闻、贵阳本地公众号多次列入“贵阳必吃恋爱豆腐果”，是三十余年老摊，适合油榨街花鸟市场—二七路小吃街串联。",
+    "source_urls": [
+      "https://www.thepaper.cn/newsDetail_forward_3309684",
+      "http://mp.weixin.qq.com/s?__biz=MjM5NDIwNDE3Mg==&mid=206960760&idx=2&sn=0e217097b8f18a5901042df237651aa1",
+      "https://m.jiemian.com/article/2297355_toutiao.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "摊位制店铺，WebSearch未返回腾讯地图结构化POI，经纬度与人均消费均缺失（avg_price记待核实）；单品2-3元/个来自本地美食稿，营业时间仅单一来源。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M31",
+    "name": "老凯俚酸汤鱼（省府店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市云岩区文昌阁街道省府路12号（省府路石板街，近贵山大酒店）",
+    "lat": 26.580321,
+    "lon": 106.715158,
+    "signature_dishes": [
+      {
+        "name": "江团酸汤鱼",
+        "price": "待核实"
+      },
+      {
+        "name": "黄辣丁",
+        "price": "待核实"
+      },
+      {
+        "name": "小米渣",
+        "price": "待核实"
+      },
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "82元/人",
+    "opening_hours": "腾讯地图：09:30-23:30；百度百科：10:00-22:30；品牌百科：11:00-00:30；携程/Trip.com：10:00-22:30",
+    "local_feature": "1993年创立的贵州老字号，酸汤技艺承接贵阳市非物质文化遗产“丁氏苗族传统酸汤”，用野生小番茄（毛辣果）、木姜子发酵红酸汤，鱼现杀现做，店内苗寨风格装饰并常有民族歌舞表演。",
+    "nearby_attraction_hints": [
+      "A03文昌阁",
+      "A01甲秀楼",
+      "A19正新街"
+    ],
+    "reason": "腾讯地图评分4.7、人均82元，是贵阳酸汤鱼标杆老店；省府路石板街店为品牌首选门店，紧邻文昌阁与甲秀楼，适合城市漫步正餐。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/%E8%80%81%E5%87%AF%E4%BF%9A%E9%85%B8%E6%B1%A4%E9%B1%BC%EF%BC%88%E7%9C%81%E5%BA%9C%E5%BA%97%EF%BC%89/14245495",
+      "https://tw.trip.com/restaurant/china/guiyang/detail/lao-kai-li-suantang-yu-shengfu-11358890/"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间多源冲突：腾讯09:30-23:30、百度百科10:00-22:30、品牌百科11:00-00:30、Trip 10:00-22:30。地址细写有省府路12号与省府北街55号1层12号两种；人均腾讯82元、百度百科79元、品牌百科约80元，均已记录。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A19",
+      "A20",
+      "A03",
+      "A11"
+    ]
+  },
+  {
+    "id": "M32",
+    "name": "老凯俚酸汤鱼（鸿通城店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市南明区遵义路街道解放路100号鸿通城购物中心F4",
+    "lat": 26.557907,
+    "lon": 106.70847,
+    "signature_dishes": [
+      {
+        "name": "酸汤鱼",
+        "price": "待核实"
+      },
+      {
+        "name": "小米渣",
+        "price": "待核实"
+      },
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      },
+      {
+        "name": "洋芋饭",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "74元/人",
+    "opening_hours": "腾讯地图：10:00-22:00；百度百科：09:30-21:30",
+    "local_feature": "老凯俚酸汤鱼在鸿通城的门店，装修突破传统民族风、融入时尚元素，半开放式落地窗；招牌红酸汤鱼现杀现做，配木姜子蘸水。",
+    "nearby_attraction_hints": [
+      "A31二七路小吃街",
+      "A10河滨公园",
+      "A01甲秀楼"
+    ],
+    "reason": "腾讯地图评分4.3、人均74元，位于鸿通城购物中心并与二七路小吃街相邻，是与小吃街串联的酸汤鱼正餐选择。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://baike.baidu.com/item/老凯俚酸汤鱼(鸿通城店)/14211191",
+      "https://m.city8.com/guiyang/cater/7yfbmg74c32pb30206"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：腾讯10:00-22:00、百度百科09:30-21:30。楼层表述冲突：腾讯/城市吧为解放路100号鸿通城F4，百度百科为解放路395号鸿通城购物中心2楼海洋馆旁。人均腾讯74元、百度百科71元、城市吧109元，均已记录。",
+    "nearby_attraction_ids": [
+      "A31",
+      "A17",
+      "A10",
+      "A09",
+      "A14"
+    ]
+  },
+  {
+    "id": "M33",
+    "name": "贵厨酸汤牛肉（小十字店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市南明区中山东路40号银座商务大厦裙楼2层2-6至2-20、2-24至2-30号",
+    "lat": 26.577457,
+    "lon": 106.7158,
+    "signature_dishes": [
+      {
+        "name": "秘制红酸汤",
+        "price": "22元"
+      },
+      {
+        "name": "鲜牛腩肉（半斤）",
+        "price": "39元"
+      },
+      {
+        "name": "牛杂",
+        "price": "39元"
+      },
+      {
+        "name": "鲜毛肚",
+        "price": "39元"
+      },
+      {
+        "name": "苗家黑豆花",
+        "price": "12元"
+      },
+      {
+        "name": "苗家糯米饭",
+        "price": "16元"
+      },
+      {
+        "name": "自助蔬菜米饭蘸水",
+        "price": "8元/位"
+      }
+    ],
+    "avg_price": "67元/人",
+    "opening_hours": "腾讯地图：10:30-00:30；Trip.com：10:30-次日00:30；探店公众号：10:30-00:30",
+    "local_feature": "连续多年大众点评必吃榜门店，酸汤底配木姜子油，主打现切贵州黄牛牛肉；蔬菜、水果、米饭、蘸水自助包含在餐位费内，靠文昌阁约300米、甲秀楼约1公里。",
+    "nearby_attraction_hints": [
+      "A03文昌阁",
+      "A01甲秀楼",
+      "A11喷水池"
+    ],
+    "reason": "腾讯地图评分4.8、人均67元，单品价格由探店公众号逐项给出，营业到凌晨，适合晚班机前后与文昌阁—甲秀楼夜游衔接。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "http://mp.weixin.qq.com/s?__biz=MzA5MDY4NzQ2Mw==&mid=2247490308&idx=1&sn=0b30d86e77e38d14eb945599a6c42296",
+      "https://hk.trip.com/restaurant/china/guiyang/detail/restaurant-135313155"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均多源浮动：腾讯67元、探店公众号2位约74元、大众点评用户90元（丰俭由人）。商家在大众点评有回应自述主打“量足新鲜的牛肉”和“秘制特色酸汤”；营业时间各源一致。",
+    "nearby_attraction_ids": [
+      "A18",
+      "A19",
+      "A03",
+      "A20",
+      "A12"
+    ]
+  },
+  {
+    "id": "M34",
+    "name": "贵厨酸汤牛肉（花果园国际中心店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市南明区湘雅街道花果园大街贵阳国际中心3号A座负一层50号商铺",
+    "lat": 26.561172,
+    "lon": 106.685899,
+    "signature_dishes": [
+      {
+        "name": "酸汤牛肉",
+        "price": "待核实"
+      },
+      {
+        "name": "烤青岩豆腐",
+        "price": "待核实"
+      },
+      {
+        "name": "红糖糍粑",
+        "price": "待核实"
+      },
+      {
+        "name": "牛黄金",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "73元/人",
+    "opening_hours": "腾讯地图：10:00-24:00；Trip.com：10:00-次日00:30；火锅节官方稿：10:00-24:00",
+    "local_feature": "大众点评必吃榜常客，苗家红酸汤以野生毛辣果发酵，牛肉现切；自助区有山野菜与应季水果，设包间与宝宝椅，停车免费。",
+    "nearby_attraction_hints": [
+      "A21花果园湿地公园",
+      "A22花果园购物中心",
+      "A10河滨公园"
+    ],
+    "reason": "腾讯地图评分4.8、人均73元，位于花果园国际中心，适合与花果园湿地公园、购物中心串联；贵阳文旅火锅节官方稿亦收录。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.toutiao.com/article/7705422533906006543",
+      "https://qa.trip.com/restaurant/china/guiyang/detail/gui-chu-31519608/"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均腾讯73元、火锅节稿60–70元、点评用户50–80元不等；同址另有“贵厨酸汤牛肉（榜单旗舰店）”标注负一层48号后广场，门牌号与店名略有差异，已分别按POI名称记录。",
+    "nearby_attraction_ids": [
+      "A21",
+      "A22",
+      "A10",
+      "A31",
+      "A09"
+    ]
+  },
+  {
+    "id": "M35",
+    "name": "亮欢寨快活林酸汤鱼酸汤牛肉火锅店（甲秀楼店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市南明区曹状元街6号（邮电大楼后街，贝斯特动物医院西隔一家门店）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "非遗红酸汤鱼",
+        "price": "待核实"
+      },
+      {
+        "name": "黄辣丁",
+        "price": "待核实"
+      },
+      {
+        "name": "江团",
+        "price": "待核实"
+      },
+      {
+        "name": "酸汤牛肉",
+        "price": "待核实"
+      },
+      {
+        "name": "豆腐圆子",
+        "price": "待核实"
+      },
+      {
+        "name": "凉拌米豆腐",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "88元/人",
+    "opening_hours": "Trip.com：10:30-21:30；大众点评用户人均60-150元不等",
+    "local_feature": "亮欢寨创立于1986年（原以“快活林”为名），酸汤鱼制作技艺为省级非物质文化遗产；苗侗风格装修，有高山流水敬酒、歌舞表演与打糍粑互动。",
+    "nearby_attraction_hints": [
+      "A01甲秀楼",
+      "A02翠微园",
+      "A16黔明古寺"
+    ],
+    "reason": "携程/去哪儿/大众点评多平台收录甲秀楼旁门店，人均约88元；商家在点评回应中自述“创立32年贵州品牌餐饮亮欢寨”，适合甲秀楼夜景后用餐。",
+    "source_urls": [
+      "https://touch.go.qunar.com/poi/6373580",
+      "https://you.ctrip.com/food/guiyang33/5214242-dianping.html",
+      "https://www.dianping.com/review/453088178"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "WebSearch以店名查询腾讯地图仅返回息烽县同名行政地名，未返回本店结构化POI，故经纬度null。人均去哪儿/携程88元，点评用户60元、100元、150元浮动；营业时间以Trip.com 10:30-21:30为准。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M36",
+    "name": "亮欢寨酸汤鱼（沙冲路店）",
+    "category": "酸汤鱼/酸汤牛肉",
+    "address": "贵州省贵阳市南明区后巢乡沙冲南路158号三五厂宿舍区（总后八医院旁）",
+    "lat": null,
+    "lon": null,
+    "signature_dishes": [
+      {
+        "name": "酸汤鱼",
+        "price": "待核实"
+      },
+      {
+        "name": "冰米酒",
+        "price": "待核实"
+      },
+      {
+        "name": "小米竹筒",
+        "price": "待核实"
+      },
+      {
+        "name": "苗家长豆角",
+        "price": "待核实"
+      },
+      {
+        "name": "黄金小米渣",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "101元/人",
+    "opening_hours": "Trip.com：10:30-21:30；马蜂窝：09:00-21:00；XOOTOUR：10:00-22:00",
+    "local_feature": "亮欢寨在贵阳规模较大的苗家酸汤鱼门店，庭院式吊脚楼建筑，门口水车、苗家服饰迎宾，晚间有苗族歌舞与高山流水敬酒；酸汤鱼用省级非遗工艺。",
+    "nearby_attraction_hints": [
+      "A10河滨公园",
+      "A17青云市集",
+      "A01甲秀楼"
+    ],
+    "reason": "马蜂窝标注4.9分“必去推荐”，人均101元；是亮欢寨品牌在沙冲路的独立门店，距甲秀楼约3.8公里、青云市集约2.9公里。",
+    "source_urls": [
+      "https://tw.trip.com/restaurant/china/guiyang/detail/lianghuanzhaisuan-soup-fish-11359413/",
+      "https://m.mafengwo.cn/nb/public/sharejump.php?id=19525&poi_type_id=1&type=3",
+      "https://www.xootour.com/zh-TW/china/guiyang/food/96298"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：Trip.com 10:30-21:30、马蜂窝09:00-21:00、XOOTOUR 10:00-22:00。人均冲突：马蜂窝101元、去哪儿107元、XOOTOUR 73元、今日头条家庭稿90–120元。WebSearch未返回腾讯地图结构化POI，经纬度null。",
+    "nearby_attraction_ids": []
+  },
+  {
+    "id": "M37",
+    "name": "一烙锅（盐务街店）",
+    "category": "洋芋粑/烙锅",
+    "address": "贵州省贵阳市云岩区盐务街5号（贵医地铁站A口步行260米，近俞记汤圆）",
+    "lat": 26.595881,
+    "lon": 106.712127,
+    "signature_dishes": [
+      {
+        "name": "洋芋粑",
+        "price": "待核实"
+      },
+      {
+        "name": "牛肉",
+        "price": "待核实"
+      },
+      {
+        "name": "板筋",
+        "price": "待核实"
+      },
+      {
+        "name": "盐菜脆哨饭",
+        "price": "待核实"
+      },
+      {
+        "name": "黄粑",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "54元/人",
+    "opening_hours": "腾讯地图：11:30-03:00；贵阳网/城市吧/Trip.com：10:00-02:00（Trip为11:30-次日02:00）",
+    "local_feature": "深耕贵阳三十年的烙锅品牌总店，2025年大众点评必吃榜入榜；中间凸起的砂锅烙制牛肉、板筋、洋芋粑，蘸水香辣过瘾，明档现点现烙。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A32黔灵湖",
+      "A08贵州省博物馆"
+    ],
+    "reason": "腾讯地图评分4.7、人均54元，是贵阳烙锅老大哥与必吃榜门店；盐务街本身为本地人熟知的宝藏美食街，适合与黔灵山公园串联。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.gywb.cn/system/2023/06/04/072424392.shtml",
+      "https://m.city8.com/guiyang/cater/7yfeje74cwe4b6deee"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：腾讯11:30-03:00，贵阳网与城市吧10:00-02:00，Trip.com 11:30-次日02:00。人均腾讯54元、城市吧61元、Trip约20–21元，均已记录。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A05",
+      "A18"
+    ]
+  },
+  {
+    "id": "M38",
+    "name": "大胖刘烙锅（煤矿村全国总店）",
+    "category": "洋芋粑/烙锅",
+    "address": "贵州省贵阳市云岩区旭东路西霞小区大门对面120号",
+    "lat": 26.586604,
+    "lon": 106.723342,
+    "signature_dishes": [
+      {
+        "name": "安顺小肠",
+        "price": "待核实"
+      },
+      {
+        "name": "秘制坨坨肉",
+        "price": "待核实"
+      },
+      {
+        "name": "洋芋鸡蛋饼",
+        "price": "待核实"
+      },
+      {
+        "name": "招牌活油酸汤蘸水",
+        "price": "待核实"
+      },
+      {
+        "name": "鸡皮",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "64元/人",
+    "opening_hours": "腾讯地图：00:00-24:00（24小时）；《2025贵阳不夜城美食地图》：24小时营业；XOOTOUR：10:00-22:00",
+    "local_feature": "2014年创立的居民楼下老牌烙锅，2025大众点评必吃榜与云岩区政府官方推荐门店；安顺小肠铁板烤出油脂香气，活油蘸水种类任选，分量扎实。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A05阳明祠",
+      "A11喷水池"
+    ],
+    "reason": "腾讯地图评分4.7、人均64元，是贵阳宵夜烙锅代表，被新浪《2025贵阳不夜城美食地图》与云岩区人民政府官网共同收录。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.yunyan.gov.cn/wcyy/cyyy/mwzs/202611/t20261112_91098622.html",
+      "https://k.sina.com.cn/article_1732185293_673f0ccd0010163pm.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间严重冲突：腾讯地图与不夜城地图为24小时，XOOTOUR为10:00-22:00。人均腾讯64元、不夜城地图59元、XOOTOUR 60元。腾讯POI名称为“大胖刘烙锅（煤矿村店）”，官方稿称“煤矿村全国总店”，地址指向同一处。",
+    "nearby_attraction_ids": [
+      "A05",
+      "A03",
+      "A04",
+      "A18",
+      "A11"
+    ]
+  },
+  {
+    "id": "M39",
+    "name": "王幺孃老字号洋芋粑店",
+    "category": "洋芋粑/烙锅",
+    "address": "贵州省贵阳市白云区都拉营街道汇通路都拉营农工商大院内（138县道附近、车辆厂附近）",
+    "lat": 26.682283,
+    "lon": 106.730281,
+    "signature_dishes": [
+      {
+        "name": "洋芋粑",
+        "price": "3元/个"
+      },
+      {
+        "name": "炒三丝双加",
+        "price": "18元"
+      },
+      {
+        "name": "鸡皮",
+        "price": "20元"
+      },
+      {
+        "name": "牛肉",
+        "price": "28元"
+      }
+    ],
+    "avg_price": "26元/人",
+    "opening_hours": "腾讯地图：11:00-15:00；人民日报客户端：11:00-15:00；大众点评探店/Trip.com：11:00-14:00左右（卖完即关）",
+    "local_feature": "开业三十余年的洋芋粑老字号，只做中午档；纯手工洋芋粑不掺淀粉，口感软糯“溏心”，蘸碟配独家辣椒面、甜面酱与泡萝卜蓉；实为传统贵阳烙锅形式。",
+    "nearby_attraction_hints": [
+      "A28观山湖公园",
+      "A15贵州省地质博物馆",
+      "A06黔灵山公园"
+    ],
+    "reason": "腾讯地图评分4.3、人均26元，人民日报客户端与澎湃新闻均报道其为白云区洋芋粑界老字号，洋芋粑3元/个性价比高。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.peopleapp.com/rmharticle/30013687354",
+      "https://m.dianping.com/ugcdetail/225351314?bizType=29"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "人均冲突：腾讯26元，点评探店约50元/人，Trip评论30–50元。营业时间冲突：11:00-15:00 与 11:00-14:00左右（卖完关门）。",
+    "nearby_attraction_ids": [
+      "A30",
+      "A08",
+      "A06",
+      "A32",
+      "A07"
+    ]
+  },
+  {
+    "id": "M40",
+    "name": "江湖夜烙锅",
+    "category": "洋芋粑/烙锅",
+    "address": "贵州省贵阳市云岩区富水北路天富公寓101号4栋1单元1层2（富水北路37号社会牛肉粉旁）",
+    "lat": 26.583022,
+    "lon": 106.713271,
+    "signature_dishes": [
+      {
+        "name": "脆哨洋芋粑",
+        "price": "待核实"
+      },
+      {
+        "name": "爆浆小豆腐",
+        "price": "待核实"
+      },
+      {
+        "name": "秘制牛肉",
+        "price": "待核实"
+      },
+      {
+        "name": "包皮五花肉",
+        "price": "待核实"
+      },
+      {
+        "name": "江湖水花酒",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "67元/人",
+    "opening_hours": "大众点评：16:00-02:00；公众号团购：17:00-02:00；携程：17:00起",
+    "local_feature": "藏在社会牛肉粉旁深巷的烙锅店，荤菜21种、素菜22种，菜品先油炸或炒熟再上烙锅保温；蘸水分特制沾水与秘制辣椒面两种，可配冰粉绿豆汤或水花酒。",
+    "nearby_attraction_hints": [
+      "A11喷水池",
+      "A03文昌阁",
+      "A18民生路"
+    ],
+    "reason": "大众点评评分3.9、显示¥67/人，推荐菜含脆哨洋芋粑与爆浆小豆腐；位于喷水池商圈深巷，适合夜宵烙锅打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.dianping.com/shop/130168298",
+      "https://you.ctrip.com/food/guiyang33/72778127.html"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：点评16:00-02:00、团购公众号17:00-02:00、携程17:00起。人均冲突：大众点评¥67/人、携程¥56/人、点评探店约50元。腾讯POI地址与点评/携程门牌号表述不同，实为同一处。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M41",
+    "name": "陈姨妈烤肉店",
+    "category": "烤肉/烧烤",
+    "address": "贵州省贵阳市云岩区飞山街92号（腾讯地图POI：金梭巷贵州中医药大学第二附属医院附近）",
+    "lat": 26.579807,
+    "lon": 106.707227,
+    "signature_dishes": [
+      {
+        "name": "铁签牛肉串",
+        "price": "待核实"
+      },
+      {
+        "name": "牛筋串",
+        "price": "待核实"
+      },
+      {
+        "name": "现拌辣椒水",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "90元/人",
+    "opening_hours": "腾讯新闻/贵阳网：周一至周日 11:00-19:00",
+    "local_feature": "开了四十年的贵阳铁签烤肉老店，牛肉、牛筋烤得香辣焦嫩，辣椒水每天现拌；100串起卖，被称“贵阳最拽老太太的爱马仕烤肉”。",
+    "nearby_attraction_hints": [
+      "A03文昌阁",
+      "A11喷水池",
+      "A06黔灵山公园"
+    ],
+    "reason": "腾讯新闻《谁的DNA动了？说起贵阳宝藏美食，怎么能少了飞山街！》与贵阳网均明确指出飞山街92号、11:00-19:00、人均90元左右，是飞山街烤肉代表。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://news.qq.com/rain/a/20230808A0546P00",
+      "https://www.gywb.cn/system/2024/04/30/104380255.shtml"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "地址表述差异：腾讯新闻与贵阳网为飞山街92号；腾讯地图POI为“金梭巷贵州中医药大学第二附属医院”，位于同一片区，经纬度按POI记录。贵阳网人均写“丰俭由人”，90元来自腾讯新闻。",
+    "nearby_attraction_ids": [
+      "A20",
+      "A19",
+      "A11",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M42",
+    "name": "丫头烤肉（松山路店）",
+    "category": "烤肉/烧烤",
+    "address": "贵州省贵阳市云岩区乌金路智慧龙城拆迁安置房1号楼半负1层5号（松山路智慧龙城一栋）",
+    "lat": 26.570904,
+    "lon": 106.690755,
+    "signature_dishes": [
+      {
+        "name": "铁签烤肉串",
+        "price": "1.2元/串"
+      },
+      {
+        "name": "折耳根蘸水",
+        "price": "2元/份"
+      },
+      {
+        "name": "脆哨炒饭",
+        "price": "待核实"
+      },
+      {
+        "name": "玫瑰冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "烤黄喉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "65元/人",
+    "opening_hours": "腾讯地图：周一至周四17:30-02:00，周五至周日17:00-02:30；大众点评：17:30-02:30",
+    "local_feature": "2025大众点评必吃榜入榜门店，自助式铁签烤肉：店员烤好后端大盘巡桌，顾客按需自取、最后数签结账；折耳根蘸水与糟辣椒蛋炒饭是招牌。",
+    "nearby_attraction_hints": [
+      "A21花果园湿地公园",
+      "A22花果园购物中心",
+      "A10河滨公园"
+    ],
+    "reason": "腾讯地图评分4.4、人均65元，是贵阳铁签烤肉人气店与必吃榜商户；1.2元/串的价格由探店笔记明确给出，适合花果园片区夜宵。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://you.ctrip.com/food/zibo536/13214523.html",
+      "https://m.dianping.com/discovery/1669592314"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均腾讯65元、携程67元、点评62–70元浮动；单串价格1.2元来自2024年点评探店笔记，可能已变动。营业时间按腾讯地图分工作日/周末记录。",
+    "nearby_attraction_ids": [
+      "A22",
+      "A21",
+      "A10",
+      "A09",
+      "A31"
+    ]
+  },
+  {
+    "id": "M43",
+    "name": "马老三烤吧（兴关路店）",
+    "category": "烤肉/烧烤",
+    "address": "贵州省贵阳市南明区兴关路街道兴关北巷与兴关路交叉口正东方向45米左右（兴关巷25号1幢第三间）",
+    "lat": 26.563333,
+    "lon": 106.713494,
+    "signature_dishes": [
+      {
+        "name": "烤鸡爪",
+        "price": "待核实"
+      },
+      {
+        "name": "烤牛筋",
+        "price": "待核实"
+      },
+      {
+        "name": "麻辣牛肉串",
+        "price": "待核实"
+      },
+      {
+        "name": "脆哨饭",
+        "price": "待核实"
+      },
+      {
+        "name": "铁签烤肉配折耳根蘸料",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "68元/人",
+    "opening_hours": "腾讯地图：17:00-02:00；南明文旅稿：17:00-次日02:00；城市吧：17:00-01:00",
+    "local_feature": "开了约40年的老字号烧烤，从路边摊做起；鲜牛肉现切现串、炭火烤制，烤好后巡桌由客人自选、数签结账，铁签烤肉配折耳根蘸料，另有爆炒脑花、烤鸡。",
+    "nearby_attraction_hints": [
+      "A17青云市集",
+      "A01甲秀楼",
+      "A14贵阳大剧院"
+    ],
+    "reason": "腾讯地图评分4.4、人均68元，新浪转载南明文旅官方推荐门店；位于兴关路夜宵带，适合与青云市集、甲秀楼夜游串联。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.sina.cn/news/detail/5356554761011228.html",
+      "https://m.city8.com/guiyang/cater/7yffmm74c794b47c3f"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：腾讯17:00-02:00、南明文旅17:00-次日02:00、城市吧17:00-01:00。人均腾讯68元、城市吧57元、Trip约63元。地址多版本：腾讯为兴关北巷与兴关路交叉口，文旅/Trip为兴关巷25号1幢第三间，城市吧为兴关路北巷19号。",
+    "nearby_attraction_ids": [
+      "A17",
+      "A09",
+      "A14",
+      "A31",
+      "A16"
+    ]
+  },
+  {
+    "id": "M44",
+    "name": "鸡鸣三生·上树烤鸡（黔灵东路店）",
+    "category": "烤肉/烧烤",
+    "address": "贵州省贵阳市云岩区黔灵东路21号1栋111号（云岩区政府与腾讯新闻稿写作黔灵东路82号）",
+    "lat": 26.587121,
+    "lon": 106.714907,
+    "signature_dishes": [
+      {
+        "name": "炭火烤鸡",
+        "price": "待核实"
+      },
+      {
+        "name": "追加鸡冠",
+        "price": "20余元"
+      },
+      {
+        "name": "爆炒鸡血",
+        "price": "待核实"
+      },
+      {
+        "name": "番茄凉拌米皮",
+        "price": "待核实"
+      },
+      {
+        "name": "安顺烤小肠",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "68元/人",
+    "opening_hours": "腾讯地图：17:30-02:00；Trip.com点评：17:30-次日03:00",
+    "local_feature": "2025年新晋本地非遗烤鸡，炭火生烤“三剪三翻九刷酱”，鸡肉不柴外焦里嫩；配三种蘸料，爆炒鸡血、烤鸡爪、番茄凉拌米皮亦为招牌，需提前排号。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A11喷水池",
+      "A03文昌阁"
+    ],
+    "reason": "腾讯地图评分4.4、人均68元，2025大众点评必吃榜与云岩区人民政府官网共同推荐；腾讯新闻称其为贵阳最火夜宵小吃之一。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.yunyan.gov.cn/wcyy/cyyy/mwzs/202611/t20261112_91098622.html",
+      "https://news.qq.com/rain/a/20250812A06HJG00"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "地址冲突：腾讯地图为黔灵东路21号1栋111号，云岩区政府与腾讯新闻为黔灵东路82号；营业时间冲突：17:30-02:00 与 17:30-次日03:00。鸡冠价格“20余元”来自腾讯新闻“一大盘才二十多块”的描述。",
+    "nearby_attraction_ids": [
+      "A11",
+      "A20",
+      "A19",
+      "A18",
+      "A03"
+    ]
+  },
+  {
+    "id": "M45",
+    "name": "安记酱爆竹签烤肉（威清商住楼店）",
+    "category": "烤肉/烧烤",
+    "address": "贵州省贵阳市云岩区威清门街道威清路165号（黔灵山公园地铁站D1口步行390米）",
+    "lat": 26.585079,
+    "lon": 106.698539,
+    "signature_dishes": [
+      {
+        "name": "竹签酱爆烤肉",
+        "price": "待核实"
+      },
+      {
+        "name": "鸡脚筋",
+        "price": "待核实"
+      },
+      {
+        "name": "臭豆腐",
+        "price": "待核实"
+      },
+      {
+        "name": "烤猪皮",
+        "price": "待核实"
+      },
+      {
+        "name": "特色鸡爪",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "50元/人",
+    "opening_hours": "腾讯地图：17:00-23:00；城市吧：16:00-03:00",
+    "local_feature": "威清路一带的竹签烤肉老店，酱爆口味为主，分量足；推荐鸡脚筋、鸡脆骨、烤猪皮、臭豆腐与烤生蚝，靠近黔灵山公园地铁站。",
+    "nearby_attraction_hints": [
+      "A06黔灵山公园",
+      "A32黔灵湖",
+      "A11喷水池"
+    ],
+    "reason": "腾讯地图评分4.1、人均50元，是威清路片区可查的酱爆竹签烤肉代表，紧邻黔灵山公园地铁站，方便与黔灵山公园串联。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://you.ctrip.com/food/guiyang33/306066.html",
+      "https://m.city8.com/guiyang/cater/7yf45d74cocbbd5464"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间严重冲突：腾讯17:00-23:00，城市吧16:00-03:00。人均腾讯50元、携程46元、城市吧47元。另有POILIST数据给出经纬度(26.585215,106.69883)，与腾讯地图坐标略有差异，采用腾讯地图值。",
+    "nearby_attraction_ids": [
+      "A07",
+      "A20",
+      "A11",
+      "A19",
+      "A06"
+    ]
+  },
+  {
+    "id": "M46",
+    "name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+    "category": "冰浆/冰粉/甜品",
+    "address": "贵州省贵阳市南明区正谊路2号一单元一楼1号",
+    "lat": 26.573157,
+    "lon": 106.716513,
+    "signature_dishes": [
+      {
+        "name": "黄瓜牛奶冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "芒果冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "葡萄牛奶冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "香蕉牛奶冰浆",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "13元/人",
+    "opening_hours": "十六番：11:00-22:00；大众点评吃冰地图：11:00-23:00；大众点评探店提示冬季常不定期休息",
+    "local_feature": "上过大众点评必吃榜的冰浆门店，冰浆用新鲜水果加糯米现打，撒花生碎与黄豆面，清甜软糯；店面小、无座位，常需长时间排队。",
+    "nearby_attraction_hints": [
+      "A01甲秀楼",
+      "A11喷水池",
+      "A18民生路"
+    ],
+    "reason": "腾讯地图POI可查，十六番标注人均13元、必吃榜餐厅，点评笔记称其为最推荐的贵阳冰浆门店之一；紧邻甲秀楼与正谊路小吃街。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://guide.16fan.com/inode/317151.html",
+      "https://www.dianping.com/review/942600516"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：16fan 11:00-22:00、点评11:00-23:00；有点评称冬季常不营业。人均16fan 13元、点评探店笔记14元、用户11元；单品价格仅见“两份芒果冰浆22元”的用户描述，未写入单品价。",
+    "nearby_attraction_ids": [
+      "A12",
+      "A01",
+      "A16",
+      "A02",
+      "A18"
+    ]
+  },
+  {
+    "id": "M47",
+    "name": "杨凤英何记冰粉（中环店）/何记杨凤英1994·冰粉（中环旗舰店）",
+    "category": "冰浆/冰粉/甜品",
+    "address": "贵州省贵阳市清镇市青龙山街道中环国际B3组团（点评：香岭路中环国际B9栋底商）",
+    "lat": 26.558946,
+    "lon": 106.464443,
+    "signature_dishes": [
+      {
+        "name": "素冰粉",
+        "price": "8元"
+      },
+      {
+        "name": "水果冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "牛奶糍粑冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "黑糯米芒果冰浆",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "24元/人",
+    "opening_hours": "腾讯地图：09:00-21:30",
+    "local_feature": "1994年创立的清镇冰粉老字号，手搓冰粉气泡细密，配料丰富；水果冰粉、糍粑冰粉、牛奶冰粉与黑糯米冰浆为主打，和清镇烙锅是经典搭配。",
+    "nearby_attraction_hints": [
+      "A24天河潭",
+      "A28观山湖公园"
+    ],
+    "reason": "清镇市商务局/融媒体中心官方美食指南收录“杨凤英何记冰粉（中环国际B3组团）”，与腾讯地图POI地址一致；腾讯人均24元，点评4.7分。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://www.dianping.com/review/1094410498",
+      "http://mp.weixin.qq.com/s?__biz=MzYyMzk3ODA3MQ==&mid=2248135549&idx=2&sn=e4700192eebd03fdad188358457518b6"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "地址细节冲突：腾讯/清镇官方为中环国际B3组团，大众点评为香岭路中环国际B9栋底商。人均腾讯24元、点评用户20元与39元；素冰粉8元来自点评用户描述。",
+    "nearby_attraction_ids": [
+      "A15",
+      "A24",
+      "A28",
+      "A08",
+      "A30"
+    ]
+  },
+  {
+    "id": "M48",
+    "name": "巧八角·冰浆·冰粉（青云市集店）",
+    "category": "冰浆/冰粉/甜品",
+    "address": "贵州省贵阳市南明区新华路街道兴关路6号（青云市集红绿灯往下丽齿口腔方向50米、好利来对面）",
+    "lat": 26.566183,
+    "lon": 106.714182,
+    "signature_dishes": [
+      {
+        "name": "黄瓜牛奶白糯米冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "开心果冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "芒果白糯米冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "杨梅冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "薏仁桂花冰粉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "19元/人",
+    "opening_hours": "腾讯地图：09:10-01:50；Trip.com：10:00-次日02:00",
+    "local_feature": "贵州本土冰浆连锁品牌门店，把糯米与开心果、芒果、黄瓜等食材混合打成绵密冰浆，糯米均匀分散、顶层铺花豆；大众点评获“面包/饮品好评榜第1名”。",
+    "nearby_attraction_hints": [
+      "A17青云市集",
+      "A14贵阳大剧院",
+      "A01甲秀楼"
+    ],
+    "reason": "腾讯地图评分4.4、人均19元，点评4.3分且有近4000次到店，是青云市集高频打卡冰浆店；多家官方吃冰指南推荐。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.dianping.com/shop/1437765297",
+      "https://www.dianhua.cn/dt/d26538996c894cf4b171496759dc8341/4571e6944f5bea58128415e1eec20d3e"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "营业时间冲突：腾讯09:10-01:50、Trip 10:00-次日02:00。人均腾讯19元、点评17元、去哪儿18元、电话邦10–15元；单品价未在来源中明确，均记待核实。",
+    "nearby_attraction_ids": [
+      "A17",
+      "A09",
+      "A16",
+      "A14",
+      "A12"
+    ]
+  },
+  {
+    "id": "M49",
+    "name": "乖丸家老贵阳冰浆（青云路店）",
+    "category": "冰浆/冰粉/甜品",
+    "address": "贵州省贵阳市南明区青云路华仔龙虾斜对面（城市吧：青云路88号）",
+    "lat": 26.564809,
+    "lon": 106.715609,
+    "signature_dishes": [
+      {
+        "name": "黄瓜牛乳冰浆",
+        "price": "待核实"
+      },
+      {
+        "name": "荞麦鲜奶茶",
+        "price": "待核实"
+      },
+      {
+        "name": "怪噜奶茶",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "14元/人",
+    "opening_hours": "腾讯地图：11:30-00:30",
+    "local_feature": "极具贵阳特色的年轻化冰浆店，包装含杯子、“显眼包”袋子与明信片；用料十足、口感绵密，推荐黄瓜牛乳冰浆、荞麦鲜奶茶与怪噜奶茶。",
+    "nearby_attraction_hints": [
+      "A17青云市集",
+      "A14贵阳大剧院",
+      "A01甲秀楼"
+    ],
+    "reason": "腾讯地图评分4.2、人均14元，多彩贵州网与贵州网络广播电视台吃冰指南均推荐；位于青云路步行街，适合逛青云市集时顺路打卡。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.city8.com/guiyang/cater/7yfh7l74c8dmb59883",
+      "http://travel.gog.cn/system/2025/08/06/018753659.shtml"
+    ],
+    "verification_status": "待核实",
+    "verify_date": "2026-11-29",
+    "notes": "人均冲突：腾讯14元、城市吧19元、点评探店笔记18元。腾讯POI名称为“乖丸家老贵阳冰浆（青云路店）”，探店笔记名称含“贵州冰浆排队王”，地址同在青云路步行街。",
+    "nearby_attraction_ids": [
+      "A17",
+      "A14",
+      "A09",
+      "A16",
+      "A12"
+    ]
+  },
+  {
+    "id": "M50",
+    "name": "朱妈冰粉",
+    "category": "冰浆/冰粉/甜品",
+    "address": "贵州省贵阳市白云区龚家寨街道龚北路24号一层36号门面（龚西路与龚北路交叉口附近）",
+    "lat": 26.686855,
+    "lon": 106.649796,
+    "signature_dishes": [
+      {
+        "name": "玫瑰绿豆冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "红糖冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "原味冰粉",
+        "price": "待核实"
+      },
+      {
+        "name": "水果冰粉",
+        "price": "待核实"
+      }
+    ],
+    "avg_price": "13元/人",
+    "opening_hours": "腾讯地图：09:00-21:00",
+    "local_feature": "扎根白云区龚家寨三十余年的手工冰粉老店，纯手工揉搓、气泡细密；招牌玫瑰绿豆冰粉用自制玫瑰酱配软糯绿豆，另可选凉面、豌豆粉等咸口。",
+    "nearby_attraction_hints": [
+      "A28观山湖公园",
+      "A15贵州省地质博物馆",
+      "A06黔灵山公园"
+    ],
+    "reason": "腾讯地图评分4.0、人均13元，今日头条白云消暑指南与澎湃新闻白云美食地图均称其为三十余年老店，适合白云区方向城市漫步。",
+    "source_urls": [
+      "腾讯地图POI检索（WebSearch返回，未提供直链）",
+      "https://m.toutiao.com/article/7666996712963883571",
+      "https://www.thepaper.cn/newsdetail_forward_34123335"
+    ],
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29",
+    "notes": "人均腾讯13元、携程11元，差异较小。腾讯地图推荐理由提到“有凉面，豌豆粉四中选择”，可佐证咸口小吃供应。",
+    "nearby_attraction_ids": [
+      "A08",
+      "A30",
+      "A28",
+      "A15",
+      "A32"
+    ]
+  }
+]

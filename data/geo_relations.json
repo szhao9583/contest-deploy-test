@@ -1,0 +1,4840 @@
+{
+  "meta": {
+    "coordinate_source": "腾讯地图POI检索结果（2026-11-29），少数取自政府/百科POI，见各条目 source_urls",
+    "distance_method": "Haversine 公式计算两点间直线距离；非道路里程",
+    "walking_method": "直线距离×1.25绕行系数 ÷ 75米每分钟，模型估算，不可用于导航承诺",
+    "driving_method": "直线距离×1.4绕行系数 ÷ 300米每分钟，模型估算，未考虑实时路况",
+    "evidence_priority": "官方/平台给出的分钟数与路径 > 坐标模型估算",
+    "verify_date": "2026-11-29"
+  },
+  "attraction_pairs_within_2500m": [
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A02",
+      "to_name": "翠微园",
+      "straight_line_m_computed": 75,
+      "walking_min_estimated": 2,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 196,
+      "walking_min_estimated": 4,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 246,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A13",
+      "from_name": "孔学堂",
+      "to_id": "A25",
+      "to_name": "花溪十里河滩湿地公园",
+      "straight_line_m_computed": 255,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 276,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 280,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A18",
+      "from_name": "民生路",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 285,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A21",
+      "from_name": "花果园湿地公园",
+      "to_id": "A22",
+      "to_name": "花果园购物中心",
+      "straight_line_m_computed": 299,
+      "walking_min_estimated": 5,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 307,
+      "walking_min_estimated": 6,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A19",
+      "from_name": "正新街",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 336,
+      "walking_min_estimated": 6,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 367,
+      "walking_min_estimated": 7,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 427,
+      "walking_min_estimated": 8,
+      "driving_min_estimated": 2,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 483,
+      "walking_min_estimated": 9,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A06",
+      "from_name": "黔灵山公园",
+      "to_id": "A32",
+      "to_name": "黔灵湖",
+      "straight_line_m_computed": 491,
+      "walking_min_estimated": 9,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A06",
+      "from_name": "黔灵山公园",
+      "to_id": "A07",
+      "to_name": "弘福寺",
+      "straight_line_m_computed": 512,
+      "walking_min_estimated": 9,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 542,
+      "walking_min_estimated": 10,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 554,
+      "walking_min_estimated": 10,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 556,
+      "walking_min_estimated": 10,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A18",
+      "from_name": "民生路",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 556,
+      "walking_min_estimated": 10,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 572,
+      "walking_min_estimated": 10,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A08",
+      "from_name": "贵州省博物馆",
+      "to_id": "A30",
+      "to_name": "钟书阁（贵阳店）",
+      "straight_line_m_computed": 602,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A07",
+      "from_name": "弘福寺",
+      "to_id": "A32",
+      "to_name": "黔灵湖",
+      "straight_line_m_computed": 605,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 636,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 3,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A05",
+      "to_name": "阳明祠",
+      "straight_line_m_computed": 644,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 649,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A10",
+      "to_name": "河滨公园",
+      "straight_line_m_computed": 653,
+      "walking_min_estimated": 11,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 688,
+      "walking_min_estimated": 12,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A09",
+      "to_name": "贵州省民族博物馆",
+      "straight_line_m_computed": 787,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A09",
+      "to_name": "贵州省民族博物馆",
+      "straight_line_m_computed": 789,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 808,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A03",
+      "to_name": "文昌阁",
+      "straight_line_m_computed": 814,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 834,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 835,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A05",
+      "to_name": "阳明祠",
+      "straight_line_m_computed": 837,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A04",
+      "to_name": "东山寺遗址",
+      "straight_line_m_computed": 838,
+      "walking_min_estimated": 14,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 843,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 4,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A17",
+      "from_name": "青云市集",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 866,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 867,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 871,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 877,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 881,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 883,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A03",
+      "to_name": "文昌阁",
+      "straight_line_m_computed": 886,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 890,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 897,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 898,
+      "walking_min_estimated": 15,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 911,
+      "walking_min_estimated": 16,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 930,
+      "walking_min_estimated": 16,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 951,
+      "walking_min_estimated": 16,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 981,
+      "walking_min_estimated": 17,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 985,
+      "walking_min_estimated": 17,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1013,
+      "walking_min_estimated": 17,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 1040,
+      "walking_min_estimated": 18,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1052,
+      "walking_min_estimated": 18,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 1060,
+      "walking_min_estimated": 18,
+      "driving_min_estimated": 5,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A04",
+      "to_name": "东山寺遗址",
+      "straight_line_m_computed": 1083,
+      "walking_min_estimated": 19,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1103,
+      "walking_min_estimated": 19,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1109,
+      "walking_min_estimated": 19,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A04",
+      "to_name": "东山寺遗址",
+      "straight_line_m_computed": 1114,
+      "walking_min_estimated": 19,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1142,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 1170,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1181,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1183,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1198,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1199,
+      "walking_min_estimated": 20,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": true,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1204,
+      "walking_min_estimated": 21,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 1277,
+      "walking_min_estimated": 22,
+      "driving_min_estimated": 6,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1316,
+      "walking_min_estimated": 22,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A09",
+      "to_name": "贵州省民族博物馆",
+      "straight_line_m_computed": 1326,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1338,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1349,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1362,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1374,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1380,
+      "walking_min_estimated": 23,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A10",
+      "to_name": "河滨公园",
+      "straight_line_m_computed": 1409,
+      "walking_min_estimated": 24,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A10",
+      "to_name": "河滨公园",
+      "straight_line_m_computed": 1420,
+      "walking_min_estimated": 24,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1439,
+      "walking_min_estimated": 24,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1444,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 1446,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 1449,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A05",
+      "to_name": "阳明祠",
+      "straight_line_m_computed": 1478,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1487,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1494,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 1496,
+      "walking_min_estimated": 25,
+      "driving_min_estimated": 7,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1506,
+      "walking_min_estimated": 26,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1512,
+      "walking_min_estimated": 26,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A05",
+      "to_name": "阳明祠",
+      "straight_line_m_computed": 1533,
+      "walking_min_estimated": 26,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1544,
+      "walking_min_estimated": 26,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 1579,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1595,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A12",
+      "to_name": "甲秀广场",
+      "straight_line_m_computed": 1598,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A22",
+      "to_name": "花果园购物中心",
+      "straight_line_m_computed": 1603,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A12",
+      "from_name": "甲秀广场",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1610,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1619,
+      "walking_min_estimated": 27,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A17",
+      "from_name": "青云市集",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1628,
+      "walking_min_estimated": 28,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1660,
+      "walking_min_estimated": 28,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 1677,
+      "walking_min_estimated": 28,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1678,
+      "walking_min_estimated": 28,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 1684,
+      "walking_min_estimated": 29,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 1689,
+      "walking_min_estimated": 29,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A17",
+      "from_name": "青云市集",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1700,
+      "walking_min_estimated": 29,
+      "driving_min_estimated": 8,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A02",
+      "from_name": "翠微园",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1725,
+      "walking_min_estimated": 29,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A18",
+      "to_name": "民生路",
+      "straight_line_m_computed": 1733,
+      "walking_min_estimated": 29,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A10",
+      "to_name": "河滨公园",
+      "straight_line_m_computed": 1752,
+      "walking_min_estimated": 30,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A01",
+      "from_name": "甲秀楼",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 1761,
+      "walking_min_estimated": 30,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A08",
+      "from_name": "贵州省博物馆",
+      "to_id": "A28",
+      "to_name": "观山湖公园",
+      "straight_line_m_computed": 1773,
+      "walking_min_estimated": 30,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 1790,
+      "walking_min_estimated": 30,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 1811,
+      "walking_min_estimated": 31,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A10",
+      "from_name": "河滨公园",
+      "to_id": "A21",
+      "to_name": "花果园湿地公园",
+      "straight_line_m_computed": 1832,
+      "walking_min_estimated": 31,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A09",
+      "to_name": "贵州省民族博物馆",
+      "straight_line_m_computed": 1849,
+      "walking_min_estimated": 31,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A16",
+      "to_name": "黔明古寺",
+      "straight_line_m_computed": 1860,
+      "walking_min_estimated": 31,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A19",
+      "to_name": "正新街",
+      "straight_line_m_computed": 1867,
+      "walking_min_estimated": 32,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A28",
+      "from_name": "观山湖公园",
+      "to_id": "A30",
+      "to_name": "钟书阁（贵阳店）",
+      "straight_line_m_computed": 1891,
+      "walking_min_estimated": 32,
+      "driving_min_estimated": 9,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 1988,
+      "walking_min_estimated": 34,
+      "driving_min_estimated": 10,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A17",
+      "from_name": "青云市集",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 2023,
+      "walking_min_estimated": 34,
+      "driving_min_estimated": 10,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A22",
+      "from_name": "花果园购物中心",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 2127,
+      "walking_min_estimated": 36,
+      "driving_min_estimated": 10,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A09",
+      "to_name": "贵州省民族博物馆",
+      "straight_line_m_computed": 2134,
+      "walking_min_estimated": 36,
+      "driving_min_estimated": 10,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 2184,
+      "walking_min_estimated": 37,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A14",
+      "from_name": "贵阳大剧院",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 2202,
+      "walking_min_estimated": 37,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A21",
+      "from_name": "花果园湿地公园",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 2238,
+      "walking_min_estimated": 38,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A22",
+      "to_name": "花果园购物中心",
+      "straight_line_m_computed": 2256,
+      "walking_min_estimated": 38,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A19",
+      "from_name": "正新街",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 2266,
+      "walking_min_estimated": 38,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A18",
+      "from_name": "民生路",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 2283,
+      "walking_min_estimated": 39,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A07",
+      "from_name": "弘福寺",
+      "to_id": "A11",
+      "to_name": "喷水池",
+      "straight_line_m_computed": 2285,
+      "walking_min_estimated": 39,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A07",
+      "from_name": "弘福寺",
+      "to_id": "A20",
+      "to_name": "太平路",
+      "straight_line_m_computed": 2312,
+      "walking_min_estimated": 39,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 2314,
+      "walking_min_estimated": 39,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A11",
+      "from_name": "喷水池",
+      "to_id": "A14",
+      "to_name": "贵阳大剧院",
+      "straight_line_m_computed": 2340,
+      "walking_min_estimated": 39,
+      "driving_min_estimated": 11,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A05",
+      "from_name": "阳明祠",
+      "to_id": "A17",
+      "to_name": "青云市集",
+      "straight_line_m_computed": 2406,
+      "walking_min_estimated": 41,
+      "driving_min_estimated": 12,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A04",
+      "from_name": "东山寺遗址",
+      "to_id": "A10",
+      "to_name": "河滨公园",
+      "straight_line_m_computed": 2412,
+      "walking_min_estimated": 41,
+      "driving_min_estimated": 12,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A03",
+      "from_name": "文昌阁",
+      "to_id": "A31",
+      "to_name": "二七路小吃街",
+      "straight_line_m_computed": 2422,
+      "walking_min_estimated": 41,
+      "driving_min_estimated": 12,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A16",
+      "from_name": "黔明古寺",
+      "to_id": "A22",
+      "to_name": "花果园购物中心",
+      "straight_line_m_computed": 2453,
+      "walking_min_estimated": 41,
+      "driving_min_estimated": 12,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from_id": "A09",
+      "from_name": "贵州省民族博物馆",
+      "to_id": "A21",
+      "to_name": "花果园湿地公园",
+      "straight_line_m_computed": 2483,
+      "walking_min_estimated": 42,
+      "driving_min_estimated": 12,
+      "suitable_for_walking_chain": false,
+      "distance_basis": "坐标直线距离计算；步行/驾车分钟为模型估算（非实测路况）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    }
+  ],
+  "attraction_to_merchant_nearest5": [
+    {
+      "attraction_id": "A01",
+      "attraction_name": "甲秀楼",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 115,
+      "walking_min_estimated": 2,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A01",
+      "attraction_name": "甲秀楼",
+      "merchant_id": "M01",
+      "merchant_name": "南门口肠旺面（大南门店）",
+      "straight_line_m_computed": 307,
+      "walking_min_estimated": 6,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A01",
+      "attraction_name": "甲秀楼",
+      "merchant_id": "M46",
+      "merchant_name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+      "straight_line_m_computed": 381,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A01",
+      "attraction_name": "甲秀楼",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 666,
+      "walking_min_estimated": 12,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A01",
+      "attraction_name": "甲秀楼",
+      "merchant_id": "M33",
+      "merchant_name": "贵厨酸汤牛肉（小十字店）",
+      "straight_line_m_computed": 782,
+      "walking_min_estimated": 14,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A02",
+      "attraction_name": "翠微园",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 190,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A02",
+      "attraction_name": "翠微园",
+      "merchant_id": "M01",
+      "merchant_name": "南门口肠旺面（大南门店）",
+      "straight_line_m_computed": 371,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A02",
+      "attraction_name": "翠微园",
+      "merchant_id": "M46",
+      "merchant_name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+      "straight_line_m_computed": 443,
+      "walking_min_estimated": 8,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A02",
+      "attraction_name": "翠微园",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 741,
+      "walking_min_estimated": 13,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A02",
+      "attraction_name": "翠微园",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 777,
+      "walking_min_estimated": 13,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A03",
+      "attraction_name": "文昌阁",
+      "merchant_id": "M04",
+      "merchant_name": "金牌罗记肠旺面（蔡家街店）",
+      "straight_line_m_computed": 197,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A03",
+      "attraction_name": "文昌阁",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 265,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A03",
+      "attraction_name": "文昌阁",
+      "merchant_id": "M33",
+      "merchant_name": "贵厨酸汤牛肉（小十字店）",
+      "straight_line_m_computed": 373,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A03",
+      "attraction_name": "文昌阁",
+      "merchant_id": "M19",
+      "merchant_name": "黄大琴老字号丝娃娃名店",
+      "straight_line_m_computed": 420,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A03",
+      "attraction_name": "文昌阁",
+      "merchant_id": "M22",
+      "merchant_name": "郭记姐妹糯米饭（正新街摊）",
+      "straight_line_m_computed": 444,
+      "walking_min_estimated": 8,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A04",
+      "attraction_name": "东山寺遗址",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 1028,
+      "walking_min_estimated": 18,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A04",
+      "attraction_name": "东山寺遗址",
+      "merchant_id": "M04",
+      "merchant_name": "金牌罗记肠旺面（蔡家街店）",
+      "straight_line_m_computed": 1030,
+      "walking_min_estimated": 18,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A04",
+      "attraction_name": "东山寺遗址",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 1033,
+      "walking_min_estimated": 18,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A04",
+      "attraction_name": "东山寺遗址",
+      "merchant_id": "M38",
+      "merchant_name": "大胖刘烙锅（煤矿村全国总店）",
+      "straight_line_m_computed": 1037,
+      "walking_min_estimated": 18,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A04",
+      "attraction_name": "东山寺遗址",
+      "merchant_id": "M33",
+      "merchant_name": "贵厨酸汤牛肉（小十字店）",
+      "straight_line_m_computed": 1184,
+      "walking_min_estimated": 20,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A05",
+      "attraction_name": "阳明祠",
+      "merchant_id": "M38",
+      "merchant_name": "大胖刘烙锅（煤矿村全国总店）",
+      "straight_line_m_computed": 404,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A05",
+      "attraction_name": "阳明祠",
+      "merchant_id": "M23",
+      "merchant_name": "舒记1997贞丰特色糯米饭馆（宝山北路店）",
+      "straight_line_m_computed": 658,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A05",
+      "attraction_name": "阳明祠",
+      "merchant_id": "M04",
+      "merchant_name": "金牌罗记肠旺面（蔡家街店）",
+      "straight_line_m_computed": 1009,
+      "walking_min_estimated": 17,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A05",
+      "attraction_name": "阳明祠",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 1101,
+      "walking_min_estimated": 19,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A05",
+      "attraction_name": "阳明祠",
+      "merchant_id": "M31",
+      "merchant_name": "老凯俚酸汤鱼（省府店）",
+      "straight_line_m_computed": 1107,
+      "walking_min_estimated": 19,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A06",
+      "attraction_name": "黔灵山公园",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 1545,
+      "walking_min_estimated": 26,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A06",
+      "attraction_name": "黔灵山公园",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 1601,
+      "walking_min_estimated": 27,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A06",
+      "attraction_name": "黔灵山公园",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 1684,
+      "walking_min_estimated": 29,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A06",
+      "attraction_name": "黔灵山公园",
+      "merchant_id": "M20",
+      "merchant_name": "六广门毛阿姨糯米饭（六广门店）",
+      "straight_line_m_computed": 1927,
+      "walking_min_estimated": 33,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A06",
+      "attraction_name": "黔灵山公园",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 1996,
+      "walking_min_estimated": 34,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A07",
+      "attraction_name": "弘福寺",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 1150,
+      "walking_min_estimated": 20,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A07",
+      "attraction_name": "弘福寺",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 1159,
+      "walking_min_estimated": 20,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A07",
+      "attraction_name": "弘福寺",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 1433,
+      "walking_min_estimated": 24,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A07",
+      "attraction_name": "弘福寺",
+      "merchant_id": "M20",
+      "merchant_name": "六广门毛阿姨糯米饭（六广门店）",
+      "straight_line_m_computed": 1816,
+      "walking_min_estimated": 31,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A07",
+      "attraction_name": "弘福寺",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 1998,
+      "walking_min_estimated": 34,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A08",
+      "attraction_name": "贵州省博物馆",
+      "merchant_id": "M50",
+      "merchant_name": "朱妈冰粉",
+      "straight_line_m_computed": 4466,
+      "walking_min_estimated": 75,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A08",
+      "attraction_name": "贵州省博物馆",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 8834,
+      "walking_min_estimated": 148,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A08",
+      "attraction_name": "贵州省博物馆",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 8837,
+      "walking_min_estimated": 148,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A08",
+      "attraction_name": "贵州省博物馆",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 8923,
+      "walking_min_estimated": 149,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A08",
+      "attraction_name": "贵州省博物馆",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 8969,
+      "walking_min_estimated": 150,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A09",
+      "attraction_name": "贵州省民族博物馆",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 288,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A09",
+      "attraction_name": "贵州省民族博物馆",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 495,
+      "walking_min_estimated": 9,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A09",
+      "attraction_name": "贵州省民族博物馆",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 566,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A09",
+      "attraction_name": "贵州省民族博物馆",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 579,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A09",
+      "attraction_name": "贵州省民族博物馆",
+      "merchant_id": "M46",
+      "merchant_name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+      "straight_line_m_computed": 658,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A10",
+      "attraction_name": "河滨公园",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 544,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A10",
+      "attraction_name": "河滨公园",
+      "merchant_id": "M07",
+      "merchant_name": "筑城大师傅肠旺面（都司路店）",
+      "straight_line_m_computed": 678,
+      "walking_min_estimated": 12,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A10",
+      "attraction_name": "河滨公园",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 841,
+      "walking_min_estimated": 15,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A10",
+      "attraction_name": "河滨公园",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 922,
+      "walking_min_estimated": 16,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A10",
+      "attraction_name": "河滨公园",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 1025,
+      "walking_min_estimated": 18,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A11",
+      "attraction_name": "喷水池",
+      "merchant_id": "M18",
+      "merchant_name": "清镇热汤丝娃娃（中华中路店）",
+      "straight_line_m_computed": 116,
+      "walking_min_estimated": 2,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A11",
+      "attraction_name": "喷水池",
+      "merchant_id": "M15",
+      "merchant_name": "丝恋丝娃娃（国贸广场店）",
+      "straight_line_m_computed": 124,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A11",
+      "attraction_name": "喷水池",
+      "merchant_id": "M40",
+      "merchant_name": "江湖夜烙锅",
+      "straight_line_m_computed": 127,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A11",
+      "attraction_name": "喷水池",
+      "merchant_id": "M13",
+      "merchant_name": "社会牛肉粉（喷水池店）",
+      "straight_line_m_computed": 149,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A11",
+      "attraction_name": "喷水池",
+      "merchant_id": "M06",
+      "merchant_name": "程肠旺（龙井路1号店）",
+      "straight_line_m_computed": 183,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A12",
+      "attraction_name": "甲秀广场",
+      "merchant_id": "M01",
+      "merchant_name": "南门口肠旺面（大南门店）",
+      "straight_line_m_computed": 178,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A12",
+      "attraction_name": "甲秀广场",
+      "merchant_id": "M46",
+      "merchant_name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+      "straight_line_m_computed": 219,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A12",
+      "attraction_name": "甲秀广场",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 247,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A12",
+      "attraction_name": "甲秀广场",
+      "merchant_id": "M10",
+      "merchant_name": "游伯妈老贵阳牛肉粉（总店）",
+      "straight_line_m_computed": 631,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A12",
+      "attraction_name": "甲秀广场",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 652,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A13",
+      "attraction_name": "孔学堂",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 3571,
+      "walking_min_estimated": 60,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A13",
+      "attraction_name": "孔学堂",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 3587,
+      "walking_min_estimated": 60,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A13",
+      "attraction_name": "孔学堂",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 10678,
+      "walking_min_estimated": 178,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A13",
+      "attraction_name": "孔学堂",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 10748,
+      "walking_min_estimated": 180,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A13",
+      "attraction_name": "孔学堂",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 11439,
+      "walking_min_estimated": 191,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A14",
+      "attraction_name": "贵阳大剧院",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 425,
+      "walking_min_estimated": 8,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A14",
+      "attraction_name": "贵阳大剧院",
+      "merchant_id": "M03",
+      "merchant_name": "师赐福肠旺面·辣子鸡（云虹花园店/嘉润路店）",
+      "straight_line_m_computed": 561,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A14",
+      "attraction_name": "贵阳大剧院",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 610,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A14",
+      "attraction_name": "贵阳大剧院",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 617,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A14",
+      "attraction_name": "贵阳大剧院",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 988,
+      "walking_min_estimated": 17,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A15",
+      "attraction_name": "贵州省地质博物馆",
+      "merchant_id": "M50",
+      "merchant_name": "朱妈冰粉",
+      "straight_line_m_computed": 8298,
+      "walking_min_estimated": 139,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A15",
+      "attraction_name": "贵州省地质博物馆",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 10052,
+      "walking_min_estimated": 168,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A15",
+      "attraction_name": "贵州省地质博物馆",
+      "merchant_id": "M42",
+      "merchant_name": "丫头烤肉（松山路店）",
+      "straight_line_m_computed": 10162,
+      "walking_min_estimated": 170,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A15",
+      "attraction_name": "贵州省地质博物馆",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 10187,
+      "walking_min_estimated": 170,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A15",
+      "attraction_name": "贵州省地质博物馆",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 10447,
+      "walking_min_estimated": 175,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A16",
+      "attraction_name": "黔明古寺",
+      "merchant_id": "M46",
+      "merchant_name": "嘴得意安顺小舒冰粉冰浆（全林步行街店）",
+      "straight_line_m_computed": 386,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A16",
+      "attraction_name": "黔明古寺",
+      "merchant_id": "M01",
+      "merchant_name": "南门口肠旺面（大南门店）",
+      "straight_line_m_computed": 408,
+      "walking_min_estimated": 7,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A16",
+      "attraction_name": "黔明古寺",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 445,
+      "walking_min_estimated": 8,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A16",
+      "attraction_name": "黔明古寺",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 553,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A16",
+      "attraction_name": "黔明古寺",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 606,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A17",
+      "attraction_name": "青云市集",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 89,
+      "walking_min_estimated": 2,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A17",
+      "attraction_name": "青云市集",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 203,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A17",
+      "attraction_name": "青云市集",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 267,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A17",
+      "attraction_name": "青云市集",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 624,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A17",
+      "attraction_name": "青云市集",
+      "merchant_id": "M03",
+      "merchant_name": "师赐福肠旺面·辣子鸡（云虹花园店/嘉润路店）",
+      "straight_line_m_computed": 964,
+      "walking_min_estimated": 17,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A18",
+      "attraction_name": "民生路",
+      "merchant_id": "M22",
+      "merchant_name": "郭记姐妹糯米饭（正新街摊）",
+      "straight_line_m_computed": 85,
+      "walking_min_estimated": 2,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A18",
+      "attraction_name": "民生路",
+      "merchant_id": "M33",
+      "merchant_name": "贵厨酸汤牛肉（小十字店）",
+      "straight_line_m_computed": 137,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A18",
+      "attraction_name": "民生路",
+      "merchant_id": "M19",
+      "merchant_name": "黄大琴老字号丝娃娃名店",
+      "straight_line_m_computed": 139,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A18",
+      "attraction_name": "民生路",
+      "merchant_id": "M04",
+      "merchant_name": "金牌罗记肠旺面（蔡家街店）",
+      "straight_line_m_computed": 175,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A18",
+      "attraction_name": "民生路",
+      "merchant_id": "M31",
+      "merchant_name": "老凯俚酸汤鱼（省府店）",
+      "straight_line_m_computed": 188,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A19",
+      "attraction_name": "正新街",
+      "merchant_id": "M26",
+      "merchant_name": "雷家豆腐圆子（省府西路总店）",
+      "straight_line_m_computed": 132,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A19",
+      "attraction_name": "正新街",
+      "merchant_id": "M22",
+      "merchant_name": "郭记姐妹糯米饭（正新街摊）",
+      "straight_line_m_computed": 205,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A19",
+      "attraction_name": "正新街",
+      "merchant_id": "M19",
+      "merchant_name": "黄大琴老字号丝娃娃名店",
+      "straight_line_m_computed": 261,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A19",
+      "attraction_name": "正新街",
+      "merchant_id": "M31",
+      "merchant_name": "老凯俚酸汤鱼（省府店）",
+      "straight_line_m_computed": 270,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A19",
+      "attraction_name": "正新街",
+      "merchant_id": "M33",
+      "merchant_name": "贵厨酸汤牛肉（小十字店）",
+      "straight_line_m_computed": 354,
+      "walking_min_estimated": 6,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A20",
+      "attraction_name": "太平路",
+      "merchant_id": "M06",
+      "merchant_name": "程肠旺（龙井路1号店）",
+      "straight_line_m_computed": 24,
+      "walking_min_estimated": 1,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A20",
+      "attraction_name": "太平路",
+      "merchant_id": "M18",
+      "merchant_name": "清镇热汤丝娃娃（中华中路店）",
+      "straight_line_m_computed": 210,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A20",
+      "attraction_name": "太平路",
+      "merchant_id": "M26",
+      "merchant_name": "雷家豆腐圆子（省府西路总店）",
+      "straight_line_m_computed": 213,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A20",
+      "attraction_name": "太平路",
+      "merchant_id": "M40",
+      "merchant_name": "江湖夜烙锅",
+      "straight_line_m_computed": 237,
+      "walking_min_estimated": 4,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A20",
+      "attraction_name": "太平路",
+      "merchant_id": "M13",
+      "merchant_name": "社会牛肉粉（喷水池店）",
+      "straight_line_m_computed": 273,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A21",
+      "attraction_name": "花果园湿地公园",
+      "merchant_id": "M42",
+      "merchant_name": "丫头烤肉（松山路店）",
+      "straight_line_m_computed": 567,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A21",
+      "attraction_name": "花果园湿地公园",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 629,
+      "walking_min_estimated": 11,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A21",
+      "attraction_name": "花果园湿地公园",
+      "merchant_id": "M16",
+      "merchant_name": "三姨妈丝娃娃",
+      "straight_line_m_computed": 965,
+      "walking_min_estimated": 17,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A21",
+      "attraction_name": "花果园湿地公园",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 2141,
+      "walking_min_estimated": 36,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A21",
+      "attraction_name": "花果园湿地公园",
+      "merchant_id": "M07",
+      "merchant_name": "筑城大师傅肠旺面（都司路店）",
+      "straight_line_m_computed": 2253,
+      "walking_min_estimated": 38,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A22",
+      "attraction_name": "花果园购物中心",
+      "merchant_id": "M42",
+      "merchant_name": "丫头烤肉（松山路店）",
+      "straight_line_m_computed": 289,
+      "walking_min_estimated": 5,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A22",
+      "attraction_name": "花果园购物中心",
+      "merchant_id": "M16",
+      "merchant_name": "三姨妈丝娃娃",
+      "straight_line_m_computed": 669,
+      "walking_min_estimated": 12,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A22",
+      "attraction_name": "花果园购物中心",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 899,
+      "walking_min_estimated": 15,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A22",
+      "attraction_name": "花果园购物中心",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 1962,
+      "walking_min_estimated": 33,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A22",
+      "attraction_name": "花果园购物中心",
+      "merchant_id": "M07",
+      "merchant_name": "筑城大师傅肠旺面（都司路店）",
+      "straight_line_m_computed": 1979,
+      "walking_min_estimated": 33,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A23",
+      "attraction_name": "青岩古镇",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 11506,
+      "walking_min_estimated": 192,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A23",
+      "attraction_name": "青岩古镇",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 11520,
+      "walking_min_estimated": 192,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A23",
+      "attraction_name": "青岩古镇",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 25389,
+      "walking_min_estimated": 424,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A23",
+      "attraction_name": "青岩古镇",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 25676,
+      "walking_min_estimated": 428,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A23",
+      "attraction_name": "青岩古镇",
+      "merchant_id": "M03",
+      "merchant_name": "师赐福肠旺面·辣子鸡（云虹花园店/嘉润路店）",
+      "straight_line_m_computed": 25875,
+      "walking_min_estimated": 432,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A24",
+      "attraction_name": "天河潭",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 9842,
+      "walking_min_estimated": 165,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A24",
+      "attraction_name": "天河潭",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 9864,
+      "walking_min_estimated": 165,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A24",
+      "attraction_name": "天河潭",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 17409,
+      "walking_min_estimated": 291,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A24",
+      "attraction_name": "天河潭",
+      "merchant_id": "M47",
+      "merchant_name": "杨凤英何记冰粉（中环店）/何记杨凤英1994·冰粉（中环旗舰店）",
+      "straight_line_m_computed": 17620,
+      "walking_min_estimated": 294,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A24",
+      "attraction_name": "天河潭",
+      "merchant_id": "M42",
+      "merchant_name": "丫头烤肉（松山路店）",
+      "straight_line_m_computed": 18561,
+      "walking_min_estimated": 310,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A25",
+      "attraction_name": "花溪十里河滩湿地公园",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 3362,
+      "walking_min_estimated": 57,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A25",
+      "attraction_name": "花溪十里河滩湿地公园",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 3377,
+      "walking_min_estimated": 57,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A25",
+      "attraction_name": "花溪十里河滩湿地公园",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 10904,
+      "walking_min_estimated": 182,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A25",
+      "attraction_name": "花溪十里河滩湿地公园",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 10994,
+      "walking_min_estimated": 184,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A25",
+      "attraction_name": "花溪十里河滩湿地公园",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 11684,
+      "walking_min_estimated": 195,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A26",
+      "attraction_name": "花溪公园",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 568,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A26",
+      "attraction_name": "花溪公园",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 592,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A26",
+      "attraction_name": "花溪公园",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 14354,
+      "walking_min_estimated": 240,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A26",
+      "attraction_name": "花溪公园",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 14399,
+      "walking_min_estimated": 240,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A26",
+      "attraction_name": "花溪公园",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 15094,
+      "walking_min_estimated": 252,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A27",
+      "attraction_name": "夜郎谷（花溪夜郎谷）",
+      "merchant_id": "M08",
+      "merchant_name": "花溪王记牛肉粉（十字街总店）",
+      "straight_line_m_computed": 6057,
+      "walking_min_estimated": 101,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A27",
+      "attraction_name": "夜郎谷（花溪夜郎谷）",
+      "merchant_id": "M09",
+      "merchant_name": "花溪飞碗牛肉粉（花阔路店）",
+      "straight_line_m_computed": 6083,
+      "walking_min_estimated": 102,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A27",
+      "attraction_name": "夜郎谷（花溪夜郎谷）",
+      "merchant_id": "M34",
+      "merchant_name": "贵厨酸汤牛肉（花果园国际中心店）",
+      "straight_line_m_computed": 19819,
+      "walking_min_estimated": 331,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A27",
+      "attraction_name": "夜郎谷（花溪夜郎谷）",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 20047,
+      "walking_min_estimated": 335,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A27",
+      "attraction_name": "夜郎谷（花溪夜郎谷）",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 20734,
+      "walking_min_estimated": 346,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A28",
+      "attraction_name": "观山湖公园",
+      "merchant_id": "M50",
+      "merchant_name": "朱妈冰粉",
+      "straight_line_m_computed": 6166,
+      "walking_min_estimated": 103,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A28",
+      "attraction_name": "观山湖公园",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 8294,
+      "walking_min_estimated": 139,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A28",
+      "attraction_name": "观山湖公园",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 8356,
+      "walking_min_estimated": 140,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A28",
+      "attraction_name": "观山湖公园",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 8586,
+      "walking_min_estimated": 144,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A28",
+      "attraction_name": "观山湖公园",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 8740,
+      "walking_min_estimated": 146,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A29",
+      "attraction_name": "多彩贵州城",
+      "merchant_id": "M03",
+      "merchant_name": "师赐福肠旺面·辣子鸡（云虹花园店/嘉润路店）",
+      "straight_line_m_computed": 7404,
+      "walking_min_estimated": 124,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A29",
+      "attraction_name": "多彩贵州城",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 8383,
+      "walking_min_estimated": 140,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A29",
+      "attraction_name": "多彩贵州城",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 8492,
+      "walking_min_estimated": 142,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A29",
+      "attraction_name": "多彩贵州城",
+      "merchant_id": "M17",
+      "merchant_name": "包整·丝娃娃（甲秀楼景观店）",
+      "straight_line_m_computed": 8498,
+      "walking_min_estimated": 142,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A29",
+      "attraction_name": "多彩贵州城",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 8581,
+      "walking_min_estimated": 144,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A30",
+      "attraction_name": "钟书阁（贵阳店）",
+      "merchant_id": "M50",
+      "merchant_name": "朱妈冰粉",
+      "straight_line_m_computed": 4683,
+      "walking_min_estimated": 79,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A30",
+      "attraction_name": "钟书阁（贵阳店）",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 8288,
+      "walking_min_estimated": 139,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A30",
+      "attraction_name": "钟书阁（贵阳店）",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 8294,
+      "walking_min_estimated": 139,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A30",
+      "attraction_name": "钟书阁（贵阳店）",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 8339,
+      "walking_min_estimated": 139,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A30",
+      "attraction_name": "钟书阁（贵阳店）",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 8405,
+      "walking_min_estimated": 141,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A31",
+      "attraction_name": "二七路小吃街",
+      "merchant_id": "M32",
+      "merchant_name": "老凯俚酸汤鱼（鸿通城店）",
+      "straight_line_m_computed": 135,
+      "walking_min_estimated": 3,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A31",
+      "attraction_name": "二七路小吃街",
+      "merchant_id": "M11",
+      "merchant_name": "老贵阳全牛粉（尚义路店，翁恒志老贵阳全牛粉）",
+      "straight_line_m_computed": 570,
+      "walking_min_estimated": 10,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A31",
+      "attraction_name": "二七路小吃街",
+      "merchant_id": "M43",
+      "merchant_name": "马老三烤吧（兴关路店）",
+      "straight_line_m_computed": 674,
+      "walking_min_estimated": 12,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A31",
+      "attraction_name": "二七路小吃街",
+      "merchant_id": "M49",
+      "merchant_name": "乖丸家老贵阳冰浆（青云路店）",
+      "straight_line_m_computed": 940,
+      "walking_min_estimated": 16,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A31",
+      "attraction_name": "二七路小吃街",
+      "merchant_id": "M48",
+      "merchant_name": "巧八角·冰浆·冰粉（青云市集店）",
+      "straight_line_m_computed": 961,
+      "walking_min_estimated": 17,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A32",
+      "attraction_name": "黔灵湖",
+      "merchant_id": "M45",
+      "merchant_name": "安记酱爆竹签烤肉（威清商住楼店）",
+      "straight_line_m_computed": 1738,
+      "walking_min_estimated": 29,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A32",
+      "attraction_name": "黔灵湖",
+      "merchant_id": "M12",
+      "merchant_name": "深巷牛肉粉",
+      "straight_line_m_computed": 1764,
+      "walking_min_estimated": 30,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A32",
+      "attraction_name": "黔灵湖",
+      "merchant_id": "M02",
+      "merchant_name": "蒋家肠旺面馆老店（合群路店）",
+      "straight_line_m_computed": 2017,
+      "walking_min_estimated": 34,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A32",
+      "attraction_name": "黔灵湖",
+      "merchant_id": "M20",
+      "merchant_name": "六广门毛阿姨糯米饭（六广门店）",
+      "straight_line_m_computed": 2342,
+      "walking_min_estimated": 40,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    },
+    {
+      "attraction_id": "A32",
+      "attraction_name": "黔灵湖",
+      "merchant_id": "M37",
+      "merchant_name": "一烙锅（盐务街店）",
+      "straight_line_m_computed": 2456,
+      "walking_min_estimated": 41,
+      "distance_basis": "坐标直线距离计算；步行分钟为模型估算（非实测）",
+      "verification_status": "估算",
+      "source_urls": [
+        "由腾讯地图POI坐标计算，非外部来源"
+      ],
+      "verify_date": "2026-11-29"
+    }
+  ],
+  "evidence_based_transit": [
+    {
+      "from": "甲秀楼",
+      "to": "河滨公园站（1号线）",
+      "evidence": "腾讯地图路径规划（平台显示）：甲秀楼到河滨公园站实际距离约1.5-2.5公里；方案含乘15路/307路公交2站约19-20分钟，或步行至中山西路站乘轨道交通1号线1站约5分钟到河滨公园。贵阳地铁官方公众号另给出：1号线中山西路站D口步行约1.4公里到甲秀楼。以上为平台/官方给出的分钟数，非本调研估算。",
+      "source_urls": [
+        "腾讯地图路径规划（WebSearch 内置参考资料，2026-11-29检索，未提供直链）",
+        "http://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzAzNQ==&mid=2247518277&idx=1&sn=fada68a451d9db508a035e77d7de31d5"
+      ],
+      "verification_status": "平台显示",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "河滨公园站（1号线）",
+      "to": "青岩古镇",
+      "evidence": "腾讯地图路径规划（平台显示）：全程约38公里、约95分钟；1号线河滨公园→北京路3站约9分钟，北京路换3号线至桐木岭（省委党校）19站约51分钟，桐木岭站乘花溪18路1线9站约29分钟到古镇东门路口。另附公交直达方案203路约95分钟。说明老城到青岩需“地铁+公交”长距离接驳。",
+      "source_urls": [
+        "腾讯地图路径规划（WebSearch 内置参考资料，2026-11-29检索，未提供直链）",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ],
+      "verification_status": "平台显示",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "喷水池站（1/2号线换乘）",
+      "to": "黔灵山公园",
+      "evidence": "贵阳网三日攻略：从喷水池进站乘1号线至八鸽岩站，C出口出站后步行600米抵达公园大门，园区门口扫码预约入园。贵阳市文旅局清明交通攻略另给出优先方案：乘3号线到“黔灵山公园站”C出口出站即到南门；公交1、2、16、22路至“黔灵山公园站”步行280米（约4分钟），或多路公交至“北京西路站”步行380米（约5分钟）。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "市区（轨道3号线桐木岭站/浪风关站）",
+      "to": "青岩古镇",
+      "evidence": "贵阳市文旅局2026-04-03清明交通攻略官方接驳说明：乘3号线至桐木岭站（A口出）换乘203路、210路或打车（约15分钟）至青岩古镇；也可乘203路、210路、机场巴士5号线公交直达。贵阳网三日攻略给出另一路径：2号线延安西路站换3号线至浪风关站D出口，乘花溪18路1号线。",
+      "source_urls": [
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "天河潭景区",
+      "to": "天河潭站（S1线）",
+      "evidence": "贵阳市文旅局2026-04-03清明交通攻略官方接驳说明：乘坐S1线至天河潭站，出站后按地标指引步行约5分钟即可到达景区大门；211路、701路、706路、711路等公交可达天河潭站或附近，下车后步行约4-8分钟。S1线于2024-12-28开通，13站，在中曹司站换3号线、望城坡站换1号线。",
+      "source_urls": [
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "贵阳龙洞堡国际机场 / 贵阳北站",
+      "to": "喷水池片区酒店",
+      "evidence": "贵阳网三日攻略：落地贵阳后建议入住市区核心地段（喷水池、大十字附近），无论从龙洞堡机场飞抵还是高铁抵达贵阳北站，均可便捷换乘地铁，20多分钟就能直达喷水池周边酒店。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "东山寺（蟠桃宫入口）",
+      "to": "甲秀楼",
+      "evidence": "贵阳网三日攻略：从东山寺蟠桃宫入口下山，马路对面乘坐307路、61路公交车，17分钟到达甲秀楼。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "甲秀楼",
+      "to": "青云市集",
+      "evidence": "贵阳网三日攻略：从甲秀楼步行20分钟左右即可到达青云市集。贵阳地铁官方公众号：1号线河滨公园站A口步行约925米到青云路步行街（含青云市集）。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "http://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzAzNQ==&mid=2247518277&idx=1&sn=fada68a451d9db508a035e77d7de31d5"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "花果园（松花路站）",
+      "to": "太平路（喷水池站）",
+      "evidence": "贵阳网三日攻略：从花果园乘3号线到延安西路站换2号线到喷水池站，G出口出站步行200米到太平路。贵阳地铁官方公众号口径为喷水池站G口步行约252米。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "http://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzAzNQ==&mid=2247518277&idx=1&sn=fada68a451d9db508a035e77d7de31d5"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "夜郎谷",
+      "to": "花果园国际文化艺术交流中心",
+      "evidence": "贵阳网三日攻略：从夜郎谷景区乘大学城2路公交到轨道浪风关站，换乘3号线至松花路站A出口，往花果园湿地公园湖边方向步行，可拍到交流中心全貌与双子塔。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "贵州省地质博物馆",
+      "to": "贵州省博物馆",
+      "evidence": "贵阳网三日攻略：两地之间推荐打车，20分钟即可到达以节约时间。两地同在观山湖区但分属不同地铁站方向。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "贵州省博物馆",
+      "to": "阿云朵仓",
+      "evidence": "贵阳网三日攻略：从省博步行500米到国际生态会议中心站B口乘1号线到阳关站，B出口出站步行1200米到达阿云朵仓。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "新路口 / 箭道街路口公交站",
+      "to": "青云市集（青云路步行街）",
+      "evidence": "贵阳市文旅局清明交通攻略：可乘1路、2路、4路、6路、11路、15路、16路、18路、29路、36路、42路、43路、63路、78路、81路、82路、219路、237路、253路、306路、308路、310路、319路、B272路、V15路等公交，在“新路口”“箭道街路口”站下车。",
+      "source_urls": [
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    },
+    {
+      "from": "夜游末班时间参考",
+      "to": "地铁1/2/3/S1线",
+      "evidence": "贵阳市人民政府2026-07-07报道：常规末班为23:00左右（1/2/3号线运营6:20-23:00、S1线6:20-23:00）；2026年7月1日至8月31日避暑季全线网常态延时运营30分钟，各线路起点站末班车23:30。报道举例2号线往白云北路方向末班车延时至凌晨0点左右。该延时为季节性措施。",
+      "source_urls": [
+        "https://www.guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202607/t20260707_90592674.html",
+        "https://www.gywb.cn/system/2023/12/14/091051447.shtml",
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html"
+      ],
+      "verification_status": "已核实",
+      "verify_date": "2026-11-29"
+    }
+  ],
+  "not_same_day": [
+    {
+      "places": [
+        "青岩古镇",
+        "甲秀楼",
+        "青云市集",
+        "太平路",
+        "民生路"
+      ],
+      "reason": "花溪区人民政府明确青岩古镇位于花溪区南部，距贵阳市中心城区29公里、距花溪城区12公里，虽在“省会城市1小时经济圈内”，但与老城核心街区不在同一片区；贵阳网三日攻略把甲秀楼、青云市集、民生路放在Day1老城线，把青岩古镇放在Day2并注明“合理分配时间，避免往返绕路”；官方接驳需3号线桐木岭站换203/210路或打车约15分钟，返程亦然。故老城小吃与夜游一线不宜与青岩古镇同日硬串。",
+      "source_urls": [
+        "https://www.huaxi.gov.cn/xwzx/hxyw/202505/t20250521_87901453.html",
+        "https://huaxi.gov.cn/zwgkgb/zdlygk_5804950/whlycyfzjwwbh/202010/t20201029_64636553.html",
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ]
+    },
+    {
+      "places": [
+        "天河潭",
+        "甲秀楼",
+        "青云市集",
+        "贵州省博物馆"
+      ],
+      "reason": "贵阳网景区介绍：天河潭位于花溪区石板镇，距贵阳市中心24公里、距花溪13公里（另一篇贵阳网文章写距市中心20公里，位于贵阳市与贵安新区交界处）；接入方向为S1线天河潭站（贵安新区方向），与老城/观山湖方向需在望城坡站换1号线或中曹司站换3号线。景区本身为溶洞+瀑布+峡谷型大景区，平台建议游玩3-4小时，且与老城地标分属相反方向，不宜与老城/观山湖景点同日串联。",
+      "source_urls": [
+        "https://www.gywb.cn/system/2021/08/09/031484259.shtml",
+        "https://www.gywb.cn/system/2021/04/26/031193698.shtml",
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ]
+    },
+    {
+      "places": [
+        "青岩古镇",
+        "天河潭"
+      ],
+      "reason": "两者虽同处花溪区，但分属不同轨道方向：青岩古镇在3号线南端桐木岭/浪风关一带再换公交，天河潭在S1线西端天河潭站，两线需在中间站中曹司换乘。腾讯地图路径规划（平台显示）：青岩古镇到天河潭公共交通约36.8公里、约95分钟（花溪18路1线→3号线→S1号线）；另一直达公交方案约32.3公里、约115分钟。两地叠加游览时间会挤占全天，不建议同日。",
+      "source_urls": [
+        "腾讯地图路径规划（WebSearch 内置参考资料，2026-11-29检索，未提供直链）",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html",
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+      ]
+    },
+    {
+      "places": [
+        "贵州省博物馆",
+        "观山湖公园",
+        "甲秀楼",
+        "青云市集"
+      ],
+      "reason": "分属观山湖区与南明老城两个片区：贵阳网三日攻略把观山湖公园、贵州省地质博物馆、贵州省博物馆、阿云朵仓放在Day3观山湖线，把甲秀楼、青云市集放在Day1老城线；且观山湖片区内部地质博物馆到省博官方也建议打车20分钟，省博到阿云朵仓需1号线加步行。与老城夜游线同日会造成大跨度往返。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "https://www.guizhou.gov.cn/yycj/bwg/"
+      ]
+    },
+    {
+      "places": [
+        "镇山村",
+        "青岩古镇"
+      ],
+      "reason": "贵阳市人民政府秋游攻略明确：镇山村藏于花溪水库半岛之上，建议自驾出行，市区出发约40分钟，村寨规模不大、半天即可游玩；青岩古镇官方接驳亦需3号线换公交或打车约15分钟。二者虽同属花溪方向，但各自都需要半天量级时间，同一个自然日难以兼顾。",
+      "source_urls": [
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgysjzc/qsp/qsp_lygl/202608/t20260814_90732906.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://www.huaxi.gov.cn/xwzx/hxyw/202505/t20250521_87901453.html"
+      ]
+    },
+    {
+      "places": [
+        "黔灵山公园",
+        "天河潭",
+        "青岩古镇"
+      ],
+      "reason": "贵阳网三日攻略把黔灵山公园归入Day1老城线（喷水池1号线至八鸽岩站C口步行600米，或3号线黔灵山公园站C口直达南门），而把青岩古镇、天河潭归入远郊线；远郊两点均需长距离换乘+公交接驳，且天河潭/青岩古镇本身各需数小时，与黔灵山公园同日会显著超负荷。",
+      "source_urls": [
+        "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://fgw.guizhou.gov.cn/zwgk/zdlyxx/jffw/zcwj/202601/P020260205655508332150.pdf"
+      ]
+    }
+  ],
+  "metro_lines": [
+    {
+      "line": "1号线",
+      "key_stations": [
+        "窦官站",
+        "下麦西站",
+        "老湾塘站",
+        "阅山湖公园站",
+        "林城西路站（换乘2号线）",
+        "观山湖公园站",
+        "国际生态会议中心站",
+        "阳关站",
+        "新寨站",
+        "白鹭湖站",
+        "贵阳北站",
+        "雅关站",
+        "南垭路站",
+        "八鸽岩站",
+        "北京路站（换乘3号线）",
+        "喷水池站（换乘2号线）",
+        "中山西路站",
+        "河滨公园站",
+        "贵阳火车站",
+        "沙冲路站",
+        "望城坡站（换乘S1线）",
+        "珠江路站",
+        "长江路站",
+        "清水江路站",
+        "小孟工业园站"
+      ],
+      "source_urls": [
+        "https://www.gywb.cn/system/2021/04/27/031197455.shtml",
+        "https://www.peopleapp.com/rmharticle/30014723932",
+        "https://www.gywb.cn/system/2023/12/14/091051447.shtml",
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html"
+      ],
+      "verification_status": "已核实"
+    },
+    {
+      "line": "2号线",
+      "key_stations": [
+        "白云北路站",
+        "白云中路站",
+        "云峰大道站",
+        "泉湖公园站",
+        "枫林路站",
+        "诚信路站",
+        "林城西路站（换乘1号线）",
+        "观山西路站",
+        "兴筑路站",
+        "金阳医院站",
+        "金阳南路站",
+        "茶园站",
+        "百花大道站",
+        "马王庙站",
+        "北京西路站",
+        "改茶路站",
+        "黔春路站",
+        "延安西路站（换乘3号线）",
+        "紫林庵站",
+        "喷水池站（换乘1号线）",
+        "阳明祠站",
+        "省人民医院站",
+        "宝山南路站",
+        "油榨街站",
+        "贵钢站",
+        "富源北路站",
+        "森林公园站",
+        "见龙洞站",
+        "龙洞堡机场站",
+        "小碧站",
+        "云盘站",
+        "中兴路站"
+      ],
+      "source_urls": [
+        "https://www.gywb.cn/system/2021/04/27/031197455.shtml",
+        "https://www.gywb.cn/system/2023/12/14/091051447.shtml",
+        "https://jw.guiyang.gov.cn/xxgk/xxgkjyta/202409/t20240909_85677193.html"
+      ],
+      "verification_status": "已核实"
+    },
+    {
+      "line": "3号线",
+      "key_stations": [
+        "洛湾站",
+        "东风（贵黔医院）站",
+        "师范学院站",
+        "高新路站",
+        "新添站",
+        "顺海站",
+        "茶店站",
+        "大营坡站",
+        "贵医站",
+        "北京路站（换乘1号线）",
+        "黔灵山公园站",
+        "延安西路站（换乘2号线）",
+        "松花路站",
+        "花果园站",
+        "五里冲站",
+        "太慈桥站",
+        "皂角井站",
+        "四方河（省中医院）站",
+        "甘荫塘站",
+        "中曹司站（换乘S1线）",
+        "十里河滩站",
+        "孔学堂站",
+        "贵州大学站",
+        "花溪公园站",
+        "学士路站",
+        "明珠大道站",
+        "花溪南站",
+        "浪风关站",
+        "桐木岭（省委党校）站"
+      ],
+      "source_urls": [
+        "https://www.gypeace.gov.cn/bb/202312/t20231215_83354296.html",
+        "https://www.gywb.cn/system/2023/12/14/091051447.shtml",
+        "https://rb.gywb.cn/epaper/gyrb/res/2023-12/15/A01/gyrb5493210.pdf",
+        "https://wb.gywb.cn/epaper/gywb/html/2024-12/16/content_21251.htm"
+      ],
+      "verification_status": "已核实"
+    },
+    {
+      "line": "S1线（与天河潭接驳相关，补充）",
+      "key_stations": [
+        "皂角坝站",
+        "贵安站",
+        "大科城站",
+        "数谷大道站",
+        "星月湖站",
+        "大龙井站",
+        "天河潭站",
+        "石板哨站",
+        "金竹站",
+        "中曹司站（换乘3号线）",
+        "锦江路站",
+        "小河站",
+        "望城坡站（换乘1号线）"
+      ],
+      "source_urls": [
+        "https://guiyang.gov.cn/zwgk/zwgkxwdt/zwgkxwdtjrgy/202412/t20241227_86408762.html",
+        "https://wb.gywb.cn/epaper/gywb/res/2024-12/26/A03/gywbgywb20241226A03.pdf",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html"
+      ],
+      "verification_status": "已核实"
+    }
+  ],
+  "ticket_crosscheck": [
+    {
+      "attraction": "甲秀楼（含翠微园）",
+      "official": "贵州省文化和旅游厅《贵州省A级旅游景区名录》（2026-02-09）：贵阳市南明甲秀楼景区，AAA，是否收门票“否”，免费。贵阳市文物保护中心公告（2026-08-31，贵阳网2026-09-03转发）：甲秀楼（翠微园）自2026年9月2日起恢复周一闭馆（国家法定节假日、重要时间节点除外），开放时间为每周二至周日9:00—18:00。贵阳地铁官方公众号2026春节攻略：门票免费。",
+      "platform": "同程：当前营业状态09:00-18:00（18:00停止入园）；腾讯地图：周二至周日09:00-18:00、周一闭馆，亮灯19:30-22:00；百度百科：09:00-17:00（16:30停止入园）；携程/同程门票均显示免费。",
+      "conclusion": "门票免费各口径一致，无需预约；开放时间以市文物保护中心2026-09-02起“周二至周日9:00—18:00、周一闭馆”为准，百度百科17:00闭馆为旧口径。甲秀楼无同名地铁站：贵阳地铁官方口径为1号线中山西路站D口步行约1.4公里；贵阳市政府“爽爽贵阳新十景”页面却写“地铁1号线省人民医院站A口”，而省人民医院站属2号线，该官方页面线路号有误，已记录。",
+      "source_urls": [
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+        "https://m.ly.com/scenery_2/#/pages/list/list?cityId=114&keyword=甲秀楼&refid=2000411121",
+        "http://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzAzNQ==&mid=2247518277&idx=1&sn=fada68a451d9db508a035e77d7de31d5",
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgyxsj"
+      ]
+    },
+    {
+      "attraction": "黔灵山公园",
+      "official": "贵州省发展改革委《贵州省政府定价景区门票及景区内交通运输服务价格清单（2026年版）》：贵阳黔灵山公园，4A，市级，门票价格0元（缆车另行收费，上行20元/下行15元/往返30元）。贵州省文旅厅A级景区名录（2026-02-09）：免费。人民网贵州频道2026-04-28引黔灵山公园管理处：实行免费入园政策，游客需提前预约，未预约游客将无法入园；每日入园时间7:00—20:00；预约渠道为微信公众号“黔灵山公园”或“贵客荟”小程序实名登记。贵阳市政府2023年游玩指南曾写票价5元（旧口径）。",
+      "platform": "携程起售价0.00元；腾讯地图开放时间07:00-20:00；腾讯网攻略写7:00-22:00（22:00停止入园）；云岩区政府2026名录免费。",
+      "conclusion": "现行官方口径为免费且强制实名预约（未预约不得入园），“5元”来自2023年市政府旧指南，已失效；开放时间以公园管理处7:00—20:00为准，平台22:00口径不一致。",
+      "source_urls": [
+        "https://fgw.guizhou.gov.cn/zwgk/zdlyxx/jffw/zcwj/202601/P020260205655508332150.pdf",
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://gz.people.com.cn/n2/2026/0428/c371755-41565934.html",
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgysjzc/sxp/sxp_lygl/202307/t20230714_80940445.html",
+        "https://guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202603/t20260331_89935099.html"
+      ]
+    },
+    {
+      "attraction": "青岩古镇",
+      "official": "贵州省发展改革委2026年版政府定价清单：青岩古镇景区，5A，市级，门票10元、套票60元。贵州省文旅厅A级景区名录（2026-02-09）：门票10元、套票60元。贵阳市人民政府《点击查收秋天的第一份秋游贵阳攻略》（2026-08-14）：门票大门票10元、套票60元。花溪区人民政府：青岩古镇位于花溪区南部，距贵阳市中心城区29公里、距花溪城区12公里。",
+      "platform": "携程起售价60.00元（另有“状元的路”体验票29.9元、观光小火车20元、人工讲解198元）；同程：门票+慈云寺/赵公专祠/龙泉寺/状元故居/城墙等联票60元、“状元的路”29.9元，显示全天24小时开放；腾讯地图：全天开放，联系电话4001169666；百度百科：08:10-22:00（文物景点08:10-17:40）；贵阳市政府冬游攻略写9:00-17:30。",
+      "conclusion": "官方大门票10元、套票60元；平台“60元起”实为套票/联票价格而非大门票，易被误读。开放时间平台“全天开放”与政府攻略9:00-17:30、百科08:10-17:40（文物点）冲突；建议按官方套票口径购票并以景区当日公告为准。",
+      "source_urls": [
+        "https://fgw.guizhou.gov.cn/zwgk/zdlyxx/jffw/zcwj/202601/P020260205655508332150.pdf",
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgysjzc/qsp/qsp_lygl/202608/t20260814_90732906.html",
+        "https://m.ctrip.com/webapp/tnt/list?allianceid=6032594&sid=170732500&pagetype=city&citytype=dt&keyword=青岩古镇&id=33&pshowcode=Ticket2",
+        "https://m.ly.com/scenery_2/#/pages/list/list?cityId=114&keyword=青岩古镇&refid=2000411121",
+        "https://www.huaxi.gov.cn/xwzx/hxyw/202505/t20250521_87901453.html"
+      ]
+    },
+    {
+      "attraction": "天河潭",
+      "official": "贵州省发展改革委《贵州省政府定价景区门票及景区内交通运输服务价格清单（2026年版）》：天河潭旅游度假区，4A，市级，门票旺季50元/淡季40元，观光车单程15元。贵州省文旅厅A级景区名录（2026-02-09）：贵阳市花溪区天河潭景区，4A，门票10元、通票80元（80元通票含景区门票、旱溶洞观光票、观光车往返票；高空索道80元）。贵阳市文旅局2026-04-03交通攻略仅给出接驳方式，未列票价。贵阳网景区介绍：天河潭位于花溪区石板镇，距贵阳市中心24公里、距花溪13公里。",
+      "platform": "携程起售价68.00元；“通票+往返观光车”75元、“通票+往返观光车+竹筏漂流”148元、高空滑翔索道49.9元。腾讯地图营业时间：11月1日—次年2月28日09:00-17:00，3月1日—10月31日08:30-18:00（16:30停止入园）。",
+      "conclusion": "官方两份文件自身口径不同（发改委旺季50/淡季40 + 观光车单程15；文旅厅名录门票10/通票80含观光车往返），平台68元与两者均不一致。本条不自行择一定价，出行前须查景区官方小程序/公众号当日公告。",
+      "source_urls": [
+        "https://fgw.guizhou.gov.cn/zwgk/zdlyxx/jffw/zcwj/202601/P020260205655508332150.pdf",
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+        "https://m.ctrip.com/webapp/you/gspoi/sight/33/0.html?poiId=75934",
+        "https://www.gywb.cn/system/2021/08/09/031484259.shtml",
+        "https://www.gywb.cn/system/2021/04/26/031193698.shtml"
+      ]
+    },
+    {
+      "attraction": "文昌阁",
+      "official": "贵州省文化和旅游厅A级景区名录（2026-02-09）：贵阳市云岩区文昌阁景区，AA，免费。贵阳市文物保护中心公告（2026-08-31，贵阳网2026-09-03）：自2026年9月2日起恢复周一闭馆（国家法定节假日、重要时间节点除外），每周二至周日9:00—18:00。贵阳市人民政府“爽爽贵阳新十景”：地铁2号线阳明祠站B口可至。",
+      "platform": "腾讯地图：周二至周日09:00-17:00（17:00停止入场），周一闭馆；顶端新闻/腾讯新闻攻略：周二至周日9:00-18:00；云岩区政府A级名录：免费。",
+      "conclusion": "门票免费一致；开放时间以市文物保护中心9:00—18:00为准，腾讯地图17:00停止入场为旧口径或平台未更新。",
+      "source_urls": [
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgyxsj"
+      ]
+    },
+    {
+      "attraction": "阳明祠",
+      "official": "贵州省文化和旅游厅A级景区名录（2026-02-09）：贵阳市云岩区阳明祠景区，AAA，免费。贵阳市文物保护中心公告（2026-08-31，贵阳网2026-09-03）：自2026年9月2日起恢复周一闭馆，每周二至周日9:00—18:00。贵阳市人民政府《秋游贵阳攻略》（2026-08-14）：阳明祠门票免费，并提示可与文昌阁、民生路串联打卡。",
+      "platform": "腾讯地图：周二至周日09:00-18:00（18:00停止入园），周一闭馆，法定节假日周一开放；云岩区政府名录、腾讯新闻、今日头条攻略均为免费。",
+      "conclusion": "门票与开放时间官方、平台口径基本一致，无实质差异；平台补充“法定节假日周一开放”与官方“国家法定节假日除外”相符。",
+      "source_urls": [
+        "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+        "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+        "https://guiyang.gov.cn/ztzl/rdzt/ssgysjzc/qsp/qsp_lygl/202608/t20260814_90732906.html",
+        "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html"
+      ]
+    },
+    {
+      "attraction": "贵州省博物馆",
+      "official": "贵州省人民政府官网参观指南：免费预约进馆，周二至周日免费开放、周一闭馆（节假日除外），9:00开馆、16:00停止入馆、17:00闭馆；实行实名制预约参观，原则上不接待非预约观众（3岁以下小孩可不预约）；地铁1号线国际生态会议中心站B出口。官网ww.gzmuseum.com同口径。2026年劳动节公告：节假日延时9:00-18:00（17:00停止入馆），每日预约限流15000人，支持提前10天预约；定时免费讲解为9:30与14:00（省政府指南写10:00与14:30）。",
+      "platform": "携程起售价0.00元；同程：09:00-17:00（16:00停止入园）；腾讯地图：7-8月周六延时至21:00（20:00停止入馆）。",
+      "conclusion": "免费一致；关键差异是平台通常不提示“强制实名预约、非预约不得入馆”，此为硬性前置条件。节假日/暑期延时时段、免费讲解场次在不同官方页面间亦有出入，按参观当日公告执行。",
+      "source_urls": [
+        "https://www.guizhou.gov.cn/yycj/bwg/",
+        "https://ww.gzmuseum.com",
+        "http://mp.weixin.qq.com/s?__biz=MzA3OTUzODc3Mw==&mid=2648889083&idx=2&sn=a8849ad31770fbc770214c2e41770a7c",
+        "https://m.ctrip.com/webapp/you/gspoi/sight/33/0.html?poiId=13656599",
+        "https://m.ly.com/scenery_2/#/pages/list/list?cityId=114&keyword=贵州省博物馆&refid=2000411121"
+      ]
+    }
+  ]
+}

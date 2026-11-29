@@ -1,0 +1,537 @@
+[
+  {
+    "route_id": "R_A",
+    "route_name": "A 经典城市文化线",
+    "theme": "老城文脉 · 博物馆 · 古建 · 夜市",
+    "suitable_for": "首次到访、希望一次看懂贵阳历史与城市地标的人",
+    "segments": [
+      {
+        "period": "上午",
+        "start": "09:00",
+        "end": "10:30",
+        "attraction_ids": [
+          "A09"
+        ],
+        "merchant_ids": [],
+        "activity": "贵州省民族博物馆：看贵州18个世居民族服饰与银饰，免费但需预约。",
+        "food": "无（馆内不安排用餐）",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 90,
+        "transport": "地铁1号线河滨公园站A口步行约300-576米；周一闭馆。",
+        "distance_basis": "坐标直线距离+官方地铁出口步行口径",
+        "source_urls": [
+          "https://gzsmzmuseum.cn/KCO/detail/news-30.html",
+          "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html",
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+        ],
+        "note": "需通过官网/公众号实名预约；周一闭馆。"
+      },
+      {
+        "period": "上午",
+        "start": "11:00",
+        "end": "12:00",
+        "attraction_ids": [
+          "A01",
+          "A02"
+        ],
+        "merchant_ids": [],
+        "activity": "甲秀楼与翠微园：浮玉桥连接两处，南明河畔拍古楼全景。",
+        "food": "无",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 60,
+        "transport": "贵州省民族博物馆打车/公交至甲秀楼；两点间步行过浮玉桥。",
+        "distance_basis": "A01与A02坐标直线距离约35米（模型计算）",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/09/03/a3c4fd5a0f1f4f2f955b4c58a8a56103.html",
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html"
+        ],
+        "note": "甲秀楼无同名地铁站；周一闭馆。"
+      },
+      {
+        "period": "中午",
+        "start": "12:10",
+        "end": "13:00",
+        "attraction_ids": [],
+        "merchant_ids": [
+          "M01"
+        ],
+        "activity": "护国路午餐：南门口肠旺面（大南门店）。",
+        "food": "招牌肠旺面、脆哨肠旺面、血旺、泡菜",
+        "dish_prices": "招牌肠旺面15元；脆哨肠旺面14元；血旺2元（腾讯地图推荐菜标价）",
+        "food_cost_cny_per_person": 17,
+        "ticket_cny_per_person": 0,
+        "duration_min": 50,
+        "transport": "甲秀楼步行约500-800米至护国路（坐标直线约250米，按实际路网步行）。",
+        "distance_basis": "坐标直线距离计算，步行距离为经验换算，非实测",
+        "source_urls": [
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": "平台营业时间06:00-17:00；用户评论称曾营业至凌晨，冲突已列入待核实清单。"
+      },
+      {
+        "period": "下午",
+        "start": "13:30",
+        "end": "14:15",
+        "attraction_ids": [
+          "A03"
+        ],
+        "merchant_ids": [],
+        "activity": "文昌阁：老城九角攒尖顶古建筑，全国重点文保单位。",
+        "food": "无",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 45,
+        "transport": "护国路步行至文昌北路1号；地铁2号线阳明祠站B口亦可到达。",
+        "distance_basis": "坐标直线距离计算",
+        "source_urls": [
+          "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+          "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+        ],
+        "note": "周一闭馆。"
+      },
+      {
+        "period": "下午",
+        "start": "14:40",
+        "end": "15:40",
+        "attraction_ids": [
+          "A05"
+        ],
+        "merchant_ids": [],
+        "activity": "阳明祠：扶风山心学文化，碑刻、古树与茶歇。",
+        "food": "祠内茶楼品茶（自费，价格待核实）",
+        "dish_prices": "待核实",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 60,
+        "transport": "文昌阁步行约700米（坐标直线约650米）或地铁2号线阳明祠站。",
+        "distance_basis": "坐标直线距离计算；分钟数为模型估算",
+        "source_urls": [
+          "https://map.qq.com/m/detail/poi/poid=16131513101511056836",
+          "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+        ],
+        "note": ""
+      },
+      {
+        "period": "傍晚",
+        "start": "16:10",
+        "end": "18:00",
+        "attraction_ids": [
+          "A04"
+        ],
+        "merchant_ids": [],
+        "activity": "东山寺遗址登山看日落，俯瞰老城、南明河与花果园双子塔。",
+        "food": "山顶六合斋斋饭12-15元/人（攻略提及，待核实）",
+        "dish_prices": "斋饭12-15元（待核实）",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 110,
+        "transport": "阳明祠步行上山；下山可从蟠桃宫口乘307路/61路公交17分钟到甲秀楼（贵阳网攻略）。",
+        "distance_basis": "官方给出公交17分钟；其余为坐标直线计算",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": "开放时间多源冲突，日落前抵达需注意闭园时间。"
+      },
+      {
+        "period": "晚上",
+        "start": "18:20",
+        "end": "19:30",
+        "attraction_ids": [],
+        "merchant_ids": [
+          "M31"
+        ],
+        "activity": "省府路石板街晚餐：老凯俚酸汤鱼（省府店），红酸汤非遗工艺。",
+        "food": "老凯俚酸汤鱼、江团酸汤鱼、豆腐圆子、米豆腐",
+        "dish_prices": "老凯俚酸汤鱼29元；江团酸汤鱼79元；豆腐圆子38元；人均82元（腾讯地图）",
+        "food_cost_cny_per_person": 82,
+        "ticket_cny_per_person": 0,
+        "duration_min": 70,
+        "transport": "东山寺打车至省府路12号；或公交至省府路。",
+        "distance_basis": "打车路线未给出实测时长，费用待核实",
+        "source_urls": [
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": "人均82元为平台显示；节假日排队时间较长。"
+      },
+      {
+        "period": "晚上",
+        "start": "19:50",
+        "end": "21:00",
+        "attraction_ids": [
+          "A17"
+        ],
+        "merchant_ids": [
+          "M48"
+        ],
+        "activity": "青云市集夜游：老厂房改造的国家级夜间文旅消费集聚区，拍霓虹招牌。",
+        "food": "巧八角·冰浆·冰粉（青云市集店）",
+        "dish_prices": "冰浆/冰粉人均19元（平台显示）",
+        "food_cost_cny_per_person": 19,
+        "ticket_cny_per_person": 0,
+        "duration_min": 70,
+        "transport": "省府路步行/打车至青云路83号；甲秀楼步行约20分钟可达青云市集（贵阳网攻略）。",
+        "distance_basis": "贵阳网给出甲秀楼→青云市集步行约20分钟",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      }
+    ],
+    "transport_cost_cny_per_person": 4,
+    "transport_cost_basis": "地铁2元起步（贵阳日报2024-12-29：线网2元起步11元封顶），全程以步行为主、含1-2次地铁/公交，按4元/人计；打车自费未计入。",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://whhly.guizhou.gov.cn/ggfw/whlyml/lyjqml/202602/t20260209_89470788.html"
+    ],
+    "budget": {
+      "tickets_cny_per_person": 0,
+      "food_cny_per_person": 118,
+      "transport_cny_per_person": 4,
+      "total_cny_per_person": 122,
+      "currency": "CNY",
+      "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。"
+    },
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_B",
+    "route_name": "B 自然风光 + 本地美食线",
+    "theme": "山林湖泊 · 城市湿地 · 酸汤牛肉 · 夜市",
+    "suitable_for": "喜欢自然与市井美食、希望上午爬山下午轻松的人",
+    "segments": [
+      {
+        "period": "上午",
+        "start": "08:00",
+        "end": "11:30",
+        "attraction_ids": [
+          "A06",
+          "A07",
+          "A32"
+        ],
+        "merchant_ids": [],
+        "activity": "黔灵山公园：弘福寺、黔灵湖、野生猕猴；公园免费但须提前实名预约。",
+        "food": "园内小吃（自费，待核实）",
+        "dish_prices": "待核实",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 210,
+        "transport": "地铁3号线黔灵山公园站C口出即到南门；或1号线八鸽岩站C口步行600米；园内步行串联。",
+        "distance_basis": "官方接驳口径（贵阳市文旅局2026-04-03）",
+        "source_urls": [
+          "https://wlj.guiyang.gov.cn/jdhy/hygq/202604/t20260403_89963257.html",
+          "https://gz.people.com.cn/n2/2026/0428/c371755-41565934.html"
+        ],
+        "note": "未预约不得入园；弘福寺入寺票价0元/2元多源冲突，待核实。"
+      },
+      {
+        "period": "中午",
+        "start": "12:00",
+        "end": "12:50",
+        "attraction_ids": [],
+        "merchant_ids": [
+          "M20",
+          "M21"
+        ],
+        "activity": "六广门一带吃糯米饭：毛阿姨糯米饭、友谊路糯米饭。",
+        "food": "糯米饭",
+        "dish_prices": "毛阿姨7元/人；友谊路10元/人（平台显示）",
+        "food_cost_cny_per_person": 17,
+        "ticket_cny_per_person": 0,
+        "duration_min": 50,
+        "transport": "黔灵山公园南门步行/公交至沙河街138号；两店相距约800米（坐标直线）。",
+        "distance_basis": "坐标直线距离计算",
+        "source_urls": [
+          "腾讯地图POI检索（WebSearch返回，未提供直链）",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "下午",
+        "start": "14:00",
+        "end": "16:00",
+        "attraction_ids": [
+          "A21",
+          "A22"
+        ],
+        "merchant_ids": [],
+        "activity": "花果园湿地公园与购物中心：拍花果园国际文化艺术交流中心与双子塔。",
+        "food": "无",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 120,
+        "transport": "地铁3号线花果园站；从黔灵山方向乘1号线北京路站换3号线（贵阳网攻略）。",
+        "distance_basis": "贵阳网三日攻略给出换乘路径，未给出全程分钟数",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "傍晚",
+        "start": "16:30",
+        "end": "17:40",
+        "attraction_ids": [],
+        "merchant_ids": [
+          "M34"
+        ],
+        "activity": "花果园国际中心晚餐：贵厨酸汤牛肉。",
+        "food": "酸汤牛肉",
+        "dish_prices": "人均73元（平台显示）",
+        "food_cost_cny_per_person": 73,
+        "ticket_cny_per_person": 0,
+        "duration_min": 70,
+        "transport": "花果园湿地公园步行至贵阳国际中心3号A座（坐标直线约450米）。",
+        "distance_basis": "坐标直线距离计算",
+        "source_urls": [
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "晚上",
+        "start": "18:30",
+        "end": "20:30",
+        "attraction_ids": [
+          "A20"
+        ],
+        "merchant_ids": [
+          "M06",
+          "M26"
+        ],
+        "activity": "太平路City Walk：贯城河复流、后备箱市集、早C晚A；顺路吃程肠旺与雷家豆腐圆子。",
+        "food": "程肠旺、雷家豆腐圆子",
+        "dish_prices": "程肠旺14元/人；雷家豆腐圆子15元/人（平台显示）",
+        "food_cost_cny_per_person": 29,
+        "ticket_cny_per_person": 0,
+        "duration_min": 120,
+        "transport": "花果园乘3号线到延安西路站换2号线到喷水池站G口，步行200米到太平路（贵阳网攻略）。",
+        "distance_basis": "贵阳网官方给出换乘路径与出口步行200米",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      }
+    ],
+    "transport_cost_cny_per_person": 6,
+    "transport_cost_basis": "地铁2元起步、线网11元封顶（贵阳日报2024-12-29）；本线含两次换乘，按6元/人计；打车自费未计入。",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "budget": {
+      "tickets_cny_per_person": 0,
+      "food_cny_per_person": 119,
+      "transport_cny_per_person": 6,
+      "total_cny_per_person": 125,
+      "currency": "CNY",
+      "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。"
+    },
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29"
+  },
+  {
+    "route_id": "R_C",
+    "route_name": "C 年轻人 City Walk + 拍照线",
+    "theme": "老街小吃 · 网红街区 · 日落机位 · 霓虹夜市",
+    "suitable_for": "喜欢边走边拍、以小吃代替正餐的年轻人",
+    "segments": [
+      {
+        "period": "上午",
+        "start": "09:30",
+        "end": "11:30",
+        "attraction_ids": [
+          "A19",
+          "A18"
+        ],
+        "merchant_ids": [
+          "M22",
+          "M26"
+        ],
+        "activity": "正新街、民生路老街小吃扫描：街巷市井与老字号招牌拍照。",
+        "food": "郭记姐妹糯米饭、雷家豆腐圆子",
+        "dish_prices": "糯米饭10元/人；豆腐圆子15元/人（平台显示）",
+        "food_cost_cny_per_person": 25,
+        "ticket_cny_per_person": 0,
+        "duration_min": 120,
+        "transport": "地铁1/2号线喷水池站H口步行可达；两街紧邻，蔡家街距民生路约200米（市政府攻略）。",
+        "distance_basis": "市政府给出街道相邻约200米",
+        "source_urls": [
+          "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "中午",
+        "start": "12:00",
+        "end": "13:00",
+        "attraction_ids": [],
+        "merchant_ids": [
+          "M14"
+        ],
+        "activity": "飞山街午餐：杨姨妈丝娃娃，15种小菜自助卷。",
+        "food": "丝娃娃、怪噜饭、冰粉",
+        "dish_prices": "人均33元（平台显示）",
+        "food_cost_cny_per_person": 33,
+        "ticket_cny_per_person": 0,
+        "duration_min": 60,
+        "transport": "民生路步行/打车至飞山街171号；紫林庵地铁站B口步行400米。",
+        "distance_basis": "腾讯新闻打卡指南给出地铁出口步行400米",
+        "source_urls": [
+          "https://news.qq.com/rain/a/20230808A0546P00",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "下午",
+        "start": "13:30",
+        "end": "15:00",
+        "attraction_ids": [
+          "A20"
+        ],
+        "merchant_ids": [],
+        "activity": "太平路：贯城河、后备箱市集、咖啡与精酿，白天拍街景。",
+        "food": "咖啡/特调（自费，待核实）",
+        "dish_prices": "待核实",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 90,
+        "transport": "飞山街步行/地铁至喷水池站G口，步行200米到太平路（贵阳网攻略）。",
+        "distance_basis": "贵阳网给出喷水池站G口步行200米",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "下午",
+        "start": "15:20",
+        "end": "16:20",
+        "attraction_ids": [
+          "A03",
+          "A05"
+        ],
+        "merchant_ids": [],
+        "activity": "文昌阁与阳明祠：古建与心学文化街拍，绿荫巷道。",
+        "food": "无",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 60,
+        "transport": "太平路步行至文昌阁，再步行至阳明祠（坐标直线约650米）。",
+        "distance_basis": "坐标直线距离计算",
+        "source_urls": [
+          "https://www.yunyan.gov.cn/wcyy/cyyy/jqzy/202611/t20261112_91098761.html",
+          "https://map.qq.com/m/detail/poi/poid=16131513101511056836"
+        ],
+        "note": ""
+      },
+      {
+        "period": "傍晚",
+        "start": "16:40",
+        "end": "18:20",
+        "attraction_ids": [
+          "A04"
+        ],
+        "merchant_ids": [],
+        "activity": "东山寺日落机位：俯瞰老城与双子塔，蓝调时刻拍城市全景。",
+        "food": "无",
+        "dish_prices": "—",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 100,
+        "transport": "阳明祠步行上山；下山可由蟠桃宫口乘公交17分钟到甲秀楼（贵阳网攻略）。",
+        "distance_basis": "贵阳网给出公交17分钟",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "晚上",
+        "start": "18:40",
+        "end": "20:00",
+        "attraction_ids": [
+          "A01"
+        ],
+        "merchant_ids": [
+          "M43",
+          "M49"
+        ],
+        "activity": "甲秀楼夜景与护国路附近晚餐：马老三烤吧、乖丸家冰浆。",
+        "food": "烤肉、冰浆",
+        "dish_prices": "马老三烤吧68元/人；乖丸家冰浆14元/人（平台显示）",
+        "food_cost_cny_per_person": 82,
+        "ticket_cny_per_person": 0,
+        "duration_min": 80,
+        "transport": "东山寺乘307/61路公交17分钟到甲秀楼；步行至兴关北巷与青云路。",
+        "distance_basis": "贵阳网给出公交17分钟；其余为坐标直线计算",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）",
+          "腾讯地图POI检索（WebSearch返回，未提供直链）"
+        ],
+        "note": ""
+      },
+      {
+        "period": "晚上",
+        "start": "20:00",
+        "end": "21:30",
+        "attraction_ids": [
+          "A17"
+        ],
+        "merchant_ids": [],
+        "activity": "青云市集夜拍：复古招牌+赛博霓虹，国家级夜间文旅消费集聚区。",
+        "food": "可续吃市集内小吃（自费，待核实）",
+        "dish_prices": "待核实",
+        "food_cost_cny_per_person": 0,
+        "ticket_cny_per_person": 0,
+        "duration_min": 90,
+        "transport": "甲秀楼步行约20分钟到青云市集（贵阳网攻略）。",
+        "distance_basis": "贵阳网给出步行约20分钟",
+        "source_urls": [
+          "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+          "https://map.qq.com/m/detail/poi/poid=10901366617011093337"
+        ],
+        "note": ""
+      }
+    ],
+    "transport_cost_cny_per_person": 4,
+    "transport_cost_basis": "以步行为主，含1次公交/地铁；2元起步（贵阳日报2024-12-29），按4元/人计；打车自费未计入。",
+    "source_urls": [
+      "https://www.gywb.cn/pages/web/2026/03/31/3dfe6a3f32c6408fb4ed739042ba9503.html",
+      "https://rb.gywb.cn/epaper/gyrb/res/2024-12/29/A02/gyrbgyrb20241229A02.pdf",
+      "https://www.guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202506/t20250605_87968987.html"
+    ],
+    "budget": {
+      "tickets_cny_per_person": 0,
+      "food_cny_per_person": 140,
+      "transport_cny_per_person": 4,
+      "total_cny_per_person": 144,
+      "currency": "CNY",
+      "basis": "门票按官方免费口径；餐饮按平台显示人均；交通按地铁/公交起步价；自费项目与打车未计入。"
+    },
+    "verification_status": "平台显示",
+    "verify_date": "2026-11-29"
+  }
+]

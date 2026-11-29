@@ -1,34 +1,177 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI比赛部署测试</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f4f6fb;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-    }
-    .card {
-      background: white;
-      padding: 40px;
-      border-radius: 16px;
-      text-align: center;
-      box-shadow: 0 8px 30px #0001;
-    }
-    h1 { color: #2563eb; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GUIYANG AI CITY WALK · 漫游贵阳</title>
+  <meta name="description" content="电影级城市摄影视觉的贵阳一日游规划：真实知识库与 Wikimedia Commons 实景" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="card">
-    <h1>AI 项目部署成功！</h1>
-    <p>GitHub 与 Cloudflare Pages 已连接。</p>
-    <p>HTTPS 公网访问测试正常。</p>
-  </div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-en">Guiyang AI City Walk</div>
+      <div class="brand-zh">漫游贵阳</div>
+    </div>
+    <nav class="nav" aria-label="主导航">
+      <a href="#destinations">景点</a>
+      <a href="#flavors">美食</a>
+      <a href="#streets">街区</a>
+      <a href="#mapSection">地图</a>
+      <a href="#planner">规划</a>
+      <a href="#credits">署名</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <img id="heroImage" src="assets/images/hero/hero_A01_jiaxiu_night.jpg" alt="甲秀楼夜间实景，宽幅城市摄影" width="1920" height="1230" />
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-kicker">Cinematic City Walk</div>
+      <h1>
+        GUIYANG AI CITY WALK
+        <span>漫游贵阳 · 以真实影像与核实数据抵达一天</span>
+      </h1>
+      <p class="hero-lead">
+        高端旅行志式一日游体验：本地 Commons 实景摄影、早中晚路线与预算参考。
+        不含网络随机图，不以 AI 生成图冒充实景。
+      </p>
+      <div class="cta-row">
+        <button class="btn btn-primary" type="button" id="btnPlan">开始规划</button>
+        <button class="btn btn-ghost" type="button" id="btnMap">探索地图</button>
+      </div>
+      <p class="hero-credit" id="heroCredit"></p>
+    </div>
+  </section>
+
+  <section class="section reveal" id="routes">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Itineraries</div>
+        <h2>三套可落地一日游</h2>
+        <p>每条路线配真实场景封面。预算为知识库分项汇总，平台价格不构成到店承诺。</p>
+      </div>
+    </div>
+    <div class="route-grid" id="routeGrid"></div>
+  </section>
+
+  <section class="section reveal" id="destinations">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Destinations</div>
+        <h2>景点影像</h2>
+        <p>构图与光影优先：甲秀楼、文昌阁、黔灵山、青岩与天河潭等本地已授权实景。</p>
+      </div>
+    </div>
+    <div class="editorial-board attractions" id="attractionBoard"></div>
+    <p class="ed-note" id="attractionNote"></p>
+  </section>
+
+  <section class="section reveal" id="flavors">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Flavors</div>
+        <h2>美食质感</h2>
+        <p>仅展示索引中已有授权图。丝娃娃为贵阳品类实拍；酸汤/烙锅为贵州参考图并明确标注。</p>
+      </div>
+    </div>
+    <div class="editorial-board food" id="foodBoard"></div>
+    <p class="ed-note" id="foodNote"></p>
+  </section>
+
+  <section class="section reveal" id="streets">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">City Walk</div>
+        <h2>街区氛围</h2>
+        <p>青云市集与太平路实景，呈现夜间生活与步行尺度。</p>
+      </div>
+    </div>
+    <div class="editorial-board streets" id="streetBoard"></div>
+  </section>
+
+  <section class="section reveal" id="mapSection">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Map</div>
+        <h2>互动地图</h2>
+        <p>点选景点或美食；详情侧栏配图严格按本地索引匹配，无图则标明缺失。</p>
+      </div>
+    </div>
+    <div class="panel map-wrap">
+      <div id="map" role="application" aria-label="贵阳互动地图"></div>
+      <aside class="map-side">
+        <div class="layer-toggles">
+          <button type="button" class="chip active" data-layer="attractions">景点</button>
+          <button type="button" class="chip" data-layer="merchants">美食</button>
+        </div>
+        <div class="poi-detail" id="poiDetail"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section reveal" id="planner">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Planner</div>
+        <h2>对话式一日游</h2>
+        <p>规则引擎匹配 R_A / R_B / R_C（暂未接入云端模型密钥）。可改单段景点与美食。</p>
+      </div>
+    </div>
+    <div class="planner-layout">
+      <div class="panel chat-box">
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <div class="quick-asks">
+          <button type="button" data-ask="想爬山看自然风光">想爬山</button>
+          <button type="button" data-ask="首次来贵阳，想看历史文化">文化线</button>
+          <button type="button" data-ask="年轻人 city walk 夜市拍照">City Walk</button>
+          <button type="button" data-ask="今天预算大概多少钱">问预算</button>
+        </div>
+        <form class="chat-input" id="chatForm">
+          <input id="chatInput" type="text" placeholder="描述你的一天…" autocomplete="off" />
+          <button class="btn btn-primary" type="submit">发送</button>
+        </form>
+      </div>
+      <div class="panel plan-panel">
+        <h3 id="planTitle" style="margin:0;font-family:var(--font-display);font-weight:500;font-size:1.6rem">路线</h3>
+        <p id="planTheme" class="meta" style="color:var(--muted);margin:0.35rem 0 0"></p>
+        <div class="budget-bar" id="budgetBar"></div>
+        <div class="timeline" id="timeline"></div>
+        <div class="disclaimer" id="planDisclaimer"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="photos">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Archive</div>
+        <h2>实景素材归档</h2>
+        <p>27 张本地文件与《08_贵阳图片素材索引》对应，保留作者与许可。</p>
+      </div>
+    </div>
+    <div class="gallery" id="photoGallery"></div>
+  </section>
+
+  <footer class="site-footer" id="credits">
+    <div class="inner">
+      <p><strong>GUIYANG AI CITY WALK</strong> · 数据核实 2026-11-29 · 视觉：电影级城市摄影 × 旅行志编排</p>
+      <p>图片仅使用 Wikimedia Commons 可核实授权实景；CC BY / CC BY-SA 保留署名。不以 AI 生成图冒充实景。</p>
+      <div id="missingImages"></div>
+      <p style="margin-top:1.2rem">演示：首页宽幅 → 景点/美食/街区 → 地图详情 → 对话换线 → 时间轴改点。录屏 60–90 秒，MP4 ≤ 500MB。</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/images.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
