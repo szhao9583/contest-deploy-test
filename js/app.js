@@ -288,7 +288,7 @@
         title: "甲秀楼",
         caption: "南明河畔地标 · 柳丝与楼阁层次",
         pos: "pos-center",
-        preferFile: "A01_jiaxiu_nanming_river.jpg",
+        preferFile: "A01_jiaxiu_day.jpg",
       }),
       edCard({ id: "A03", title: "文昌阁", caption: "古建正面构图", pos: "pos-top", preferFile: "A03_wenchang_pavilion.jpg" }),
       edCard({

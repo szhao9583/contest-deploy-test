@@ -430,21 +430,35 @@ code {
 
 .editorial-board.attractions {
   grid-template-columns: 1.35fr 1fr 1fr;
-  grid-template-rows: 280px 220px;
+  grid-template-rows: 240px 210px;
 }
 
 .editorial-board.attractions .ed-card:first-child {
   grid-row: 1 / span 2;
 }
 
+.editorial-board.attractions .ed-card:first-child img {
+  /* 甲秀楼南明河：压低取景，避开大片天空 */
+  object-position: 45% 72%;
+}
+
 .editorial-board.food {
   grid-template-columns: 1.1fr 0.9fr 1fr;
-  grid-auto-rows: 300px;
+  grid-auto-rows: 280px;
+}
+
+.editorial-board.food .ed-card:first-child img {
+  object-position: center 40%;
 }
 
 .editorial-board.streets {
   grid-template-columns: 1fr 1.2fr 1fr;
-  grid-auto-rows: 320px;
+  grid-auto-rows: 300px;
+}
+
+.editorial-board.streets .ed-card:first-child img {
+  /* 青云市集竖幅：保留招牌与人群 */
+  object-position: center 28%;
 }
 
 .ed-card {
