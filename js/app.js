@@ -59,7 +59,7 @@
         const active = r.route_id === state.currentRouteId ? "active" : "";
         const { img, src } = localImg(ROUTE_COVER[r.route_id]);
         const media = src
-          ? `<div class="route-card-media"><img src="${src}" alt="${img.description || r.route_name}" loading="lazy" /></div>`
+          ? `<div class="route-card-media"><img data-zoom data-caption="${img.description || r.route_name}" src="${src}" alt="${img.description || r.route_name}" loading="lazy" /></div>`
           : `<div class="route-card-media"></div>`;
         return `<article class="route-card ${active}" data-route="${r.route_id}">
           ${media}
@@ -145,7 +145,7 @@
           const { img, src } = localImg(id);
           if (src) {
             const ref = state.imageIndex.isReferenceOnly(img) ? " · 参考图" : "";
-            shot = `<div class="slot-shot"><img src="${src}" alt="" loading="lazy" /></div>
+            shot = `<div class="slot-shot"><img data-zoom data-caption="${img.filename} · ${img.author || ""}" src="${src}" alt="${segmentTitle(seg)}" loading="lazy" /></div>
               <p class="meta" style="margin:0.45rem 1rem 0;font-size:0.72rem;color:var(--muted)">本地素材 ${img.filename}${ref}</p>`;
             break;
           }
@@ -157,7 +157,7 @@
         const aOptions = altA.map((a) => `<option value="${a.id}">${a.id} ${a.name}</option>`).join("");
         const mOptions = altM.map((m) => `<option value="${m.id}">${m.id} ${m.name}</option>`).join("");
 
-        return `<article class="slot" data-idx="${idx}">
+        return `<article class="slot" data-idx="${idx}" data-focus="${(seg.attraction_ids && seg.attraction_ids[0]) || (seg.merchant_ids && seg.merchant_ids[0]) || ""}">
           ${shot}
           <div class="slot-body">
             <div class="slot-top">
@@ -177,6 +177,16 @@
         </article>`;
       })
       .join("");
+
+    timeline.querySelectorAll(".slot").forEach((slot) => {
+      slot.addEventListener("click", (e) => {
+        if (e.target.closest("select") || e.target.closest("img")) return;
+        const id = slot.dataset.focus;
+        if (!id) return;
+        CityWalkMap.focusId(id);
+        document.getElementById("mapSection").scrollIntoView({ behavior: "smooth" });
+      });
+    });
 
     timeline.querySelectorAll("select[data-act='replace-a']").forEach((sel) => {
       sel.addEventListener("change", () => {
@@ -224,6 +234,18 @@
       if (m?.lat != null) pts.push([m.lat, m.lon]);
     }
     if (pts.length) CityWalkMap.fitHighlights(pts);
+    const stops = [];
+    for (const seg of routeSegments()) {
+      for (const id of [...(seg.attraction_ids || []), ...(seg.merchant_ids || [])]) {
+        const item = findAttraction(id) || findMerchant(id);
+        if (item && item.lat != null) stops.push({ id: item.id, name: item.name, lat: item.lat, lon: item.lon });
+      }
+    }
+    CityWalkMap.setRouteStops(stops);
+  }
+
+  function routeSegments() {
+    return (state.draftRoute && state.draftRoute.segments) || [];
   }
 
   function addBot(text) {
@@ -270,8 +292,9 @@
     const ref = state.imageIndex.isReferenceOnly(img)
       ? `<p>${img.author} · ${img.license} · 参考图非门店实拍</p>`
       : `<p>${caption || img.description || ""} · ${img.author}</p>`;
+    const cap = `${title} · ${img.author || ""} · ${img.license || ""}`.replace(/"/g, "");
     return `<article class="ed-card ${pos}">
-      <img src="${src}" alt="${title}" loading="lazy" />
+      <img data-zoom data-caption="${cap}" src="${src}" alt="${title}" loading="lazy" />
       <div class="ed-mask"></div>
       <div class="ed-meta">
         <div class="ed-id">${id}</div>
@@ -380,7 +403,7 @@
           ? `<br><span style="color:var(--warn)">参考图 · 非门店实拍</span>`
           : "";
         return `<figure class="${cls}">
-          <div class="shot"><img src="${src}" alt="${img.description || img.entity_id}" loading="lazy" /></div>
+          <div class="shot"><img data-zoom data-caption="${img.entity_id} · ${img.author || ""} · ${img.license || ""}" src="${src}" alt="${img.description || img.entity_id}" loading="lazy" /></div>
           <figcaption>${img.entity_id} · ${img.description || ""}<br>${img.author} · ${img.license}${ref}</figcaption>
         </figure>`;
       })
@@ -487,6 +510,7 @@
     setupReveal();
     wireUI();
 
+    CityWalkLightbox.init();
     CityWalkMap.init("map");
     CityWalkMap.renderDetail($("#poiDetail"), null, state.imageIndex);
     setRoute("R_A", false);
