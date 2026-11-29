@@ -418,7 +418,12 @@
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
-          if (e.isIntersecting) e.target.classList.add("in");
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            if (e.target.id === "mapSection" && window.CityWalkMap) {
+              CityWalkMap.refreshSize();
+            }
+          }
         });
       },
       { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }

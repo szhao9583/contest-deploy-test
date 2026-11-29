@@ -11,14 +11,25 @@ window.CityWalkMap = (function () {
 
   function init(elId, center = [26.578, 106.71], zoom = 12) {
     map = L.map(elId, { zoomControl: true, attributionControl: true }).setView(center, zoom);
+    // 深色底图：优先 Carto；失败时浏览器仍可看标记。避免需 Key 的商业底图。
     L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
+      attribution: "&copy; OpenStreetMap &copy; CARTO",
       subdomains: "abcd",
       maxZoom: 19,
+      errorTileUrl:
+        "data:image/svg+xml," +
+        encodeURIComponent(
+          '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect fill="#0a121c" width="256" height="256"/></svg>'
+        ),
     }).addTo(map);
     layers.attractions = L.layerGroup().addTo(map);
     layers.merchants = L.layerGroup();
+    setTimeout(() => map.invalidateSize(), 200);
     return map;
+  }
+
+  function refreshSize() {
+    if (map) setTimeout(() => map.invalidateSize(), 80);
   }
 
   function clear() {
@@ -131,5 +142,5 @@ window.CityWalkMap = (function () {
     }
   }
 
-  return { init, addMarkers, setLayer, fitHighlights, renderDetail, statusClass };
+  return { init, addMarkers, setLayer, fitHighlights, renderDetail, statusClass, refreshSize };
 })();
