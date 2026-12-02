@@ -5,18 +5,7 @@
 window.CityWalkImages = (function () {
   /** 区间 ID / 共用配图规则（来自 08 备注，非擅自替换） */
   const ALIASES = {
-    A22: ["A21"], // 花果园购物中心与湿地公园共用区域配图（索引备注）
-    // 品类参考图：仅作分类示意，UI 必须标注「非门店实拍」
-    M31: ["M31-M36"],
-    M32: ["M31-M36"],
-    M33: ["M31-M36"],
-    M34: ["M31-M36"],
-    M35: ["M31-M36"],
-    M36: ["M31-M36"],
-    M37: ["M37-M40"],
-    M38: ["M37-M40"],
-    M39: ["M37-M40"],
-    M40: ["M37-M40"],
+    // 不再把不同店铺或景点指到同一张图。无独立实景时由 media.js 使用各自的 AI 视觉图。
   };
 
   /** 08 第五节：待处理（未下载），页面只列缺失，不擅自补图 */
@@ -51,10 +40,6 @@ window.CityWalkImages = (function () {
       const aliases = ALIASES[id] || [];
       for (const a of aliases) {
         if (byId.has(a)) out.push(...byId.get(a));
-      }
-      // 丝娃娃商家：仅 M14 有品类实拍，其它丝娃娃店可显示 M14 并标注品类代表
-      if (/^M1[4-9]$/.test(id) && id !== "M14" && byId.has("M14")) {
-        out.push(...byId.get("M14").map((x) => ({ ...x, _categoryProxy: true })));
       }
       return out;
     }
@@ -121,7 +106,6 @@ window.CityWalkImages = (function () {
         for (const img of list) {
           if (/^A\d{2}$/.test(img.entity_id)) ids.add(img.entity_id);
         }
-        ids.add("A22"); // 共用 A21
         return ids;
       },
     };

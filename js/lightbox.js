@@ -25,6 +25,7 @@ window.CityWalkLightbox = (function () {
     root.innerHTML = `
       <div class="lb-stage" data-stage>
         <img class="lb-img" alt="" draggable="false" />
+        <p class="lb-status">图片载入中</p>
       </div>
       <p class="lb-caption"></p>
       <div class="lb-tools">
@@ -38,6 +39,10 @@ window.CityWalkLightbox = (function () {
     stage = root.querySelector("[data-stage]");
     img = root.querySelector(".lb-img");
     captionEl = root.querySelector(".lb-caption");
+    img.addEventListener("load", () => {
+      stage.classList.remove("is-loading");
+    });
+    img.addEventListener("error", () => recover());
 
     root.addEventListener("click", (e) => {
       if (Date.now() - openedAt < 280) return;
@@ -119,7 +124,7 @@ window.CityWalkLightbox = (function () {
         if (!target || !target.getAttribute("src")) return;
         e.preventDefault();
         e.stopPropagation();
-        open(target.currentSrc || target.src, target.alt || "", target.dataset.caption || target.alt || "");
+        openFrom(target);
       },
       true
     );
@@ -153,18 +158,62 @@ window.CityWalkLightbox = (function () {
     setTransform(scale * factor, tx, ty);
   }
 
-  function open(src, alt, caption) {
+  let viewer = { ai: "", stage: "real", alt: "" };
+
+  function recover() {
+    if (!root || root.hidden) return;
+    const current = img.getAttribute("src") || "";
+    if (!current) return;
+    if (viewer.stage === "real" && viewer.ai && img.dataset.triedAi !== "1") {
+      img.dataset.triedAi = "1";
+      viewer.stage = "ai";
+      captionEl.textContent = "AI视觉图 · AI生成 · 非真实实景";
+      stage.classList.add("is-loading");
+      img.src = viewer.ai;
+      return;
+    }
+    if (img.dataset.triedPh !== "1") {
+      img.dataset.triedPh = "1";
+      viewer.stage = "placeholder";
+      captionEl.textContent = "图片暂不可用";
+      stage.classList.add("is-loading");
+      img.src =
+        window.CityWalkMedia && CityWalkMedia.placeholder
+          ? CityWalkMedia.placeholder(viewer.alt || "贵阳")
+          : "assets/images/ai/placeholder.svg";
+      return;
+    }
+    stage.classList.remove("is-loading");
+    captionEl.textContent = "图片暂不可用";
+  }
+
+  function openFrom(target) {
+    open(target.currentSrc || target.src, target.alt || "", target.dataset.caption || target.alt || "", {
+      ai: target.dataset.ai || "",
+      stage: target.dataset.stage || "real",
+    });
+  }
+
+  function open(src, alt, caption, extra) {
     ensure();
     openedAt = Date.now();
     scale = 1;
     tx = 0;
     ty = 0;
-    img.src = src;
+    viewer = {
+      ai: (extra && extra.ai) || "",
+      stage: (extra && extra.stage) || "real",
+      alt: alt || "",
+    };
+    img.dataset.triedAi = "";
+    img.dataset.triedPh = "";
     img.alt = alt || "";
     captionEl.textContent = caption || "";
+    stage.classList.add("is-loading");
     apply();
     root.hidden = false;
     document.body.classList.add("lb-open");
+    img.src = src;
   }
 
   function close() {
@@ -180,5 +229,5 @@ window.CityWalkLightbox = (function () {
     ensure();
   }
 
-  return { init, open, close };
+  return { init, open, openFrom, close };
 })();

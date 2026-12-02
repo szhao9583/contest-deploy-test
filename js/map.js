@@ -272,11 +272,22 @@ window.CityWalkMap = (function () {
     const credit = imageIndex.credit(img);
     const badge = `<span class="badge ${statusClass(data.verification_status)}">${data.verification_status || "未知"}</span>`;
     const shot = src
-      ? `<div class="poi-shot"><img data-zoom data-caption="${data.name} · ${credit}" src="${src}" alt="${data.name}" /></div>`
-      : "";
+      ? CityWalkMedia.tag({
+          entity: data.id,
+          src,
+          alt: data.name,
+          caption: `${data.name} · ${credit}`,
+        })
+      : CityWalkMedia.tag({
+          entity: data.id,
+          src: "",
+          alt: data.name,
+          caption: `${data.name} · AI视觉图`,
+        });
+    const frame = `<div class="poi-shot">${shot}</div>`;
     const imgNote = credit
       ? `<p class="meta">图片：${credit} · 点击可放大</p>`
-      : `<p class="meta" style="color:var(--warn)">本地无此 ID 授权实景，未使用网络/AI 替代图。</p>`;
+      : `<p class="meta">图片：AI视觉图 · AI生成 · 非真实实景 · 点击可放大</p>`;
 
     let extra = "";
     if (type === "attraction" && data.lat != null) {
@@ -288,7 +299,7 @@ window.CityWalkMap = (function () {
 
     if (type === "attraction") {
       target.innerHTML = `
-        ${shot}
+        ${frame}
         <div class="poi-body">
           <div>${badge}</div>
           <h3>${data.id} ${data.name}</h3>
@@ -306,7 +317,7 @@ window.CityWalkMap = (function () {
         .map((d) => `${d.name} ${d.price}`)
         .join("；");
       target.innerHTML = `
-        ${shot}
+        ${frame}
         <div class="poi-body">
           <div>${badge}</div>
           <h3>${data.id} ${data.name}</h3>
@@ -318,6 +329,7 @@ window.CityWalkMap = (function () {
           ${imgNote}
         </div>`;
     }
+    if (window.CityWalkMedia) CityWalkMedia.scan(target);
   }
 
   return {

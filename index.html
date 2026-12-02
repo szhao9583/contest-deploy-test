@@ -29,7 +29,7 @@
 
   <section class="hero" id="top">
     <div class="hero-media">
-      <img id="heroImage" data-zoom data-caption="贵阳城市实景" src="assets/images/hero/hero_A01_jiaxiu_night.jpg" alt="甲秀楼夜间实景，宽幅城市摄影" width="1920" height="1230" />
+      <img id="heroImage" data-zoom data-entity="CITY_NIGHT" data-ai="assets/images/ai/city-night.jpg" data-caption="贵阳城市实景" src="assets/images/hero/hero_city_night.jpg" alt="贵阳城市夜景宽幅摄影" width="1920" height="1230" />
     </div>
     <div class="hero-overlay" aria-hidden="true"></div>
     <div class="hero-content">
@@ -39,8 +39,7 @@
         <span>漫游贵阳 · 以真实影像与核实数据抵达一天</span>
       </h1>
       <p class="hero-lead">
-        高端旅行志式一日游体验：本地 Commons 实景摄影、早中晚路线与预算参考。
-        不含网络随机图，不以 AI 生成图冒充实景。
+        高端旅行志式一日游体验：本地 Commons 实景优先。实景加载失败或文件不存在时，才使用已标注的 AI 视觉图，不把生成图当作实地照片。
       </p>
       <div class="cta-row">
         <button class="btn btn-primary" type="button" id="btnPlan">开始规划</button>
@@ -66,11 +65,17 @@
       <div>
         <div class="section-kicker">Destinations</div>
         <h2>景点影像</h2>
-        <p>构图与光影优先：甲秀楼、文昌阁、黔灵山、青岩与天河潭等本地已授权实景。</p>
+        <p>上方是代表实景。下面先按类别放主要画面，再由一段慢速短片把这一类里的景点依次放出来。画面下方写着名称。</p>
       </div>
     </div>
     <div class="editorial-board attractions" id="attractionBoard"></div>
     <p class="ed-note" id="attractionNote"></p>
+    <div class="catalog-head">
+      <h3>景色分类</h3>
+      <p>点某一类，下面的短片就从这一类开始。每帧都写着景点名。</p>
+    </div>
+    <div class="class-row" id="sceneryClasses"></div>
+    <div class="film" id="sceneryFilm" aria-label="景色短片"></div>
   </section>
 
   <section class="section reveal" id="flavors">
@@ -78,11 +83,17 @@
       <div>
         <div class="section-kicker">Flavors</div>
         <h2>美食质感</h2>
-        <p>仅展示索引中已有授权图。丝娃娃为贵阳品类实拍；酸汤/烙锅为贵州参考图并明确标注。</p>
+        <p>上方三张是授权实景或参考图。下面按菜品分类放主要画面，再用一段慢速短片依次放出各家店铺。画面下方写着店名。</p>
       </div>
     </div>
     <div class="editorial-board food" id="foodBoard"></div>
     <p class="ed-note" id="foodNote"></p>
+    <div class="catalog-head">
+      <h3>美食分类</h3>
+      <p>点某一类，下面的短片就从这一类开始。每帧都写着店名和招牌。</p>
+    </div>
+    <div class="class-row food" id="foodClasses"></div>
+    <div class="film" id="foodFilm" aria-label="美食短片"></div>
   </section>
 
   <section class="section reveal" id="streets">
@@ -128,7 +139,7 @@
       <div>
         <div class="section-kicker">Planner</div>
         <h2>对话式一日游</h2>
-        <p>规则引擎匹配 R_A / R_B / R_C（暂未接入云端模型密钥）。可改单段景点与美食。</p>
+        <p>规则引擎按你的时间、预算和兴趣，用知识库地点重新组合一天。三套模板仍可点选。未接入云端模型。</p>
       </div>
     </div>
     <div class="planner-layout">
@@ -169,7 +180,7 @@
   <footer class="site-footer" id="credits">
     <div class="inner">
       <p><strong>GUIYANG AI CITY WALK</strong> · 数据核实 2026-11-29 · 视觉：电影级城市摄影 × 旅行志编排</p>
-      <p>图片仅使用 Wikimedia Commons 可核实授权实景；CC BY / CC BY-SA 保留署名。不以 AI 生成图冒充实景。</p>
+      <p>实景来自 Wikimedia Commons，CC BY / CC BY-SA 保留署名。实景失败或缺失时使用本地 AI 视觉图，并标明 AI生成，不作为实地照片。</p>
       <div id="missingImages"></div>
       <p style="margin-top:1.2rem">演示：首页宽幅 → 景点/美食/街区 → 地图详情 → 对话换线 → 时间轴改点。录屏 60–90 秒，MP4 ≤ 500MB。</p>
     </div>
@@ -177,6 +188,7 @@
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script src="js/images.js"></script>
+  <script src="js/media.js"></script>
   <script src="js/planner.js"></script>
   <script src="js/lightbox.js"></script>
   <script src="js/map.js"></script>
