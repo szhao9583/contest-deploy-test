@@ -172,16 +172,14 @@
         if (photoId) {
           const { img, src } = localImg(photoId);
           const ref = img && state.imageIndex.isReferenceOnly(img) ? " · 参考图" : "";
-          const note = src
-            ? `本地素材 ${img.filename}${ref}`
-            : "AI视觉图 · AI生成 · 非真实实景";
+          const note = src ? `本地素材 ${img.filename}${ref}` : "";
           shot = `<div class="slot-shot">${CityWalkMedia.tag({
             entity: photoId,
             src,
             alt: segmentTitle(seg),
-            caption: src ? `${img.filename} · ${img.author || ""}` : note,
+            caption: src ? `${img.filename} · ${img.author || ""}` : segmentTitle(seg),
           })}</div>
-            <p class="meta" style="margin:0.45rem 1rem 0;font-size:0.72rem;color:var(--muted)">${note}</p>`;
+            ${note ? `<p class="meta" style="margin:0.45rem 1rem 0;font-size:0.72rem;color:var(--muted)">${note}</p>` : ""}`;
         }
 
         const aOptions = altA.map((a) => `<option value="${a.id}">${a.id} ${a.name}</option>`).join("");
@@ -342,10 +340,12 @@
       ? state.imageIndex.isReferenceOnly(img)
         ? `<p>${img.author} · ${img.license} · 参考图非门店实拍</p>`
         : `<p>${caption || img.description || ""} · ${img.author}</p>`
-      : `<p>${caption ? `${caption} · ` : ""}AI视觉图 · AI生成 · 非真实实景</p>`;
+      : caption
+        ? `<p>${caption}</p>`
+        : "";
     const cap = src
       ? `${title} · ${img.author || ""} · ${img.license || ""}`.replace(/"/g, "")
-      : `${title} · AI视觉图 · AI生成 · 非真实实景`;
+      : title;
     return `<article class="ed-card ${pos}">
       ${CityWalkMedia.tag({ entity: id, src, alt: title, caption: cap })}
       <div class="ed-mask"></div>
@@ -387,7 +387,7 @@
     const covered = [...state.imageIndex.coveredAttractionIds()]
       .filter((id) => /^A\d{2}$/.test(id))
       .sort();
-    $("#attractionNote").textContent = `上方实景：${covered.join("、")}。其余景点在短片里按类别出现，没有实景文件的用该景点自己的 AI 视觉图。`;
+    $("#attractionNote").textContent = `上方是代表实景。短片按类别换画面，名称写在画面下方，跟着这一帧走。`;
 
     $("#foodBoard").innerHTML = [
       edCard({
@@ -413,7 +413,7 @@
       }),
     ].join("");
     $("#foodNote").textContent =
-      "上方是品类实景或参考图。短片按菜品播放各家店铺：杨姨妈丝娃娃用已授权实拍，其余用各自的 AI 视觉图，并标明 AI生成。";
+      "上方是品类实景或参考图。短片按菜品换画面，店名写在画面下方，跟着这一帧走。";
 
     mountShowcase(
       $("#sceneryFilm"),
@@ -487,7 +487,7 @@
       title: place ? String(place.name).replace(/（.*$/, "") : id,
       caption: dish || "",
       src: src || "",
-      kind: src ? "实景" : "AI视觉图 · AI生成",
+      kind: "",
     };
   }
 
@@ -499,7 +499,6 @@
       <div class="film-stage">
         <div class="film-layer"></div>
         <div class="film-layer"></div>
-        <div class="film-tag">${label}</div>
         <div class="film-bar">
           <div>
             <div class="film-kicker"></div>
@@ -507,7 +506,6 @@
             <div class="film-sub"></div>
           </div>
           <div class="film-side">
-            <span class="film-kind"></span>
             <span class="film-count"></span>
             <button type="button" class="chip film-toggle">${quiet ? "播放" : "暂停"}</button>
           </div>
@@ -550,7 +548,6 @@
       filmHost.querySelector(".film-kicker").textContent = frame.category;
       filmHost.querySelector(".film-title").textContent = frame.title;
       filmHost.querySelector(".film-sub").textContent = frame.caption;
-      filmHost.querySelector(".film-kind").textContent = frame.kind;
       filmHost.querySelector(".film-count").textContent = `${index + 1} / ${frames.length}`;
       classHost.querySelectorAll(".class-card").forEach((card) => {
         const jump = Number(card.dataset.jump);
@@ -648,7 +645,7 @@
     imgEl.dataset.triedInline = "";
     imgEl.dataset.caption = heroImg
       ? `${heroImg.filename} · ${state.imageIndex.credit(heroImg)}`
-      : "AI视觉图 · AI生成 · 非真实实景";
+      : "贵阳城市夜景";
     if (src) {
       imgEl.src = src;
       imgEl.alt = heroImg.description || "贵阳实景";
@@ -678,9 +675,23 @@
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
   }
 
+  function openPlanner() {
+    const target = document.getElementById("planStart");
+    const top = target.getBoundingClientRect().top + window.scrollY - 88;
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    const field = document.getElementById("planTime");
+    if (field) field.focus();
+  }
+
   function wireUI() {
-    $("#btnPlan").addEventListener("click", () => {
-      document.getElementById("planner").scrollIntoView({ behavior: "smooth" });
+    $("#btnPlan").addEventListener("click", openPlanner);
+    $("#planStart").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const text = [$("#planTime").value, $("#planBudget").value, $("#planInterest").value]
+        .filter(Boolean)
+        .join("，");
+      openPlanner();
+      handleChat(text);
     });
     $("#btnMap").addEventListener("click", () => {
       document.getElementById("mapSection").scrollIntoView({ behavior: "smooth" });

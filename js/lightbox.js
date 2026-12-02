@@ -167,7 +167,7 @@ window.CityWalkLightbox = (function () {
     if (viewer.stage === "real" && viewer.ai && img.dataset.triedAi !== "1") {
       img.dataset.triedAi = "1";
       viewer.stage = "ai";
-      captionEl.textContent = "AI视觉图 · AI生成 · 非真实实景";
+      captionEl.textContent = viewer.alt || "";
       stage.classList.add("is-loading");
       img.src = viewer.ai;
       return;

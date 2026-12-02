@@ -142,6 +142,32 @@
         <p>规则引擎按你的时间、预算和兴趣，用知识库地点重新组合一天。三套模板仍可点选。未接入云端模型。</p>
       </div>
     </div>
+    <form class="plan-start" id="planStart">
+      <label>时间
+        <select id="planTime">
+          <option value="一整天">一整天</option>
+          <option value="我只有半天时间">半天</option>
+          <option value="下午出发，晚上想逛夜市">下午到晚上</option>
+        </select>
+      </label>
+      <label>预算
+        <select id="planBudget">
+          <option value="">不设上限</option>
+          <option value="预算控制在150元以内">150元以内</option>
+          <option value="预算控制在200元以内">200元以内</option>
+          <option value="预算控制在300元以内">300元以内</option>
+        </select>
+      </label>
+      <label>想怎么玩
+        <select id="planInterest">
+          <option value="喜欢经典景点和当地美食">经典和美食</option>
+          <option value="喜欢拍照和夜景">拍照夜景</option>
+          <option value="不想去太多景点，希望轻松一点">轻松少走</option>
+          <option value="想爬山看自然风光">山林</option>
+        </select>
+      </label>
+      <button class="btn btn-primary" type="submit">开始规划</button>
+    </form>
     <div class="planner-layout">
       <div class="panel chat-box">
         <div class="chat-log" id="chatLog" aria-live="polite"></div>
@@ -180,7 +206,7 @@
   <footer class="site-footer" id="credits">
     <div class="inner">
       <p><strong>GUIYANG AI CITY WALK</strong> · 数据核实 2026-11-29 · 视觉：电影级城市摄影 × 旅行志编排</p>
-      <p>实景来自 Wikimedia Commons，CC BY / CC BY-SA 保留署名。实景失败或缺失时使用本地 AI 视觉图，并标明 AI生成，不作为实地照片。</p>
+        <p>实景来自 Wikimedia Commons，CC BY / CC BY-SA 保留署名。没有实景文件的画面是生成图，画面上不再压字，名称只跟着短片更换。</p>
       <div id="missingImages"></div>
       <p style="margin-top:1.2rem">演示：首页宽幅 → 景点/美食/街区 → 地图详情 → 对话换线 → 时间轴改点。录屏 60–90 秒，MP4 ≤ 500MB。</p>
     </div>

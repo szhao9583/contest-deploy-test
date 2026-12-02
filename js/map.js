@@ -282,12 +282,12 @@ window.CityWalkMap = (function () {
           entity: data.id,
           src: "",
           alt: data.name,
-          caption: `${data.name} · AI视觉图`,
+          caption: data.name,
         });
     const frame = `<div class="poi-shot">${shot}</div>`;
     const imgNote = credit
       ? `<p class="meta">图片：${credit} · 点击可放大</p>`
-      : `<p class="meta">图片：AI视觉图 · AI生成 · 非真实实景 · 点击可放大</p>`;
+      : `<p class="meta">点击可放大</p>`;
 
     let extra = "";
     if (type === "attraction" && data.lat != null) {

@@ -79,10 +79,8 @@ window.CityWalkMedia = (function () {
     frame.classList.add("is-" + state);
     const badge = frame.querySelector(".media-badge");
     if (state === "ai" || (state === "loading" && img.dataset.stage === "ai")) {
-      badge.hidden = false;
-      badge.textContent = "AI视觉图 · AI生成";
-      img.dataset.caption = "AI视觉图 · AI生成 · 非真实实景";
-      if (img.alt && !img.alt.includes("AI生成")) img.alt += "（AI生成，非实景）";
+      badge.hidden = true;
+      badge.textContent = "";
     } else if (state === "placeholder" || state === "failed") {
       badge.hidden = false;
       badge.textContent = "图片暂不可用";
@@ -183,12 +181,7 @@ window.CityWalkMedia = (function () {
       src = placeholder(opts.alt || entity);
       stage = "placeholder";
     }
-    const caption =
-      stage === "real"
-        ? opts.caption || opts.alt || ""
-        : stage === "ai"
-          ? "AI视觉图 · AI生成 · 非真实实景"
-          : "图片暂不可用";
+    const caption = stage === "placeholder" ? "图片暂不可用" : opts.caption || opts.alt || "";
     const lazy = opts.eager ? "" : ` loading="lazy"`;
     return `<img data-zoom data-entity="${esc(entity)}" data-stage="${stage}" data-ai="${esc(ai)}" data-caption="${esc(caption)}" src="${esc(src)}" alt="${esc(opts.alt || entity)}"${lazy} />`;
   }

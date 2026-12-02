@@ -59,6 +59,10 @@ window.CityWalkImages = (function () {
         const candidates = resolveList(id);
         if (!candidates.length) return null;
         // 优先非 hero、非区间参考的实体图；其次 hero；最后参考图
+        if (id === "A21") {
+          const wetland = candidates.find((item) => item.filename === "A21_huaguoyuan_wetland_park.jpg");
+          if (wetland) return wetland;
+        }
         const ranked = [...candidates].sort((a, b) => {
           const score = (x) => {
             let s = 0;
