@@ -480,7 +480,9 @@
     const img = state.imageIndex.pick(id);
     const own = img && String(img.entity_id) === id && !state.imageIndex.isReferenceOnly(img);
     const src = own ? state.imageIndex.path(img) : "";
-    const dish = place && place.signature_dishes && place.signature_dishes[0] && place.signature_dishes[0].name;
+    const rawDish = place && place.signature_dishes && place.signature_dishes[0] && place.signature_dishes[0].name;
+    const dishByShop = { M33: "酸汤牛肉" };
+    const dish = dishByShop[id] || (rawDish ? String(rawDish).replace(/（.*$/, "").replace(/\(.*$/, "") : "");
     return {
       id,
       category,
