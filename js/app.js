@@ -518,12 +518,13 @@
         const lead = placeFrame(group.ids[0], group.title);
         const ai = CityWalkMedia.aiFile(lead.id) || "";
         const src = lead.src || ai;
+        const foodGroup = unit === "家店";
         return `<button type="button" class="class-card" data-jump="${frames.findIndex((frame) => frame.id === lead.id)}">
-          <img data-entity="${lead.id}" data-stage="${lead.src ? "real" : "ai"}" data-ai="${ai}" src="${src}" alt="${lead.title}" />
+          <img data-entity="${lead.id}" data-stage="${lead.src ? "real" : "ai"}" data-ai="${ai}" src="${src}" alt="${foodGroup ? group.title : lead.title}" />
           <span>
             <em>${group.title}</em>
-            <strong>${lead.title}</strong>
-            <small>${group.ids.length} ${unit}</small>
+            <strong>${foodGroup ? `${group.ids.length} 家店` : lead.title}</strong>
+            <small>${foodGroup ? "每家各播一帧" : `${group.ids.length} ${unit}`}</small>
           </span>
         </button>`;
       })
